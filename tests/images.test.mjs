@@ -331,3 +331,54 @@ describe("tags and picture sources", () => {
     expect(p).not.toMatch(/jane/i)
   })
 })
+
+describe("one picture per story", () => {
+  it("skips a picture another story uses, and clears older duplicates", async () => {
+    const { fromCommons } = await import("../src/images.mjs")
+    const page = (title, index) => ({
+      title,
+      index,
+      imageinfo: [
+        {
+          thumburl: `https://u/${title}`,
+          width: 1600,
+          height: 900,
+          extmetadata: { LicenseShortName: { value: "CC BY 4.0" } }
+        }
+      ]
+    })
+    const fetchImpl = async () => ({
+      ok: true,
+      json: async () => ({
+        query: { pages: { 1: page("A", 1), 2: page("B", 2) } }
+      })
+    })
+    const found = await fromCommons("x", {
+      fetchImpl,
+      avoid: new Set(["https://u/A"])
+    })
+    expect(found.image).toBe("https://u/B")
+    const entry = (id, day) => ({
+      item: {
+        id,
+        publishedAt: day,
+        image: "https://u/A",
+        imageAlt: "a",
+        imageCredit: "c"
+      },
+      article: { image: "https://u/A", imageAlt: "a" }
+    })
+    const state = {
+      stories: [entry("old", "2026-12-06"), entry("new", "2026-12-07")]
+    }
+    await backfillImages({
+      state,
+      limit: 0,
+      picture: async () => null,
+      log() {},
+      env: {}
+    })
+    expect(state.stories[1].item.image).toBe("https://u/A")
+    expect(state.stories[0].item.image).toBe("")
+  })
+})

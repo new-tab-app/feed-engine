@@ -308,6 +308,22 @@ export async function backfillImages({
     Object.assign(entry.article, { image: "", imageAlt: "" })
     entry.pictureTries = 0
   }
+  // the same library picture on two stories: the older story looks again
+  const seen = new Set()
+  const newestFirst = [...state.stories].sort((a, b) =>
+    b.item.publishedAt.localeCompare(a.item.publishedAt)
+  )
+  for (const entry of newestFirst) {
+    const { image } = entry.item
+    if (!image) continue
+    if (seen.has(image)) {
+      Object.assign(entry.item, { image: "", imageAlt: "" })
+      delete entry.item.imageCredit
+      Object.assign(entry.article, { image: "", imageAlt: "" })
+      entry.pictureTries = 0
+    }
+    seen.add(image)
+  }
   if (limit <= 0) return 0
   const bare = state.stories
     .filter((s) => !s.item.image && (s.pictureTries ?? 0) < MAX_IMAGE_TRIES)
@@ -398,9 +414,14 @@ export async function main(argv = process.argv.slice(2)) {
       return 0
     }
     const budget = { ai: config.aiImagesPerRun }
+    // one picture per story: skip those already on another story
+    const avoid = new Set(
+      state.stories.map((s) => s.item.image).filter(Boolean)
+    )
     const picture = (story, candidate, page, id) =>
       findImage(story, candidate, page, {
         id,
+        avoid,
         sources: config.images,
         budget,
         repoDir: opts.publish ? config.feedRepoDir : "",

@@ -109,7 +109,10 @@ async function getJson(fetchImpl, url, headers = {}) {
 }
 
 /** Wikimedia Commons: landscape bitmaps under a free licence */
-export async function fromCommons(query, { fetchImpl, userAgent }) {
+export async function fromCommons(
+  query,
+  { fetchImpl, userAgent, avoid = new Set() }
+) {
   const params = new URLSearchParams({
     action: "query",
     format: "json",
@@ -136,6 +139,7 @@ export async function fromCommons(query, { fetchImpl, userAgent }) {
     const licence = plain(meta.LicenseShortName?.value)
     if (
       !info?.thumburl ||
+      avoid.has(info.thumburl) ||
       !FREE_LICENCE.test(licence) ||
       /\b(nc|nd)\b/i.test(licence)
     )
@@ -156,7 +160,10 @@ export async function fromCommons(query, { fetchImpl, userAgent }) {
 }
 
 /** Openverse: wide, large Creative Commons images that allow commercial use */
-export async function fromOpenverse(query, { fetchImpl, userAgent }) {
+export async function fromOpenverse(
+  query,
+  { fetchImpl, userAgent, avoid = new Set() }
+) {
   const params = new URLSearchParams({
     q: query,
     license_type: "commercial,modification",
@@ -170,7 +177,9 @@ export async function fromOpenverse(query, { fetchImpl, userAgent }) {
     `https://api.openverse.org/v1/images/?${params}`,
     { "user-agent": userAgent }
   )
-  const hit = (data?.results ?? []).find((r) => r.url && r.license)
+  const hit = (data?.results ?? []).find(
+    (r) => r.url && r.license && !avoid.has(r.url)
+  )
   if (!hit) return null
   const licence =
     `${hit.license === "cc0" || hit.license === "pdm" ? hit.license.toUpperCase() : `CC ${hit.license.toUpperCase()}`} ${hit.license_version ?? ""}`.trim()
@@ -182,7 +191,10 @@ export async function fromOpenverse(query, { fetchImpl, userAgent }) {
 }
 
 /** NASA's image library: mostly public domain; picks a large rendition */
-export async function fromNasaLibrary(query, { fetchImpl, userAgent }) {
+export async function fromNasaLibrary(
+  query,
+  { fetchImpl, userAgent, avoid = new Set() }
+) {
   const params = new URLSearchParams({
     q: query,
     media_type: "image",
@@ -200,7 +212,7 @@ export async function fromNasaLibrary(query, { fetchImpl, userAgent }) {
       links.find((h) => /~large\.jpe?g$/i.test(h)) ??
       links.find((h) => /~medium\.jpe?g$/i.test(h)) ??
       links.find((h) => /~small\.jpe?g$/i.test(h))
-    if (!info || !href) continue
+    if (!info || !href || avoid.has(href)) continue
     const credit = info.secondary_creator || info.center || "NASA"
     return {
       image: href,
@@ -212,7 +224,7 @@ export async function fromNasaLibrary(query, { fetchImpl, userAgent }) {
 }
 
 /** Pexels: free licence, credit asked for; needs a free key */
-export async function fromPexels(query, { fetchImpl, env }) {
+export async function fromPexels(query, { fetchImpl, env, avoid = new Set() }) {
   if (!env.PEXELS_API_KEY) return null
   const params = new URLSearchParams({
     query,
@@ -224,7 +236,7 @@ export async function fromPexels(query, { fetchImpl, env }) {
     `https://api.pexels.com/v1/search?${params}`,
     { authorization: env.PEXELS_API_KEY }
   )
-  const hit = data?.photos?.[0]
+  const hit = data?.photos?.find((p) => !avoid.has(p.src?.large2x))
   if (!hit?.src?.large2x) return null
   return {
     image: hit.src.large2x,
@@ -318,11 +330,22 @@ export async function findImage(
     siteUrl,
     userAgent = "NewTabFeedBot/1.0",
     aiGapMs,
+    /** pictures other stories already use */
+    avoid = new Set(),
     log = () => {}
   }
 ) {
   const query = String(story.tags?.visual ?? story.imageQuery ?? "").trim()
-  const ctx = { fetchImpl, env, userAgent, id, repoDir, siteUrl, aiGapMs }
+  const ctx = {
+    fetchImpl,
+    env,
+    userAgent,
+    id,
+    repoDir,
+    siteUrl,
+    aiGapMs,
+    avoid
+  }
   for (const source of sourcesFor(story, allowed)) {
     try {
       let found = null
@@ -348,7 +371,10 @@ export async function findImage(
         }[source]
         found = finder ? await finder(query, ctx) : null
       }
-      if (found) return { ...found, imageSource: source }
+      if (found) {
+        avoid.add(found.image)
+        return { ...found, imageSource: source }
+      }
     } catch (error) {
       log(`  picture from ${source} failed: ${error.message}`)
     }
