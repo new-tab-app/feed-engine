@@ -39,6 +39,9 @@ jobs:
           # free summaries: Gemini's free tier (used first when set)
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FEED_GEMINI_MODEL: ${{ vars.FEED_GEMINI_MODEL }}
+          # optional: more pictures (free keys)
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
           # paid alternative: the Claude API
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           FEED_MODEL: ${{ vars.FEED_MODEL }}

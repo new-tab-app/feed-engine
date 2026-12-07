@@ -1,6 +1,6 @@
 # Privacy Policy — New Tab
 
-_Last updated: 7 December 2026 (the feed is now served by GitHub Pages)_
+_Last updated: 7 December 2026 (the feed is served by GitHub Pages; where story pictures come from)_
 
 New Tab is a browser extension that replaces your browser's new tab page.
 This policy explains what it stores, what leaves your device, and why.
@@ -75,9 +75,11 @@ or tracking service. The page contacts other websites only in these cases:
    don't say who you are or what you like; like any web server, GitHub sees
    your IP address.
    Ranking and everything the feed learns happen on your device and are never
-   sent anywhere. Article pictures are loaded from the publisher's site,
-   without telling it which page you were on; that site sees your IP address
-   like any image on the web. "Read the original" opens the publisher's page.
+   sent anywhere. Story pictures are loaded from where they're hosted: free
+   photo libraries (Wikimedia Commons, Openverse's sources such as Flickr,
+   Pexels), NASA, or the project's own website. They're loaded without
+   telling that site which page you were on; like any image on the web, the
+   site sees your IP address. "Read the original" opens the publisher's page.
 
 Engine logos, fonts, and the built-in wallpapers are bundled inside the extension and are not
 downloaded.

@@ -70,6 +70,20 @@ With the Claude API instead (at most 120 summaries a day, roughly 4,000 tokens i
 - **Pictures:** only NASA's, credited, and only when they come with a description. Everything else gets a cover the extension draws.
 - **Kept:** 7 days of stories. Article text is never stored.
 
+## Pictures
+
+Each new story gets a picture from the first source that has one (`images` in `config/cloud.json` sets the order; `src/images.mjs`):
+
+1. **NASA**'s own picture, on NASA stories.
+2. **Wikimedia Commons**, searched with the model's `imageQuery` (a concrete thing to show). Only landscape files under CC0, public domain, CC BY or CC BY-SA.
+3. **Openverse** (Creative Commons images that allow commercial use). No key is needed, but anonymous use is often throttled.
+4. **Pexels**, only when the `PEXELS_API_KEY` secret is set (free key at pexels.com/api).
+5. An **AI illustration** from Pollinations, saved into the site as `images/<id>.jpg`. The free tier draws one every 45 seconds, so at most `aiImagesPerRun` (3) per run. A `POLLINATIONS_TOKEN` secret lifts the wait.
+
+If none fits, the story keeps the drawn cover the extension makes. Library pictures stay on their own CDN and carry a credit line with the author and licence. Each run also gives up to `imageBackfillPerRun` (10) older stories without a picture one try.
+
+AI pictures add to the size of the `gh-pages` history over time (about 3 a run). Pictures of stories that have left the feed are deleted from the site, but stay in git history.
+
 ## Privacy policy and terms
 
 `legal/privacy.md` and `legal/terms.md` are the New Tab extension's privacy policy and terms of use. Every run publishes them as `privacy.html` and `terms.html`, which the extension and its Chrome Web Store listing link to. Edit them here, and change the "Last updated" line when you do.

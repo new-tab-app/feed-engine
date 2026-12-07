@@ -52,6 +52,7 @@ header a.brand{font-weight:800;font-size:20px;color:var(--fg);text-decoration:no
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
 .card a{color:inherit;text-decoration:none}.card .cover{aspect-ratio:2/1;display:grid;place-items:center;font-weight:800;letter-spacing:.04em;color:#fff;font-size:28px;text-transform:uppercase}
+img.cover{width:100%;object-fit:cover;display:block}.hero{margin:0 0 16px}.hero img{width:100%;border-radius:16px;display:block}.hero figcaption{margin-top:6px}
 .card .in{padding:14px 16px}.meta{color:var(--muted);font-size:13px}.card h2{font-size:18px;line-height:1.3;margin:6px 0}
 .card p{margin:0;color:var(--muted);font-size:15px}
 article{max-width:720px;margin:0 auto}article h1{font-size:32px;line-height:1.2;margin:8px 0 16px}
@@ -123,7 +124,11 @@ const metaLine = (item) =>
 function card(item, siteUrl) {
   const word = item.cover?.word ?? item.topics[0] ?? ""
   return `<div class="card"><a href="${esc(siteUrl)}/stories/${esc(item.id)}.html">
-<div class="cover" style="${gradientFor(item.id)}" aria-hidden="true">${esc(word)}</div>
+${
+  item.image
+    ? `<img class="cover" src="${esc(item.image)}" alt="${esc(item.imageAlt)}" loading="lazy">`
+    : `<div class="cover" style="${gradientFor(item.id)}" aria-hidden="true">${esc(word)}</div>`
+}
 <div class="in"><div class="meta">${metaLine(item)}</div><h2>${esc(item.title)}</h2><p>${esc(item.summary)}</p></div></a></div>`
 }
 
@@ -156,6 +161,7 @@ export function renderStory(item, article, { siteUrl }) {
     body: `<article>
 <div class="meta">${metaLine(item)}</div>
 <h1>${esc(item.title)}</h1>
+${item.image ? `<figure class="hero"><img src="${esc(item.image)}" alt="${esc(item.imageAlt)}">${item.imageCredit ? `<figcaption class="meta">${esc(item.imageCredit)}</figcaption>` : ""}</figure>` : ""}
 <p class="lede">${esc(lede ?? "")}</p>
 ${markdownToHtml(rest.join("\n\n"))}
 ${article.whyItMatters ? `<div class="why"><strong>Why it matters.</strong> ${esc(article.whyItMatters)}</div>` : ""}

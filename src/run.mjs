@@ -21,6 +21,7 @@ import { fileURLToPath } from "node:url"
 
 import { runApi } from "./api.mjs"
 import { runGemini } from "./gemini.mjs"
+import { findImage } from "./images.mjs"
 import { canonicalUrl, dedupe, ignoreReason, rank, storyId } from "./filter.mjs"
 import { createFetcher, mapLimit } from "./http.mjs"
 import { extractArticle, limitWords, parseFeed } from "./parse.mjs"
@@ -141,7 +142,16 @@ export function pickRunner(config, env = process.env) {
   return null
 }
 
-async function write({ picks, opts, config, topics, fetcher, log, state }) {
+async function write({
+  picks,
+  opts,
+  config,
+  topics,
+  fetcher,
+  log,
+  state,
+  picture = async () => null
+}) {
   const made = []
   const runner = pickRunner(config)
   const model = runner === runGemini ? config.geminiModel : config.model
@@ -183,7 +193,13 @@ async function write({ picks, opts, config, topics, fetcher, log, state }) {
     }
     if (!story?.topics?.length) continue
     const id = storyId(story.title, c.publishedAt)
-    made.push({ ...toFeedEntry(id, c, story, page), score: c.score })
+    const found = await picture(story, c, page, id)
+    made.push({
+      ...toFeedEntry(id, c, story, page, found ?? undefined),
+      score: c.score,
+      ...(story.imageQuery ? { imageQuery: story.imageQuery } : {}),
+      ...(found ? {} : { imageTried: true })
+    })
     log(`  + ${id}`)
   }
   state.stories.push(...made)
@@ -202,7 +218,8 @@ export async function upgradeExcerpts({
   config,
   topics,
   fetcher,
-  log
+  log,
+  picture = async () => null
 }) {
   if (!runner || room <= 0) return 0
   const excerpts = state.stories
@@ -246,11 +263,52 @@ export async function upgradeExcerpts({
       if (out.skipped) entry.upgradeTried = true
       continue
     }
-    Object.assign(entry, toFeedEntry(item.id, candidate, out.story, page))
+    const found = await picture(out.story, candidate, page, item.id)
+    Object.assign(
+      entry,
+      toFeedEntry(item.id, candidate, out.story, page, found ?? undefined),
+      out.story.imageQuery ? { imageQuery: out.story.imageQuery } : {},
+      { imageTried: !found }
+    )
     upgraded++
     log(`  ↑ ${item.id}`)
   }
   return upgraded
+}
+
+/**
+ * Stories with no picture yet (published before pictures, or when every
+ * source failed) get one try each, newest first.
+ */
+export async function backfillImages({ state, limit, picture, log }) {
+  if (limit <= 0) return 0
+  const bare = state.stories
+    .filter((s) => !s.item.image && !s.imageTried)
+    .sort((a, b) => b.item.publishedAt.localeCompare(a.item.publishedAt))
+    .slice(0, limit)
+  let added = 0
+  for (const entry of bare) {
+    const { item, article } = entry
+    const story = {
+      title: item.title,
+      summary: item.summary,
+      imageQuery: entry.imageQuery,
+      cover: item.cover
+    }
+    const found = await picture(story, { sourceId: "" }, null, item.id)
+    entry.imageTried = true
+    if (!found) continue
+    const fields = {
+      image: found.image,
+      imageAlt: found.imageAlt,
+      imageCredit: found.imageCredit
+    }
+    Object.assign(item, fields)
+    Object.assign(article, { image: found.image, imageAlt: found.imageAlt })
+    added++
+    log(`  picture (${found.imageSource}): ${item.id}`)
+  }
+  return added
 }
 
 export async function main(argv = process.argv.slice(2)) {
@@ -309,6 +367,17 @@ export async function main(argv = process.argv.slice(2)) {
         console.log(`  [${p.score}] ${p.source}: ${p.title}`)
       return 0
     }
+    const budget = { ai: config.aiImagesPerRun }
+    const picture = (story, candidate, page, id) =>
+      findImage(story, candidate, page, {
+        id,
+        sources: config.images,
+        budget,
+        repoDir: opts.publish ? config.feedRepoDir : "",
+        siteUrl: config.siteUrl,
+        userAgent: `NewTabFeedBot/1.0 (+${config.siteUrl}/about.html)`,
+        log
+      })
     const made = await write({
       picks,
       opts,
@@ -316,7 +385,8 @@ export async function main(argv = process.argv.slice(2)) {
       topics,
       fetcher,
       log,
-      state
+      state,
+      picture
     })
     const upgraded = await upgradeExcerpts({
       state,
@@ -326,10 +396,18 @@ export async function main(argv = process.argv.slice(2)) {
       config,
       topics,
       fetcher,
-      log
+      log,
+      picture
     })
     if (upgraded) log(`${upgraded} excerpts replaced with summaries`)
     state.writes[day] = doneToday + made.length + upgraded
+    const pictured = await backfillImages({
+      state,
+      limit: config.imageBackfillPerRun,
+      picture,
+      log
+    })
+    if (pictured) log(`${pictured} older stories got a picture`)
     for (const file of writeDrafts(home, state.stories, state.social, config)) {
       log(`Social drafts: ${file}`)
     }

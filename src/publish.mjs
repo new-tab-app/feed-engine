@@ -9,6 +9,7 @@
  */
 import { execFileSync } from "node:child_process"
 import {
+  existsSync,
   mkdirSync,
   readdirSync,
   readFileSync,
@@ -43,10 +44,10 @@ export function imageFor(candidate, page) {
 }
 
 /** The feed's item and article for a summarised story */
-export function toFeedEntry(id, candidate, story, page) {
+export function toFeedEntry(id, candidate, story, page, found) {
   const words = story.body.split(/\s+/).length
   const readMinutes = Math.max(1, Math.round(words / WORDS_PER_MINUTE))
-  const picture = imageFor(candidate, page)
+  const picture = found ?? imageFor(candidate, page)
   const cover = {
     motif: story.cover.motif,
     ...(story.cover.word ? { word: story.cover.word } : {})
@@ -169,6 +170,14 @@ export function writeSite(repoDir, { index, articles }, { siteUrl, repoUrl }) {
     )
   }
   writeFileSync(join(repoDir, "rss.xml"), renderRss(index.items, { siteUrl }))
+  // AI pictures are saved here; drop those whose story has left the feed
+  const imageDir = join(repoDir, "images")
+  if (existsSync(imageDir)) {
+    const live = new Set(index.items.map((i) => `${i.id}.jpg`))
+    for (const file of readdirSync(imageDir)) {
+      if (!live.has(file)) rmSync(join(imageDir, file))
+    }
+  }
   writeFileSync(join(repoDir, ".nojekyll"), "")
   return readdirSync(join(repoDir, "articles")).length
 }

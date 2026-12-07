@@ -16,6 +16,7 @@ import { homedir } from "node:os"
 import { join } from "node:path"
 
 import { GEMINI_DEFAULT_MODEL } from "./gemini.mjs"
+import { DEFAULT_IMAGE_SOURCES } from "./images.mjs"
 
 const KEEP_DAYS = 7
 const LOCK_STALE_MS = 2 * 60 * 60 * 1000
@@ -43,6 +44,12 @@ export const DEFAULT_CONFIG = {
   model: "haiku",
   /** Gemini model */
   geminiModel: GEMINI_DEFAULT_MODEL,
+  /** Where pictures come from, tried in order (see images.mjs); [] for drawn covers only */
+  images: DEFAULT_IMAGE_SOURCES,
+  /** AI illustrations per run (Pollinations' free tier draws one every 45 s) */
+  aiImagesPerRun: 3,
+  /** Older stories without a picture that get one try per run */
+  imageBackfillPerRun: 10,
   maxWritesPerRun: 15,
   maxWritesPerDay: 120,
   perSource: 3,
