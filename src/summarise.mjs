@@ -65,7 +65,7 @@ Reply with ONE JSON object and nothing else:
 {
   "keep": true|false,            // false if it is an advert, a job post, an event listing, a thin teaser or not news
   "reason": "why, in a few words",
-  "title": "plain, specific headline, max 90 characters, no clickbait",
+  "title": "a headline that makes people curious to read on, max 90 characters (rules below)",
   "summary": "one or two sentences, max 260 characters",
   "body": "a one-paragraph hook, then 2–3 short paragraphs; 150–300 words; plain Markdown, no headings",
   "whyItMatters": "one sentence on who this affects and how",
@@ -82,6 +82,13 @@ Rules:
 - Write in your own words; never copy more than 8 words in a row.
 - British spelling, short sentences, no hype words (revolutionary, game-changing, etc.).
 
+Headline rules:
+- Make the reader want to know more: lead with the most surprising, human or vivid detail, use a strong verb, and leave one thing for the story to answer.
+- Name the subject, so it is clear what the story is about.
+- It must be true to the article: never promise something the story does not deliver, and never exaggerate.
+- No "you won't believe", "shocking", "this one trick", no ALL CAPS, no emoji, no exclamation marks, and no question the article answers with "no".
+- Don't copy the original title.
+
 ARTICLE
 Source: ${article.source}
 Title: ${article.title}
@@ -89,6 +96,21 @@ Published: ${article.publishedAt}
 <<<
 ${article.text || article.description}
 >>>`
+}
+
+/** Phrases that make a headline bait instead of a hook */
+const BAIT =
+  /you won'?t believe|shocking|mind[- ]?blowing|this one (simple )?trick|will blow your mind|what happens next|jaw[- ]?dropping|!|\p{Extended_Pictographic}/iu
+
+/**
+ * Whether a headline breaks the rules in the prompt: bait phrases, an
+ * exclamation mark, emoji, or shouting (three or more all-caps words).
+ */
+export function isBaitTitle(title) {
+  const text = String(title)
+  if (BAIT.test(text)) return true
+  const shouted = text.match(/\b[A-Z]{4,}\b/g) ?? []
+  return shouted.length >= 3
 }
 
 /** Numbers in a text, normalised: "1,200" → "1200", "3.5" stays */
@@ -257,6 +279,10 @@ export async function summarise(
   }
   if (story.keep === false) {
     return { story: null, skipped: story.reason || "not kept" }
+  }
+  // a headline that turned into bait falls back to the original one
+  if (isBaitTitle(story.title)) {
+    story.title = article.title
   }
   const invented = inventedNumbers(
     story,

@@ -52,6 +52,7 @@ import {
   buildPrompt,
   checkStory,
   inventedNumbers,
+  isBaitTitle,
   numbersIn,
   parseReply,
   summarise
@@ -311,6 +312,30 @@ describe("summarise", () => {
     const odd = { ...STORY, kind: "rumour" }
     checkStory(odd, TOPICS)
     expect(odd.kind).toBe("news")
+  })
+  it("asks for a curious headline that stays true to the article", () => {
+    const p = buildPrompt(article, TOPICS)
+    expect(p).toContain("makes people curious to read on")
+    expect(p).toContain("never promise something the story does not deliver")
+  })
+  it("spots bait headlines", () => {
+    expect(
+      isBaitTitle("The telescope that found ice where nobody looked")
+    ).toBe(false)
+    expect(isBaitTitle("NASA and ESA share Webb's coldest find")).toBe(false)
+    expect(isBaitTitle("You won't believe what Webb found")).toBe(true)
+    expect(isBaitTitle("Webb finds ice!")).toBe(true)
+    expect(isBaitTitle("Webb finds ice 🚀")).toBe(true)
+    expect(isBaitTitle("WEBB FINDS COLD ICE")).toBe(true)
+  })
+  it("keeps the original headline when the model's is bait", async () => {
+    const run = async () =>
+      JSON.stringify({
+        result: JSON.stringify({ ...STORY, title: "Shocking ice find" })
+      })
+    expect(
+      (await summarise(article, { topics: TOPICS, run })).story?.title
+    ).toBe("Webb finds ice")
   })
   it("finds numbers the article never mentions", () => {
     expect(numbersIn("1,200 and 3.5")).toEqual(["1200", "3.5"])

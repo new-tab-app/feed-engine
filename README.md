@@ -67,6 +67,7 @@ With the Claude API instead (at most 120 summaries a day, roughly 4,000 tokens i
   - The article text is untrusted, so the model gets no tools, and the text is fenced off in the prompt.
   - The reply must be JSON of the right shape with known topics.
   - **Every number in it must appear in the article**, or the story is dropped.
+  - **Headlines** are written to make people curious, but must stay true to the article. A headline with bait phrases ("you won't believe", "shocking"), an exclamation mark, emoji or shouting is replaced by the original one (`isBaitTitle`).
 - **Pictures:** only NASA's, credited, and only when they come with a description. Everything else gets a cover the extension draws.
 - **Kept:** 7 days of stories. Article text is never stored.
 
