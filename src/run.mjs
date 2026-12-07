@@ -281,7 +281,27 @@ export async function upgradeExcerpts({
  * Stories with no picture yet (published before pictures, or when every
  * source failed) get a few tries over later runs, newest first.
  */
-export async function backfillImages({ state, limit, picture, log }) {
+export async function backfillImages({
+  state,
+  limit,
+  picture,
+  log,
+  env = process.env
+}) {
+  // AI pictures made without a token carry a watermark: take them down
+  if (!env.POLLINATIONS_TOKEN) {
+    for (const entry of state.stories) {
+      if (entry.item.imageCredit === "AI-generated illustration") {
+        Object.assign(entry.item, {
+          image: "",
+          imageAlt: "",
+          imageCredit: undefined
+        })
+        Object.assign(entry.article, { image: "", imageAlt: "" })
+        delete entry.item.imageCredit
+      }
+    }
+  }
   if (limit <= 0) return 0
   const bare = state.stories
     .filter((s) => !s.item.image && (s.imageTries ?? 0) < MAX_IMAGE_TRIES)

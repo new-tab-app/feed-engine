@@ -115,7 +115,7 @@ describe("pictures", () => {
       id: "s1",
       budget,
       fetchImpl,
-      env: {},
+      env: { POLLINATIONS_TOKEN: "t" },
       repoDir: dir,
       siteUrl: "https://s.example",
       aiGapMs: 0,
@@ -207,5 +207,28 @@ describe("pictures", () => {
       })
     }
     expect(state.stories[0].imageTries).toBe(3)
+  })
+  it("takes down AI pictures when there's no token", async () => {
+    const entry = {
+      item: {
+        id: "a",
+        publishedAt: "x",
+        image: "https://s/images/a.jpg",
+        imageAlt: "i",
+        imageCredit: "AI-generated illustration"
+      },
+      article: { image: "https://s/images/a.jpg", imageAlt: "i" },
+      imageTries: 3
+    }
+    await backfillImages({
+      state: { stories: [entry] },
+      limit: 0,
+      picture: async () => null,
+      log() {},
+      env: {}
+    })
+    expect(entry.item.image).toBe("")
+    expect(entry.item.imageCredit).toBeUndefined()
+    expect(entry.article.image).toBe("")
   })
 })

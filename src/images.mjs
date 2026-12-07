@@ -6,7 +6,8 @@
  *   commons    Wikimedia Commons search (free licences only, no key)
  *   openverse  Openverse search (Creative Commons, no key; often throttled)
  *   pexels     Pexels search (free licence; only with a PEXELS_API_KEY secret)
- *   ai         an AI illustration from Pollinations (no key; slow, so capped per run)
+ *   ai         an AI illustration from Pollinations (needs a POLLINATIONS_TOKEN secret:
+ *              without one it adds a watermark)
  *
  * When none fits, the story keeps its drawn cover. Library pictures are linked
  * from their own CDN with a credit line naming the author and licence. AI
@@ -166,7 +167,8 @@ export async function fromAi(
   story,
   { fetchImpl, id, repoDir, siteUrl, env, aiGapMs = AI_GAP_MS }
 ) {
-  if (!repoDir) return null
+  // without a token Pollinations stamps its logo on the picture
+  if (!repoDir || !env.POLLINATIONS_TOKEN) return null
   const wait = env.POLLINATIONS_TOKEN ? 0 : lastAi + aiGapMs - Date.now()
   if (wait > 0) await new Promise((resolve) => setTimeout(resolve, wait))
   lastAi = Date.now()
