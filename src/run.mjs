@@ -5,7 +5,7 @@
  * pick the best new articles, summarise them, publish the feed and the site.
  *
  * Usage:
- *   node scripts/engine/run.mjs [--dry-run] [--no-summarise] [--no-publish] [--limit N] [--sources a,b]
+ *   node src/run.mjs [--dry-run] [--no-summarise] [--no-publish] [--limit N] [--sources a,b]
  *
  *   --dry-run        fetch and rank, print the picks, change nothing
  *   --no-summarise   use the sites' own descriptions instead of the Claude CLI
@@ -15,7 +15,7 @@
  *
  * Settings: config.json in the engine folder (see store.mjs). Log: engine.log there.
  */
-import { appendFileSync, readFileSync } from "node:fs"
+import { appendFileSync, mkdirSync, readFileSync } from "node:fs"
 import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
 
@@ -38,7 +38,7 @@ import {
 import { runClaude, summarise } from "./summarise.mjs"
 
 const HERE = dirname(fileURLToPath(import.meta.url))
-const REPO = join(HERE, "..", "..")
+const REPO = join(HERE, "..")
 const MAX_AGE_MS = 3 * 86_400_000
 
 export function parseArgs(argv) {
@@ -181,6 +181,7 @@ async function write({ picks, opts, config, topics, fetcher, log, state }) {
 export async function main(argv = process.argv.slice(2)) {
   const opts = parseArgs(argv)
   const home = engineHome()
+  mkdirSync(home, { recursive: true })
   const config = loadConfig(home)
   const logFile = join(home, "engine.log")
   const log = (line) => {

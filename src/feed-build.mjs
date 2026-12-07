@@ -5,7 +5,7 @@
  * feed.json index for everyone and one file per article for the reader view.
  *
  * Usage:
- *   node scripts/feed-build.mjs [feedDir=feed] [outDir=build/feed]
+ *   node src/feed-build.mjs [feedDir=feed] [outDir=build/feed]
  *
  * Input (see feed/README.md):
  *   feed/topics.json           [{ "id": "ai", "label": "AI" }, …]

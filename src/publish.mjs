@@ -11,7 +11,7 @@ import { execFileSync } from "node:child_process"
 import { mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs"
 import { join } from "node:path"
 
-import { buildFeed } from "../feed-build.mjs"
+import { buildFeed } from "./feed-build.mjs"
 import { renderAbout, renderIndex, renderRss, renderStory } from "./site.mjs"
 
 const WORDS_PER_MINUTE = 220

@@ -87,16 +87,7 @@ At most one shows per feed, never in the first four cards, always labelled "From
 ## Check and publish
 
 ```bash
-pnpm feed:build      # checks every file and builds build/feed (nothing uploaded)
+npm run build:hand-written   # checks every file and builds build/feed (nothing uploaded)
 ```
 
-Pull requests that touch `feed/` run the same check. Merging to `main` publishes automatically (also once a day, so scheduled articles go live and expired ones drop out). New articles reach users within about 30 minutes (the extension refreshes at most every 30 minutes; `feed.json` is cached for 5).
-
-One-time setup (repository → Settings → Secrets and variables → Actions):
-
-- `SUPABASE_URL` — `https://<project-ref>.supabase.co`
-- `SUPABASE_SERVICE_ROLE_KEY` — Supabase → Project settings → API keys → service role (secret: never put it in the extension or the repo)
-
-Then set `PLASMO_PUBLIC_FEED_URL=https://<project-ref>.supabase.co/storage/v1/object/public/feed` in `.env.production` when building the extension.
-
-To publish by hand: `SUPABASE_URL=… SUPABASE_SERVICE_ROLE_KEY=… pnpm feed:publish`.
+CI runs the same check on every push and pull request. The hourly Feed workflow merges these stories with the engine's own and publishes them to gh-pages. A story goes live at its `publishedAt` time and drops out at `expires`. Users see new stories within about 30 minutes: the extension refreshes at most every 30 minutes.

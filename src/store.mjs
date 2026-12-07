@@ -47,7 +47,17 @@ export const DEFAULT_CONFIG = {
   socialTopWeekly: 10
 }
 
-export function loadConfig(home) {
+/** Settings: NEWTAB_FEED_CONFIG names a file (the cloud run uses config/cloud.json), else config.json in the engine folder */
+export function loadConfig(home, env = process.env) {
+  if (env.NEWTAB_FEED_CONFIG) {
+    return withEnv(
+      {
+        ...DEFAULT_CONFIG,
+        ...JSON.parse(readFileSync(env.NEWTAB_FEED_CONFIG, "utf8"))
+      },
+      env
+    )
+  }
   const file = join(home, "config.json")
   if (!existsSync(file)) {
     mkdirSync(home, { recursive: true })

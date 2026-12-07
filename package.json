@@ -1,0 +1,25 @@
+{
+  "name": "feed-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Fetches, filters and summarises the news for the New Tab extension, and publishes the feed and news site to GitHub Pages.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/run.mjs",
+    "dry-run": "node src/run.mjs --dry-run",
+    "build:hand-written": "node src/feed-build.mjs feed build/feed",
+    "test": "vitest run",
+    "format": "prettier --write \"src/**/*.{mjs,json}\" \"tests/**/*.mjs\" \"*.{json,md}\"",
+    "format:check": "prettier --check \"src/**/*.{mjs,json}\" \"tests/**/*.mjs\""
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.17.0"
+  },
+  "devDependencies": {
+    "prettier": "3.2.4",
+    "vitest": "4.1.12"
+  }
+}

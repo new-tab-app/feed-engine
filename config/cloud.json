@@ -4,7 +4,7 @@
   "maxWritesPerRun": 15,
   "maxWritesPerDay": 120,
   "perSource": 3,
-  "feedRepoDir": ".",
+  "feedRepoDir": "site",
   "push": true,
   "socialTopDaily": 5,
   "socialTopWeekly": 10
