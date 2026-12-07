@@ -167,7 +167,7 @@ export function aiPrompt(story) {
     story.imageQuery ||
     [story.cover?.word, story.topics?.[0]].filter(Boolean).join(", ") ||
     "technology and science"
-  return `Minimal flat vector illustration of ${String(subject).toLowerCase()}, as an empty scene of objects and shapes, wide composition, calm pastel palette, soft light, plenty of empty space, magazine cover art`
+  return `Bold flat vector illustration of ${String(subject).toLowerCase()}, one clear central subject, simple geometric shapes, vivid contrasting colours, wide editorial magazine illustration`
 }
 
 /** Pollinations: draws an illustration and saves it into the site */

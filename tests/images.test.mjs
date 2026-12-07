@@ -156,7 +156,7 @@ describe("pictures", () => {
     expect(found).toBeNull()
     expect(called).toBe(false)
     expect(aiPrompt({ title: "T", imageQuery: "A Dam" })).toMatch(
-      /^Minimal flat vector illustration of a dam,/
+      /^Bold flat vector illustration of a dam,/
     )
     const named = aiPrompt({
       title: "Norman Foster says",
@@ -252,7 +252,7 @@ describe("watermarked pictures", () => {
       },
       article: { image: "x", imageAlt: "i" },
       pictureTries: 1,
-      ...(keyed ? { aiKeyedV3: true } : {})
+      ...(keyed ? { aiKeyedV4: true } : {})
     })
     const keyed = ai("k", true)
     const old = ai("o", false)
