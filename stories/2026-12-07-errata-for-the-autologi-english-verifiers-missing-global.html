@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Errors found in AutoLogi benchmark puzzle verifier · New Tab News</title>
-<meta name="description" content="Researchers audit the AutoLogi logic-puzzle verifier and find errors in 38 of 93 base puzzles, affecting evaluation scores for language models.">
+<title>Errors discovered in AutoLogi logic-puzzle verifier · New Tab News</title>
+<meta name="description" content="An audit of the AutoLogi benchmark revealed that program verifiers for 38 out of 93 base puzzles contained inconsistencies with the puzzle rules.">
 <link rel="canonical" href="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-errata-for-the-autologi-english-verifiers-missing-global.html">
 <link rel="alternate" type="application/rss+xml" title="New Tab News" href="https://new-tab-app.github.io/feed-engine/rss.xml">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Errors found in AutoLogi benchmark puzzle verifier · New Tab News">
-<meta property="og:description" content="Researchers audit the AutoLogi logic-puzzle verifier and find errors in 38 of 93 base puzzles, affecting evaluation scores for language models.">
+<meta property="og:title" content="Errors discovered in AutoLogi logic-puzzle verifier · New Tab News">
+<meta property="og:description" content="An audit of the AutoLogi benchmark revealed that program verifiers for 38 out of 93 base puzzles contained inconsistencies with the puzzle rules.">
 <meta property="og:url" content="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-errata-for-the-autologi-english-verifiers-missing-global.html">
-
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/MuseScore_3.6_in_full_screen.png/1280px-MuseScore_3.6_in_full_screen.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--bg:#f7f7f5;--fg:#16181d;--muted:#5d6370;--card:#fff;--line:#e3e4e8;--accent:#0f766e}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1115;--fg:#eceef2;--muted:#9aa1ad;--card:#171a21;--line:#2a2e38;--accent:#2dd4bf}}
@@ -39,14 +39,15 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
 <main>
 <article>
 <div class="meta">arXiv cs.LG · 2026-12-07</div>
-<h1>Errors found in AutoLogi benchmark puzzle verifier</h1>
-
-<p class="lede">Evaluating open-ended logic puzzles requires robust program verifiers to grade answers accurately. Researchers testing the English set of the AutoLogi benchmark discovered discrepancies where the official verifier accepted invalid answers or rejected correct ones based on the printed puzzle texts. By writing independent checkers for the 93 base puzzles, the team uncovered systemic inconsistencies.</p>
-<p>Out of the 93 base puzzles examined, 38 contained demonstrated verifier errors that conflicted with the puzzle text on complete tasks. The findings revealed unverified global scenario rules, mis-encoded constraints, mismatched format checks, and even task variants that lacked any valid solution.</p>
-<p>Running these independent checkers on 13,262 model outputs altered 695 labels, resulting in a net change of -2.68 points in the pass rate. The researchers have released their updated checker, findings, and corrected labels under an Apache-2.0 license to help improve future benchmark evaluations.</p>
-<div class="why"><strong>Why it matters.</strong> Affects AI researchers using the AutoLogi benchmark by providing corrected evaluation labels and an independent checker.</div>
-<h2>Key facts</h2><ul><li>38 of 93 base puzzles have demonstrated verifier errors.</li><li>Independent checkers altered 695 labels on model outputs.</li><li>Changes resulted in a net pass rate shift of -2.68 points.</li></ul>
-
+<h1>Errors discovered in AutoLogi logic-puzzle verifier</h1>
+<figure class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/MuseScore_3.6_in_full_screen.png/1280px-MuseScore_3.6_in_full_screen.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="MuseScore 3.6 in full screen, showing palettes panel with the expanded content of two of them, Clefs and Key Signatures."><figcaption class="meta">Photo: Pavel Fric / Wikimedia Commons, CC BY-SA 4.0</figcaption></figure>
+<p class="lede">Researchers auditing the AutoLogi benchmark for open-ended logic puzzles discovered significant discrepancies between the official program verifiers and the printed puzzle texts. While evaluating an English test set, the team found that official verifiers accepted invalid answers and rejected correct ones.</p>
+<p>To investigate, the authors examined the verifier code for 93 base puzzles underlying 698 tasks without executing it, writing independent checkers based directly on the text. They demonstrated verifier errors in 38 base puzzles, showing inconsistencies with the text on at least one complete task.</p>
+<p>Classifying the issues revealed global scenario rules that format checks ignored, constraints implemented differently from their textual descriptions, and even task variants that lacked any solution. Testing these findings on 13,262 model outputs altered 695 labels, resulting in a net pass rate change of -2.68 points.</p>
+<p>The authors have released their independent checker, puzzle findings, and corrected output labels under the Apache-2.0 license to help improve future benchmark evaluations.</p>
+<div class="why"><strong>Why it matters.</strong> This affects researchers using the AutoLogi benchmark by showing that program verifier bugs can distort AI model evaluation scores.</div>
+<h2>Key facts</h2><ul><li>38 of the 93 base puzzles have demonstrated verifier errors.</li><li>Findings include unverified global rules and misencoded constraints.</li><li>The independent checker altered 695 labels on model outputs.</li><li>The corrected labels and checker are released under Apache-2.0.</li></ul>
+<p class="tags"><span>machine learning</span><span>autologi</span><span>global</span><span>researchers</span></p>
 
 <p class="meta">Summary © New Tab. Original: arXiv cs.LG.</p>
 <p><a class="btn" href="https://arxiv.org/abs/2612.06329" rel="noopener">Read the full story on arXiv cs.LG</a></p>
