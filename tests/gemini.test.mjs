@@ -186,3 +186,15 @@ describe("excerpt upgrades", () => {
     ).toBe(0)
   })
 })
+
+describe("research pages", () => {
+  it("reads the abstract from citation_abstract, not the page's boilerplate", async () => {
+    const { extractArticle } = await import("../src/parse.mjs")
+    const abstract = "We study how a model's plans form. ".repeat(20).trim()
+    const html = `<html><head><meta name="citation_abstract" content="${abstract}"></head>
+<body><p>${"arXivLabs is a framework for collaborators. ".repeat(30)}</p></body></html>`
+    const page = extractArticle(html)
+    expect(page.text).toContain("We study how a model's plans form.")
+    expect(page.text).not.toContain("arXivLabs")
+  })
+})

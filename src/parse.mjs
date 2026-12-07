@@ -136,13 +136,17 @@ export function parseFeed(xml) {
 }
 
 function meta(html, key) {
-  const re = new RegExp(`<meta[^>]+(?:property|name)=["']${key}["'][^>]*>`, "i")
+  // attribute values may hold the other kind of quote (an abstract's "model's")
+  const re = new RegExp(
+    `<meta(?:\\s+[\\w:-]+=(?:"[^"]*"|'[^']*'))*?\\s+(?:property|name)=["']${key}["'](?:\\s+[\\w:-]+=(?:"[^"]*"|'[^']*'))*\\s*/?>`,
+    "i"
+  )
   const m = re.exec(html)
   if (!m) {
     return ""
   }
-  const c = /content=["']([^"']*)["']/i.exec(m[0])
-  return c ? decodeEntities(c[1]).trim() : ""
+  const c = /\scontent=(?:"([^"]*)"|'([^']*)')/i.exec(m[0])
+  return c ? decodeEntities(c[1] ?? c[2]).trim() : ""
 }
 
 /** The Article / NewsArticle object from the page's JSON-LD, if any */
@@ -199,7 +203,15 @@ export function extractArticle(html) {
   const page = String(html ?? "")
   const ld = jsonLd(page)
   const ldBody = typeof ld?.articleBody === "string" ? ld.articleBody : ""
-  const text = ldBody.length > 400 ? ldBody : paragraphs(page)
+  // research pages (arXiv, bioRxiv, journals) put the abstract in a citation tag;
+  // their visible paragraphs are mostly site boilerplate
+  const abstract = meta(page, "citation_abstract")
+  const text =
+    ldBody.length > 400
+      ? ldBody
+      : abstract.split(/\s+/).length >= 60
+        ? abstract
+        : paragraphs(page)
   return {
     title: meta(page, "og:title") || htmlToText(tag(page, ["title"])),
     description: meta(page, "og:description") || meta(page, "description"),

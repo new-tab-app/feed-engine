@@ -206,7 +206,7 @@ export async function upgradeExcerpts({
 }) {
   if (!runner || room <= 0) return 0
   const excerpts = state.stories
-    .filter((s) => s.article.license.startsWith("Excerpt"))
+    .filter((s) => s.article.license.startsWith("Excerpt") && !s.upgradeTried)
     .sort((a, b) => b.item.publishedAt.localeCompare(a.item.publishedAt))
     .slice(0, room)
   let upgraded = 0
@@ -241,7 +241,11 @@ export async function upgradeExcerpts({
     if (out.error) log(`  upgrade failed: ${item.id} (${out.error})`)
     if (out.skipped) log(`  upgrade not kept: ${item.id} (${out.skipped})`)
     if (out.error?.startsWith("rate limited")) break
-    if (!out.story?.topics?.length) continue
+    if (!out.story?.topics?.length) {
+      // the model judged it not worth a summary: don't spend quota on it again
+      if (out.skipped) entry.upgradeTried = true
+      continue
+    }
     Object.assign(entry, toFeedEntry(item.id, candidate, out.story, page))
     upgraded++
     log(`  ↑ ${item.id}`)
