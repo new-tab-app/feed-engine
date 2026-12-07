@@ -196,7 +196,7 @@ describe("pictures", () => {
     expect(n).toBe(1)
     expect(state.stories[0].item.image).toBe("https://i/dam.jpg")
     expect(state.stories[0].article.image).toBe("https://i/dam.jpg")
-    expect(state.stories[0].imageTries).toBe(1)
+    expect(state.stories[0].pictureTries).toBe(1)
     state.stories[0].item.image = ""
     for (let i = 0; i < 4; i++) {
       await backfillImages({
@@ -206,7 +206,7 @@ describe("pictures", () => {
         log() {}
       })
     }
-    expect(state.stories[0].imageTries).toBe(3)
+    expect(state.stories[0].pictureTries).toBe(3)
   })
   it("takes down AI pictures when there's no token", async () => {
     const entry = {
@@ -218,7 +218,7 @@ describe("pictures", () => {
         imageCredit: "AI-generated illustration"
       },
       article: { image: "https://s/images/a.jpg", imageAlt: "i" },
-      imageTries: 3
+      pictureTries: 3
     }
     await backfillImages({
       state: { stories: [entry] },
@@ -244,7 +244,7 @@ describe("watermarked pictures", () => {
         imageCredit: "AI-generated illustration"
       },
       article: { image: "x", imageAlt: "i" },
-      imageTries: 1,
+      pictureTries: 1,
       ...(keyed ? { aiKeyed: true } : {})
     })
     const keyed = ai("k", true)
@@ -258,7 +258,7 @@ describe("watermarked pictures", () => {
     })
     expect(keyed.item.image).toBe("https://s/images/k.jpg")
     expect(old.item.image).toBe("")
-    expect(old.imageTries).toBe(0)
+    expect(old.pictureTries).toBe(0)
   })
 })
 

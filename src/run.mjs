@@ -200,7 +200,7 @@ async function write({
       score: c.score,
       ...(story.imageQuery ? { imageQuery: story.imageQuery } : {}),
       ...(found?.imageSource === "ai" ? { aiKeyed: true } : {}),
-      ...(found ? {} : { imageTries: 1 })
+      ...(found ? {} : { pictureTries: 1 })
     })
     log(`  + ${id}`)
   }
@@ -271,7 +271,7 @@ export async function upgradeExcerpts({
       toFeedEntry(item.id, candidate, out.story, page, found ?? undefined),
       out.story.imageQuery ? { imageQuery: out.story.imageQuery } : {},
       found?.imageSource === "ai" ? { aiKeyed: true } : {},
-      found ? {} : { imageTries: (entry.imageTries ?? 0) + 1 }
+      found ? {} : { pictureTries: (entry.pictureTries ?? 0) + 1 }
     )
     upgraded++
     log(`  ↑ ${item.id}`)
@@ -300,11 +300,11 @@ export async function backfillImages({
     Object.assign(entry.item, { image: "", imageAlt: "" })
     delete entry.item.imageCredit
     Object.assign(entry.article, { image: "", imageAlt: "" })
-    entry.imageTries = 0
+    entry.pictureTries = 0
   }
   if (limit <= 0) return 0
   const bare = state.stories
-    .filter((s) => !s.item.image && (s.imageTries ?? 0) < MAX_IMAGE_TRIES)
+    .filter((s) => !s.item.image && (s.pictureTries ?? 0) < MAX_IMAGE_TRIES)
     .sort((a, b) => b.item.publishedAt.localeCompare(a.item.publishedAt))
     .slice(0, limit)
   let added = 0
@@ -317,7 +317,7 @@ export async function backfillImages({
       cover: item.cover
     }
     const found = await picture(story, { sourceId: "" }, null, item.id)
-    entry.imageTries = (entry.imageTries ?? 0) + 1
+    entry.pictureTries = (entry.pictureTries ?? 0) + 1
     if (!found) continue
     const fields = {
       image: found.image,
