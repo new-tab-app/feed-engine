@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>New Framework Learns Causal Graphs From Human Knowledge · New Tab News</title>
-<meta name="description" content="Researchers have proposed Mixture-of-Chains (MOC), a framework that treats human causal judgments as a primary source for learning causal graphs by handling noise and individual differences.">
+<meta name="description" content="Researchers have developed a method called Mixture-of-Chains to learn causal graphs directly from noisy human judgments by modeling them as latent causal chains.">
 <link rel="canonical" href="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-mixture-of-chains-learning-causal-graphs-from-human.html">
 <link rel="alternate" type="application/rss+xml" title="New Tab News" href="https://new-tab-app.github.io/feed-engine/rss.xml">
 <meta property="og:type" content="article">
 <meta property="og:title" content="New Framework Learns Causal Graphs From Human Knowledge · New Tab News">
-<meta property="og:description" content="Researchers have proposed Mixture-of-Chains (MOC), a framework that treats human causal judgments as a primary source for learning causal graphs by handling noise and individual differences.">
+<meta property="og:description" content="Researchers have developed a method called Mixture-of-Chains to learn causal graphs directly from noisy human judgments by modeling them as latent causal chains.">
 <meta property="og:url" content="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-mixture-of-chains-learning-causal-graphs-from-human.html">
-
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://new-tab-app.github.io/feed-engine/images/2026-12-07-mixture-of-chains-learning-causal-graphs-from-human.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--bg:#f7f7f5;--fg:#16181d;--muted:#5d6370;--card:#fff;--line:#e3e4e8;--accent:#0f766e}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1115;--fg:#eceef2;--muted:#9aa1ad;--card:#171a21;--line:#2a2e38;--accent:#2dd4bf}}
@@ -30,6 +30,7 @@ article{max-width:720px;margin:0 auto}article h1{font-size:32px;line-height:1.2;
 .lede{font-size:19px;font-weight:500}.why{border-left:4px solid var(--accent);padding:12px 16px;background:var(--card);border-radius:12px}
 .btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 18px;border-radius:999px;font-weight:600;text-decoration:none}
 .legal table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}.legal th,.legal td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+.tags span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;color:var(--muted)}
 footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:32px}
 </style>
 </head>
@@ -39,13 +40,14 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
 <article>
 <div class="meta">arXiv cs.LG · 2026-12-07</div>
 <h1>New Framework Learns Causal Graphs From Human Knowledge</h1>
-
-<p class="lede">Causal discovery typically relies heavily on data-driven methods, treating human input merely as auxiliary constraints. However, human causal knowledge provides valuable structural information, despite being heterogeneous and noisy across different individuals. Existing approaches often fail to capture this underlying structure properly, frequently resulting in unreliable or cyclic graphs.</p>
-<p>To address these limitations, researchers have introduced the Mixture-of-Chains framework. MOC directly learns causal graphs from human causal judgments by modeling them as a mixture of latent causal chains. Each individual chain represents a coherent pathway inside human belief structures, enabling the system to account for variations across different people and reasoning contexts.</p>
-<p>The framework adaptively extracts these chains from noisy inputs and integrates them to form a globally consistent causal graph. Experiments using synthetic Bayesian network benchmarks and real human data indicate that MOC can recover ground-truth causal structures effectively while remaining robust to input noise and inter-subject variability. Theoretical analysis further supports the recovery conditions for the method.</p>
-<p>These findings suggest that human knowledge can function as a primary source for causal structure learning rather than just a supplement to data-driven techniques. The approach highlights the potential of chain-level modeling for achieving more reliable causal discovery outcomes.</p>
-<div class="why"><strong>Why it matters.</strong> This research affects data scientists and researchers by establishing human knowledge as a primary, reliable input for building accurate causal graphs.</div>
-<h2>Key facts</h2><ul><li>Mixture-of-Chains (MOC) models human judgments as latent causal chains.</li><li>The framework handles noisy inputs and variations across individuals.</li><li>Experiments used synthetic Bayesian network benchmarks and real human data.</li></ul>
+<figure class="hero"><img src="https://new-tab-app.github.io/feed-engine/images/2026-12-07-mixture-of-chains-learning-causal-graphs-from-human.jpg" alt="Illustration: network graph diagram on a screen"><figcaption class="meta">AI-generated illustration</figcaption></figure>
+<p class="lede">Understanding cause and effect is a central challenge in data science and machine learning. While human causal knowledge provides valuable structural information, it is often noisy and varies significantly between individuals. Traditional approaches treat this input merely as auxiliary constraints, which frequently leads to unreliable or cyclic graphs.</p>
+<p>To address this limitation, researchers have proposed a new framework known as Mixture-of-Chains (MOC). This approach models human causal beliefs as a mixture of latent causal chains, where each individual chain represents a coherent pathway within human reasoning. By capturing these variations, the system can adaptively extract reliable pathways from inconsistent inputs.</p>
+<p>The framework then integrates these extracted chains into a globally consistent causal graph. Experiments conducted on synthetic Bayesian network benchmarks and real human datasets demonstrate that the method successfully recovers ground-truth causal structures while maintaining strong robustness against noise and inter-subject variability.</p>
+<p>These findings suggest that human knowledge can act as a primary source for causal structure learning rather than just a minor supplement to data-driven techniques. The approach opens up new possibilities for reliable causal discovery in complex domains.</p>
+<div class="why"><strong>Why it matters.</strong> This affects data scientists and researchers by offering a reliable way to incorporate human expertise directly into causal discovery models.</div>
+<h2>Key facts</h2><ul><li>Human causal knowledge often varies across individuals and contains noise.</li><li>Mixture-of-Chains models human input as a mixture of latent causal chains.</li><li>Tests on synthetic benchmarks and real human data show strong robustness to noise.</li></ul>
+<p class="tags"><span>causal discovery</span><span>global</span><span>researchers</span></p>
 
 <p class="meta">Summary © New Tab. Original: arXiv cs.LG.</p>
 <p><a class="btn" href="https://arxiv.org/abs/2612.06328" rel="noopener">Read the full story on arXiv cs.LG</a></p>

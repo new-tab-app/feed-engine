@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Evaluating Large Language Models on Decision Analysis Tasks · New Tab News</title>
-<meta name="description" content="Researchers test seven models on the classical Oil Wildcatter influence diagram to see how well they handle decision analysis. The results show that delegating computation to code drastically improves accuracy compared to direct answers.">
+<meta name="description" content="Researchers test seven language models on a classical decision problem, finding that writing code drastically outperforms direct in-context reasoning.">
 <link rel="canonical" href="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-how-large-language-models-can-autonomously-perform-decision.html">
 <link rel="alternate" type="application/rss+xml" title="New Tab News" href="https://new-tab-app.github.io/feed-engine/rss.xml">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Evaluating Large Language Models on Decision Analysis Tasks · New Tab News">
-<meta property="og:description" content="Researchers test seven models on the classical Oil Wildcatter influence diagram to see how well they handle decision analysis. The results show that delegating computation to code drastically improves accuracy compared to direct answers.">
+<meta property="og:description" content="Researchers test seven language models on a classical decision problem, finding that writing code drastically outperforms direct in-context reasoning.">
 <meta property="og:url" content="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-how-large-language-models-can-autonomously-perform-decision.html">
-<meta property="og:image" content="https://new-tab-app.github.io/feed-engine/images/2026-12-07-how-large-language-models-can-autonomously-perform-decision.jpg">
+<meta property="og:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/ASUS_PB278Q_%28PXL_20250914_223256075%29.jpg/1280px-ASUS_PB278Q_%28PXL_20250914_223256075%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--bg:#f7f7f5;--fg:#16181d;--muted:#5d6370;--card:#fff;--line:#e3e4e8;--accent:#0f766e}
@@ -30,6 +30,7 @@ article{max-width:720px;margin:0 auto}article h1{font-size:32px;line-height:1.2;
 .lede{font-size:19px;font-weight:500}.why{border-left:4px solid var(--accent);padding:12px 16px;background:var(--card);border-radius:12px}
 .btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 18px;border-radius:999px;font-weight:600;text-decoration:none}
 .legal table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}.legal th,.legal td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+.tags span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;color:var(--muted)}
 footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:32px}
 </style>
 </head>
@@ -39,12 +40,14 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
 <article>
 <div class="meta">arXiv cs.AI · 2026-12-07</div>
 <h1>Evaluating Large Language Models on Decision Analysis Tasks</h1>
-<figure class="hero"><img src="https://new-tab-app.github.io/feed-engine/images/2026-12-07-how-large-language-models-can-autonomously-perform-decision.jpg" alt="Illustration: Evaluating Large Language Models on Decision Analysis Tasks"><figcaption class="meta">AI-generated illustration</figcaption></figure>
-<p class="lede">A recent study investigates whether large language models can correctly perform decision analysis autonomously. Researchers tested seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct solution. When models computed answers directly in context, narrow single-step tasks worked reliably only after fixing a structured-output defect where a reasoning field must precede the numeric answer. However, integration across multiple steps consistently failed due to various mechanisms.</p>
-<p>The picture changed significantly when computation was delegated to code. Writing a program yielded a fully correct top-down answer in 82% of runs, compared to just 39% when answering directly. Given only a natural-language specification, the four strongest models wrote a correct solver passing 29 ground-truth tests in all 20 attempts, and correctly formulated four plain-English decision problems in 128 of 128 runs.</p>
-<p>Despite these successes, specific silent specification errors persisted. Models frequently treated sunk costs as decision-relevant, and some confused predictive values with sensitivities. The authors conclude that the fundamental boundary lies in specification and verification rather than arithmetic. They propose a clear design principle: the model determines what to compute, external code computes it, and automated checks verify the final correctness.</p>
-<div class="why"><strong>Why it matters.</strong> This affects software engineers and AI developers by showing how to safely delegate complex multi-step reasoning and calculations to external code.</div>
-<h2>Key facts</h2><ul><li>Seven models from four providers were tested on the Oil Wildcatter influence diagram.</li><li>Writing a program yielded a correct top-down answer in 82% of runs.</li><li>Direct answering achieved correctness in 39% of runs.</li><li>The strongest models wrote a solver passing 29 ground-truth tests in 20 of 20 attempts.</li></ul>
+<figure class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/ASUS_PB278Q_%28PXL_20250914_223256075%29.jpg/1280px-ASUS_PB278Q_%28PXL_20250914_223256075%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="An ASUS PB278Q computer monitor displaying the Wikipedia multi-language homepage. The monitor is running at its native 2560x1440 resolution. Firefox is showing wikipedia.org at 200% zoom in fullscree…"><figcaption class="meta">Photo: Hayden Schiff / Wikimedia Commons, CC BY 4.0</figcaption></figure>
+<p class="lede">Can a large language model autonomously perform decision analysis correctly? A new study tests seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer.</p>
+<p>When computation is done directly in context, narrow single-step tasks are reliable once a structured-output defect is fixed. However, integration across steps fails through several distinct mechanisms, and one representation can make a step numerically ill-conditioned.</p>
+<p>Delegated to code, the picture changes significantly. Across the seven models, writing a program yields a fully correct top-down answer in 82% of runs, compared to just 39% when answering directly.</p>
+<p>Despite code execution improvements, models still struggle with silent specification errors. These include treating a sunk cost as decision-relevant and entering a positive predictive value where a sensitivity is required. The study concludes that the main boundary lies in specification and verification rather than arithmetic.</p>
+<div class="why"><strong>Why it matters.</strong> This affects software engineers and researchers using AI for complex problem-solving by highlighting reliability limits in decision tasks.</div>
+<h2>Key facts</h2><ul><li>Seven models from four providers were tested on a classical problem.</li><li>Writing a program yielded a fully correct top-down answer in 82% of runs.</li><li>Direct answering achieved a correct answer in 39% of runs.</li></ul>
+<p class="tags"><span>artificial intelligence</span><span>global</span><span>researchers</span></p>
 
 <p class="meta">Summary © New Tab. Original: arXiv cs.AI.</p>
 <p><a class="btn" href="https://arxiv.org/abs/2612.06327" rel="noopener">Read the full story on arXiv cs.AI</a></p>

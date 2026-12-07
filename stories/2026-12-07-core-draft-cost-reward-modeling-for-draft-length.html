@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CoRe-Draft optimizes speculative decoding batch throughput · New Tab News</title>
-<meta name="description" content="Researchers introduce CoRe-Draft, a framework that dynamically routes draft lengths in batched speculative decoding to improve LLM serving throughput by up to 44.6 percent.">
+<title>CoRe-Draft optimizes speculative decoding for large language models · New Tab News</title>
+<meta name="description" content="Researchers introduce CoRe-Draft, a cost-reward framework that optimizes draft length selection in batched speculative decoding to boost throughput.">
 <link rel="canonical" href="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-core-draft-cost-reward-modeling-for-draft-length.html">
 <link rel="alternate" type="application/rss+xml" title="New Tab News" href="https://new-tab-app.github.io/feed-engine/rss.xml">
 <meta property="og:type" content="article">
-<meta property="og:title" content="CoRe-Draft optimizes speculative decoding batch throughput · New Tab News">
-<meta property="og:description" content="Researchers introduce CoRe-Draft, a framework that dynamically routes draft lengths in batched speculative decoding to improve LLM serving throughput by up to 44.6 percent.">
+<meta property="og:title" content="CoRe-Draft optimizes speculative decoding for large language models · New Tab News">
+<meta property="og:description" content="Researchers introduce CoRe-Draft, a cost-reward framework that optimizes draft length selection in batched speculative decoding to boost throughput.">
 <meta property="og:url" content="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-core-draft-cost-reward-modeling-for-draft-length.html">
-
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--bg:#f7f7f5;--fg:#16181d;--muted:#5d6370;--card:#fff;--line:#e3e4e8;--accent:#0f766e}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1115;--fg:#eceef2;--muted:#9aa1ad;--card:#171a21;--line:#2a2e38;--accent:#2dd4bf}}
@@ -30,6 +30,7 @@ article{max-width:720px;margin:0 auto}article h1{font-size:32px;line-height:1.2;
 .lede{font-size:19px;font-weight:500}.why{border-left:4px solid var(--accent);padding:12px 16px;background:var(--card);border-radius:12px}
 .btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 18px;border-radius:999px;font-weight:600;text-decoration:none}
 .legal table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}.legal th,.legal td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+.tags span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;color:var(--muted)}
 footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:32px}
 </style>
 </head>
@@ -38,14 +39,14 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
 <main>
 <article>
 <div class="meta">arXiv cs.LG · 2026-12-07</div>
-<h1>CoRe-Draft optimizes speculative decoding batch throughput</h1>
-
-<p class="lede">Large language models traditionally generate text one token at a time, limiting parallel processing within single requests. Speculative decoding speeds this up by generating multiple candidate tokens in advance and verifying them together. While this works well for low traffic, large batches change the dynamic because the verification step becomes a bottleneck and long drafts yield diminishing returns.</p>
-<p>To address this, researchers have developed a method called CoRe-Draft. Instead of treating draft length as an independent choice for each request, the framework views it as a batch-level optimization problem. At every verification step, it evaluates workload features to estimate latency and calculates expected token progress using probabilities from the draft model.</p>
-<p>It then solves a fractional optimization problem to select optimal draft lengths for every active request simultaneously. This balances the overall verification workload and determines how resources are distributed across the entire batch.</p>
-<p>Evaluations across different target models and datasets show clear performance improvements. When tested at a batch size of 32, CoRe-Draft outperforms a standard 16-token draft policy across all evaluated target models, delivering throughput gains between 12.2 percent and 44.6 percent.</p>
-<div class="why"><strong>Why it matters.</strong> This affects AI engineers and infrastructure providers by significantly improving the serving efficiency and throughput of large language models.</div>
-<h2>Key facts</h2><ul><li>CoRe-Draft is a cost-reward framework for draft length routing in batched speculative decoding.</li><li>It estimates candidate latency and expected token progress from draft model probabilities.</li><li>Tests at batch size 32 show throughput gains ranging from 12.2 percent to 44.6 percent.</li></ul>
+<h1>CoRe-Draft optimizes speculative decoding for large language models</h1>
+<figure class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Part of Epstein Files released by the DOJ on December 19 2025"><figcaption class="meta">Photo: Federal Bureau of Investigation / Wikimedia Commons, Public domain</figcaption></figure>
+<p class="lede">Autoregressive large language models traditionally generate one token per target model step, limiting parallel work. Speculative decoding speeds this up by drafting and verifying multiple tokens at once. However, in large batches, longer drafts increase the verification workload while offering diminishing returns, turning draft length selection into a complex tradeoff.</p>
+<p>To solve this, researchers have developed CoRe-Draft, a cost-reward framework designed for batched speculative decoding. At each verification step, the system estimates candidate action latencies from workload features and calculates expected token progress using draft model probabilities. It then solves a fractional optimization problem to select optimal draft lengths across all active requests.</p>
+<p>Evaluations across various target models and datasets demonstrate clear performance improvements. Compared to a static 16-token draft length policy at a batch size of 32, CoRe-Draft achieves throughput gains ranging between 12.2% and 44.6% across all tested target models.</p>
+<div class="why"><strong>Why it matters.</strong> This improves efficiency for developers and organisations running large-scale language model inference workloads.</div>
+<h2>Key facts</h2><ul><li>CoRe-Draft balances verification workload and batch allocation.</li><li>It uses draft probabilities to estimate expected token progress.</li><li>Evaluations show throughput gains of 12.2% to 44.6% at batch size 32.</li></ul>
+<p class="tags"><span>machine learning</span><span>global</span><span>developers</span></p>
 
 <p class="meta">Summary © New Tab. Original: arXiv cs.LG.</p>
 <p><a class="btn" href="https://arxiv.org/abs/2612.06332" rel="noopener">Read the full story on arXiv cs.LG</a></p>
