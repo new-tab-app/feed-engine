@@ -3,6 +3,7 @@
  * @description The public news site: a front page, one page per story (with
  * share previews), an about page and an RSS feed. Plain HTML, no scripts.
  */
+import { marked } from "marked"
 
 export function esc(text) {
   return String(text ?? "")
@@ -56,6 +57,7 @@ header a.brand{font-weight:800;font-size:20px;color:var(--fg);text-decoration:no
 article{max-width:720px;margin:0 auto}article h1{font-size:32px;line-height:1.2;margin:8px 0 16px}
 .lede{font-size:19px;font-weight:500}.why{border-left:4px solid var(--accent);padding:12px 16px;background:var(--card);border-radius:12px}
 .btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 18px;border-radius:999px;font-weight:600;text-decoration:none}
+.legal table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}.legal th,.legal td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
 footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:32px}
 `
 
@@ -106,7 +108,7 @@ ${image ? `<meta property="og:image" content="${esc(image)}">` : ""}
 <main>
 ${body}
 </main>
-<footer>Short summaries of what's new in tech, science and culture, linking to the original reporting. Made by New Tab. <a href="${esc(siteUrl)}/about.html">How it works</a>.</footer>
+<footer>Short summaries of what's new in tech, science and culture, linking to the original reporting. Made by New Tab. <a href="${esc(siteUrl)}/about.html">How it works</a> · <a href="${esc(siteUrl)}/privacy.html">Privacy</a> · <a href="${esc(siteUrl)}/terms.html">Terms</a>.</footer>
 </body>
 </html>
 `
@@ -167,7 +169,7 @@ ${article.sourceUrl ? `<p><a class="btn" href="${esc(article.sourceUrl)}" rel="n
 
 export function renderAbout({
   siteUrl,
-  repoUrl = "https://github.com/iAmSauravSharan/new-tab-feed"
+  repoUrl = "https://github.com/new-tab-app/feed-engine"
 }) {
   return page({
     title: "About New Tab News",
@@ -179,6 +181,21 @@ export function renderAbout({
 <p>Each pick is summarised in a few short paragraphs by an AI model, then checked: every number in a summary must appear in the original. Every story links to the original article, which is where the full reporting is.</p>
 <p>Our fetcher identifies itself as <code>NewTabFeedBot</code>, follows robots.txt, and waits between requests to the same site. Publishers who'd rather not be included can open an issue on <a href="${esc(repoUrl)}/issues">GitHub</a>.</p>
 </article>`
+  })
+}
+
+/**
+ * A legal page (privacy policy, terms) from our own Markdown in legal/.
+ * The Markdown is ours, not web text, so marked's HTML goes in as it is.
+ */
+export function renderLegal(markdown, { siteUrl, slug }) {
+  const title = (markdown.match(/^# (.+)$/m)?.[1] ?? slug).trim()
+  return page({
+    title,
+    description: `${title}: what the New Tab extension stores and why.`,
+    url: `${siteUrl}/${slug}.html`,
+    siteUrl,
+    body: `<article class="legal">${marked.parse(markdown)}</article>`
   })
 }
 

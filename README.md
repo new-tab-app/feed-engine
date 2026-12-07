@@ -4,12 +4,12 @@ The news feed behind the New Tab browser extension. Every hour it does the follo
 
 1. Checks the news sources that are due.
 2. Skips what isn't news and merges the same story reported by several sites.
-3. Ranks the rest, and has Claude write a short summary of the best few.
+3. Ranks the rest, and has an AI model write a short summary of the best few: Gemini's free tier by default, or Claude.
 4. Publishes the feed and a small news site to GitHub Pages.
 
 ```
 src/sources.json ─► fetch (http.mjs) ─► parse (parse.mjs) ─► filter + rank (filter.mjs)
-     ─► page text (parse.mjs) ─► Claude (summarise.mjs / api.mjs) ─► checks
+     ─► page text (parse.mjs) ─► Gemini / Claude (gemini.mjs, api.mjs, summarise.mjs) ─► checks
      ─► state (store.mjs) ─► feed + site (publish.mjs, site.mjs) ─► gh-pages
                          └─► social drafts (social.mjs)
 ```
@@ -18,34 +18,43 @@ src/sources.json ─► fetch (http.mjs) ─► parse (parse.mjs) ─► filter 
 
 | Branch     | Holds                                                                                                                                                                                       |
 | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `main`     | The engine, its tests, the source list, the hand-written stories (`feed/`) and the workflows                                                                                                |
+| `main`     | The engine, its tests, the source list, the hand-written stories (`feed/`), the legal pages (`legal/`) and the workflows                                                                    |
 | `gh-pages` | What the hourly run writes, served by Pages: `feed.json` and `articles/` (read by the extension), `index.html`, `stories/`, `rss.xml`, and `state/` (the engine's memory and social drafts) |
 
 ## Setup on GitHub
 
 1. **Settings → General:** the repository must be **public**. Free Actions minutes and Pages both need it.
 2. **Settings → Pages:** deploy from branch **`gh-pages`**, folder `/ (root)`.
-3. **Settings → Secrets and variables → Actions → Secrets:** add `ANTHROPIC_API_KEY`. Without it, runs publish the sites' own descriptions, marked as excerpts.
-4. Optional: **Variables → `FEED_MODEL`** picks the model. The default is `claude-opus-5-5`. `claude-haiku-5-5` costs far less (see Cost).
+3. **Free summaries:** make a Gemini API key at [aistudio.google.com/apikey](https://aistudio.google.com/apikey) (a Google account, no card). Add it under **Settings → Secrets and variables → Actions → Secrets** as `GEMINI_API_KEY`.
+4. Optional: **Variables → `FEED_GEMINI_MODEL`** picks the Gemini model. The default is `gemini-flash-lite-latest`, which has the most generous free limits.
 5. **Actions → Feed → Run workflow** to try it now. After that it runs every hour, at :17 past.
+
+Without any key, runs publish the sites' own descriptions, marked as excerpts. To use Claude instead (paid), add `ANTHROPIC_API_KEY` and leave `GEMINI_API_KEY` out; `FEED_MODEL` picks the Claude model (default `claude-haiku-5-5`).
 
 The extension reads `https://<owner>.github.io/<repo>/feed.json`. Set `PLASMO_PUBLIC_FEED_URL` in the extension's build to that address, without `feed.json`. The site address and the "ask to be left out" link are worked out from the repository's owner and name.
 
-**Cost.** Actions and Pages are free for a public repository. Summaries are billed by the Claude API. With the defaults (at most 120 summaries a day, roughly 4,000 tokens in and 600 out each), `claude-opus-5-5` costs about $3 a day (around $100 a month). `claude-haiku-5-5` costs about $0.10 a day (around $3 a month). Lower `maxWritesPerDay` in `config/cloud.json` to cap it further.
+**Cost.** Actions and Pages are free for a public repository. With a Gemini key, summaries are free too:
 
-**Security.** The API key is a repository secret: never print it in a workflow step. Workflows started by pull requests from forks don't receive secrets, and the CI workflow uses none.
+- The free tier allows about 15 requests a minute and a few hundred a day. Check the current limits for your key in AI Studio. The engine makes at most 15 a run and 120 a day (`maxWritesPerRun`, `maxWritesPerDay`), spaced 4.5 seconds apart.
+- If the day's quota runs out, the rest of that run is published as excerpts, and summaries resume the next day.
+- On the free tier Google may use what it's sent to improve its products. That's only the public articles and our prompt, never anything about the extension's users.
+
+With the Claude API instead (at most 120 summaries a day, roughly 4,000 tokens in and 600 out each), `claude-haiku-5-5` costs about $0.10 a day (around $3 a month), and `claude-opus-5-5` about $3 a day.
+
+**Security.** The API keys are repository secrets: never print it in a workflow step. Workflows started by pull requests from forks don't receive secrets, and the CI workflow uses none.
 
 ## Settings (`config/cloud.json`)
 
-| Setting                              | Default     | What it does                                                                                                                 |
-| ------------------------------------ | ----------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| `summariser`                         | `"api"`     | `"api"`: Claude API. `"claude"`: the Claude CLI (running at home). `"none"`: the sites' own descriptions, marked as excerpts |
-| `model`                              | per file    | Overridden by the `FEED_MODEL` variable                                                                                      |
-| `maxWritesPerRun`, `maxWritesPerDay` | `15`, `120` | Summaries per run and per day                                                                                                |
-| `perSource`                          | `3`         | At most this many picks from one site per run                                                                                |
-| `feedRepoDir`                        | `"site"`    | Where the gh-pages checkout is                                                                                               |
-| `push`                               | `true`      | `false` commits but doesn't push                                                                                             |
-| `socialTopDaily`, `socialTopWeekly`  | `5`, `10`   | Size of the social drafts                                                                                                    |
+| Setting                              | Default                      | What it does                                                                                                                                                                                                                                               |
+| ------------------------------------ | ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `summariser`                         | `"auto"`                     | `"auto"`: Gemini if `GEMINI_API_KEY` is set, else the Claude API if `ANTHROPIC_API_KEY` is set, else excerpts. `"gemini"`, `"api"`: only that one. `"claude"`: the Claude CLI (running at home). `"none"`: the sites' own descriptions, marked as excerpts |
+| `geminiModel`                        | `"gemini-flash-lite-latest"` | Overridden by the `FEED_GEMINI_MODEL` variable                                                                                                                                                                                                             |
+| `model`                              | `"claude-haiku-5-5"`         | The Claude model. Overridden by the `FEED_MODEL` variable                                                                                                                                                                                                  |
+| `maxWritesPerRun`, `maxWritesPerDay` | `15`, `120`                  | Summaries per run and per day                                                                                                                                                                                                                              |
+| `perSource`                          | `3`                          | At most this many picks from one site per run                                                                                                                                                                                                              |
+| `feedRepoDir`                        | `"site"`                     | Where the gh-pages checkout is                                                                                                                                                                                                                             |
+| `push`                               | `true`                       | `false` commits but doesn't push                                                                                                                                                                                                                           |
+| `socialTopDaily`, `socialTopWeekly`  | `5`, `10`                    | Size of the social drafts                                                                                                                                                                                                                                  |
 
 ## What it fetches, skips and keeps
 
@@ -60,6 +69,10 @@ The extension reads `https://<owner>.github.io/<repo>/feed.json`. Set `PLASMO_PU
   - **Every number in it must appear in the article**, or the story is dropped.
 - **Pictures:** only NASA's, credited, and only when they come with a description. Everything else gets a cover the extension draws.
 - **Kept:** 7 days of stories. Article text is never stored.
+
+## Privacy policy and terms
+
+`legal/privacy.md` and `legal/terms.md` are the New Tab extension's privacy policy and terms of use. Every run publishes them as `privacy.html` and `terms.html`, which the extension and its Chrome Web Store listing link to. Edit them here, and change the "Last updated" line when you do.
 
 ## Social drafts
 

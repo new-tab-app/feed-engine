@@ -1,18 +1,35 @@
 /**
  * @file publish.mjs
- * @description Writing the feed and the site into the new-tab-feed clone, and pushing it.
+ * @description Writing the feed and the site into the gh-pages clone, and pushing it.
  *
  * Output (served by GitHub Pages):
  *   feed.json, articles/<id>.json     what the extension reads
  *   index.html, stories/<id>.html     the public site
- *   about.html, rss.xml, .nojekyll
+ *   about.html, privacy.html, terms.html, rss.xml, .nojekyll
  */
 import { execFileSync } from "node:child_process"
-import { mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs"
-import { join } from "node:path"
+import {
+  mkdirSync,
+  readdirSync,
+  readFileSync,
+  rmSync,
+  writeFileSync
+} from "node:fs"
+import { dirname, join } from "node:path"
+import { fileURLToPath } from "node:url"
 
 import { buildFeed } from "./feed-build.mjs"
-import { renderAbout, renderIndex, renderRss, renderStory } from "./site.mjs"
+import {
+  renderAbout,
+  renderIndex,
+  renderLegal,
+  renderRss,
+  renderStory
+} from "./site.mjs"
+
+/** The extension's privacy policy and terms, published with the site (sources in legal/) */
+const LEGAL_DIR = join(dirname(fileURLToPath(import.meta.url)), "..", "legal")
+const LEGAL_PAGES = ["privacy", "terms"]
 
 const WORDS_PER_MINUTE = 220
 const MAX_ITEMS = 200
@@ -144,6 +161,13 @@ export function writeSite(repoDir, { index, articles }, { siteUrl, repoUrl }) {
     renderIndex(index.items, { siteUrl })
   )
   writeFileSync(join(repoDir, "about.html"), renderAbout({ siteUrl, repoUrl }))
+  for (const slug of LEGAL_PAGES) {
+    const md = readFileSync(join(LEGAL_DIR, `${slug}.md`), "utf8")
+    writeFileSync(
+      join(repoDir, `${slug}.html`),
+      renderLegal(md, { siteUrl, slug })
+    )
+  }
   writeFileSync(join(repoDir, "rss.xml"), renderRss(index.items, { siteUrl }))
   writeFileSync(join(repoDir, ".nojekyll"), "")
   return readdirSync(join(repoDir, "articles")).length

@@ -36,6 +36,10 @@ jobs:
 
       - name: Run the engine
         env:
+          # free summaries: Gemini's free tier (used first when set)
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FEED_GEMINI_MODEL: ${{ vars.FEED_GEMINI_MODEL }}
+          # paid alternative: the Claude API
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           FEED_MODEL: ${{ vars.FEED_MODEL }}
           FEED_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}

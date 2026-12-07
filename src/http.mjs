@@ -5,7 +5,7 @@
  */
 
 export const USER_AGENT =
-  "NewTabFeedBot/1.0 (+https://iamsauravsharan.github.io/new-tab-feed/about.html)"
+  "NewTabFeedBot/1.0 (+https://new-tab-app.github.io/feed-engine/about.html)"
 const MAX_BYTES = 2 * 1024 * 1024
 const TIMEOUT_MS = 20_000
 const SAME_HOST_GAP_MS = 2_000

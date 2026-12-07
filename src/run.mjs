@@ -20,6 +20,7 @@ import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
 
 import { runApi } from "./api.mjs"
+import { runGemini } from "./gemini.mjs"
 import { canonicalUrl, dedupe, ignoreReason, rank, storyId } from "./filter.mjs"
 import { createFetcher, mapLimit } from "./http.mjs"
 import { extractArticle, limitWords, parseFeed } from "./parse.mjs"
@@ -131,13 +132,21 @@ function fallbackStory(candidate, topics) {
 /** The CLI on your computer, the API in the cloud, or none (excerpts only) */
 /** @param {{ summariser: string }} config @param {Record<string, string | undefined>} [env] */
 export function pickRunner(config, env = process.env) {
-  if (config.summariser === "claude") return runClaude
-  if (config.summariser === "api" && env.ANTHROPIC_API_KEY) return runApi
+  const { summariser } = config
+  if (summariser === "claude") return runClaude
+  if ((summariser === "gemini" || summariser === "auto") && env.GEMINI_API_KEY)
+    return runGemini
+  if ((summariser === "api" || summariser === "auto") && env.ANTHROPIC_API_KEY)
+    return runApi
   return null
 }
 
 async function write({ picks, opts, config, topics, fetcher, log, state }) {
   const made = []
+  const runner = pickRunner(config)
+  const model = runner === runGemini ? config.geminiModel : config.model
+  /** Set once the free quota is used up: the rest of the run uses excerpts */
+  let limited = false
   for (const c of picks) {
     let page = null
     try {
@@ -156,16 +165,19 @@ async function write({ picks, opts, config, topics, fetcher, log, state }) {
       description: page?.description || c.description
     }
     let story = null
-    const runner = pickRunner(config)
-    if (opts.summarise && runner) {
+    if (opts.summarise && runner && !limited) {
       const out = await summarise(article, {
         topics,
         run: runner,
-        config: { command: config.claudeCommand, model: config.model }
+        config: { command: config.claudeCommand, model }
       })
       if (out.skipped) log(`  not kept: ${c.title} (${out.skipped})`)
       if (out.error) log(`  summary failed: ${c.title} (${out.error})`)
       story = out.story
+      if (out.error?.startsWith("rate limited")) {
+        limited = true
+        story = fallbackStory(article, topics)
+      }
     } else {
       story = fallbackStory(article, topics)
     }
@@ -255,7 +267,7 @@ export async function main(argv = process.argv.slice(2)) {
       )
     } else if (opts.publish) {
       log(
-        'Not published: set "feedRepoDir" in config.json to your new-tab-feed clone'
+        'Not published: set "feedRepoDir" in config.json to your gh-pages clone'
       )
     }
     return 0

@@ -1,6 +1,7 @@
 {
-  "summariser": "api",
-  "model": "claude-opus-5-5",
+  "summariser": "auto",
+  "geminiModel": "gemini-flash-lite-latest",
+  "model": "claude-haiku-5-5",
   "maxWritesPerRun": 15,
   "maxWritesPerDay": 120,
   "perSource": 3,

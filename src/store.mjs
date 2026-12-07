@@ -15,6 +15,8 @@ import {
 import { homedir } from "node:os"
 import { join } from "node:path"
 
+import { GEMINI_DEFAULT_MODEL } from "./gemini.mjs"
+
 const KEEP_DAYS = 7
 const LOCK_STALE_MS = 2 * 60 * 60 * 1000
 
@@ -30,18 +32,25 @@ export function engineHome(env = process.env, platform = process.platform) {
 }
 
 export const DEFAULT_CONFIG = {
-  /** "claude": the Claude CLI; "api": the Claude API (ANTHROPIC_API_KEY); "none": the sites' own descriptions */
+  /**
+   * "claude": the Claude CLI; "gemini": Gemini's free tier (GEMINI_API_KEY);
+   * "api": the Claude API (ANTHROPIC_API_KEY); "auto": Gemini if its key is set,
+   * else the Claude API if its key is set; "none": the sites' own descriptions
+   */
   summariser: "claude",
   claudeCommand: "claude",
+  /** Claude model (CLI or API) */
   model: "haiku",
+  /** Gemini model */
+  geminiModel: GEMINI_DEFAULT_MODEL,
   maxWritesPerRun: 15,
   maxWritesPerDay: 120,
   perSource: 3,
-  /** Folder of your clone of the new-tab-feed repository */
+  /** Folder of your clone of the gh-pages branch */
   feedRepoDir: "",
-  siteUrl: "https://iamsauravsharan.github.io/new-tab-feed",
+  siteUrl: "https://new-tab-app.github.io/feed-engine",
   /** Where publishers can ask to be left out */
-  repoUrl: "https://github.com/iAmSauravSharan/new-tab-feed",
+  repoUrl: "https://github.com/new-tab-app/feed-engine",
   push: true,
   socialTopDaily: 5,
   socialTopWeekly: 10
@@ -70,12 +79,13 @@ export function loadConfig(home, env = process.env) {
   })
 }
 
-/** FEED_MODEL, FEED_SITE_URL and FEED_REPO_URL override the file (set by the cloud workflow) */
+/** FEED_MODEL, FEED_GEMINI_MODEL, FEED_SITE_URL and FEED_REPO_URL override the file (set by the cloud workflow) */
 /** @param {any} config @param {Record<string, string | undefined>} [env] @returns {any} */
 export function withEnv(config, env = process.env) {
   return {
     ...config,
     ...(env.FEED_MODEL ? { model: env.FEED_MODEL } : {}),
+    ...(env.FEED_GEMINI_MODEL ? { geminiModel: env.FEED_GEMINI_MODEL } : {}),
     ...(env.FEED_SITE_URL
       ? { siteUrl: env.FEED_SITE_URL.replace(/\/$/, "") }
       : {}),

@@ -16,7 +16,8 @@
     "format:check": "prettier --check \"src/**/*.{mjs,json}\" \"tests/**/*.mjs\""
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "1.17.0"
+    "@anthropic-ai/sdk": "1.17.0",
+    "marked": "15.0.12"
   },
   "devDependencies": {
     "prettier": "3.2.4",
