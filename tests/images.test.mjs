@@ -245,7 +245,7 @@ describe("watermarked pictures", () => {
       },
       article: { image: "x", imageAlt: "i" },
       pictureTries: 1,
-      ...(keyed ? { aiKeyed: true } : {})
+      ...(keyed ? { aiKeyedV2: true } : {})
     })
     const keyed = ai("k", true)
     const old = ai("o", false)

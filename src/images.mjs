@@ -159,7 +159,7 @@ export async function fromPexels(query, { fetchImpl, env }) {
 /** The words an illustration is drawn from */
 export function aiPrompt(story) {
   const subject = story.imageQuery || story.cover?.word || story.title
-  return `Editorial illustration for a news story: ${subject}. ${story.summary ?? ""} Modern, clean, flat colours, soft light, no text, no letters, no logos, no faces of real people.`
+  return `Editorial illustration for a news story: ${subject}. ${story.summary ?? ""} Show objects, places, machines or abstract shapes, not people: no portraits, no faces, no recognisable person. Modern, clean, flat colours, soft light. No text, letters, logos, coins or currency symbols.`
 }
 
 /** Pollinations: draws an illustration and saves it into the site */
