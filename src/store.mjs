@@ -60,7 +60,9 @@ export const DEFAULT_CONFIG = {
   repoUrl: "https://github.com/new-tab-app/feed-engine",
   push: true,
   socialTopDaily: 5,
-  socialTopWeekly: 10
+  socialTopWeekly: 10,
+  /** New stories wait for your approval (review.html) before the site and the social posts show them */
+  requireApproval: false
 }
 
 /** Settings: NEWTAB_FEED_CONFIG names a file (the cloud run uses config/cloud.json), else config.json in the engine folder */

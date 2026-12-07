@@ -74,7 +74,12 @@ Reply with ONE JSON object and nothing else:
   "topics": 1 or 2 of ${JSON.stringify(topics)},
   "chart": optional {"title": "...", "bars": [{"label": "...", "value": number}]} only when the article gives 2–6 comparable numbers,
   "tags": ${tagsPrompt()},
-  "cover": {"motif": one of ${JSON.stringify(MOTIFS)}, "word": "ONE word, max 16 letters, that names the subject"}
+  "cover": {"motif": one of ${JSON.stringify(MOTIFS)}, "word": "ONE word, max 16 letters, that names the subject"},
+  "social": {
+    "word": "ONE lowercase word, max 16 letters, that makes people curious and is true to the story, e.g. outshines, finally, sold",
+    "line": "max 60 characters: who and what, plain, e.g. Shraddha, ahead of Salman",
+    "photo": "the full name of the best-known public figure in the story (actor, singer, athlete, leader, founder) or a famous public place, to search a photo for; null for films, shows, products and companies; never a private person"
+  }
 }
 
 Rules:
@@ -113,6 +118,28 @@ export function isBaitTitle(title) {
   return shouted.length >= 3
 }
 
+const SOCIAL_WORD = /^[\p{Ll}\p{N}'’-]{2,16}$/u
+
+/**
+ * The words for the social slides, cleaned: a single lowercase word, a short
+ * line and what to search a photo for. Bad parts are dropped, never the story.
+ */
+export function normaliseSocial(raw) {
+  const out = {}
+  if (!raw || typeof raw !== "object") return out
+  const word =
+    typeof raw.word === "string"
+      ? raw.word.trim().toLowerCase().replace(/\.$/, "")
+      : ""
+  if (SOCIAL_WORD.test(word) && !isBaitTitle(word)) out.word = word
+  const line = typeof raw.line === "string" ? raw.line.trim() : ""
+  if (line && line.length <= 70 && !isBaitTitle(line)) out.line = line
+  const photo = typeof raw.photo === "string" ? raw.photo.trim() : ""
+  if (photo && photo.toLowerCase() !== "null" && photo.length <= 60)
+    out.photo = photo
+  return out
+}
+
 /** Numbers in a text, normalised: "1,200" → "1200", "3.5" stays */
 export function numbersIn(text) {
   return (String(text).match(/\d[\d,]*(?:\.\d+)?/g) ?? []).map((n) =>
@@ -128,6 +155,7 @@ export function inventedNumbers(story, sourceText) {
     story.summary,
     story.body,
     story.whyItMatters,
+    story.social?.line,
     ...(story.keyFacts ?? []),
     ...(story.chart?.bars ?? []).map((b) => String(b.value))
   ].join(" ")
@@ -153,6 +181,7 @@ export function checkStory(story, topics) {
   // tags are optional: bad ones are dropped, not an error. The visual tag is
   // also the picture search words.
   story.tags = normaliseTags(story.tags)
+  story.social = normaliseSocial(story.social)
   if (story.tags.visual) story.imageQuery = story.tags.visual
   else delete story.imageQuery
   // a near-miss kind ("research", "tutorial") isn't worth losing the story over

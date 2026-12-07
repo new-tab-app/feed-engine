@@ -9,5 +9,6 @@
   "push": true,
   "socialTopDaily": 5,
   "socialTopWeekly": 10,
-  "aiImagesPerRun": 6
+  "aiImagesPerRun": 6,
+  "requireApproval": true
 }

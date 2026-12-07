@@ -11,12 +11,17 @@ import {
   linksPage,
   pickCarousel,
   previewPage,
+  photoFor,
   slideSafePicture,
-  slides
+  slides,
+  wordsFor
 } from "../src/carousel.mjs"
 import {
+  addPhotos,
   buildPackages,
   dateLabel,
+  downloadPhotos,
+  photoAsDataUrl,
   pruneSocial,
   stampOf
 } from "../src/social-run.mjs"
@@ -101,10 +106,15 @@ describe("captions and slides", () => {
     ])
   })
   it("points Instagram to the bio and Facebook to the page", () => {
-    const c = captions(TECH, many(5), { pageUrl: `${SITE}/social/x/` })
-    expect(c.instagram).toContain("1. Story number 1")
-    expect(c.instagram).toContain("link in our bio")
-    expect(c.instagram).not.toContain("http")
+    const list = many(5)
+    list[0].social = { word: "outshines", line: "Ahead of Salman" }
+    const c = captions(TECH, list, { pageUrl: `${SITE}/social/x/` })
+    expect(c.instagram).toContain("today in tech, in 5 words")
+    expect(c.instagram).toContain("1. outshines — Story number 1")
+    expect(c.instagram).toContain("link in bio")
+    expect(c.instagram).toContain(
+      `Photo credits and licences: ${SITE}/social/x/`
+    )
     expect(c.facebook).toContain(`Read every story: ${SITE}/social/x/`)
   })
   it("puts only pictures with a free licence on slides", () => {
@@ -122,21 +132,50 @@ describe("captions and slides", () => {
   })
   it("has a cover, one slide per story and a closing slide", () => {
     const list = many(5)
-    list[0].item.image = "https://x/a.jpg"
-    list[0].item.imageCredit = "AI-generated illustration"
+    list[0].slidePhoto = {
+      image: "https://x/a.jpg",
+      credit: "Photo: A / Wikimedia Commons, CC BY 3.0"
+    }
+    list[0].social = { word: "outshines", line: "Ahead of Salman" }
     list[1].item.title = "<script>alert(1)</script>"
-    const out = slides(TECH, list, {
-      date: "7 Dec 2026",
-      brand: "B",
-      siteUrl: SITE
-    })
+    list[1].social = { word: "<b>", line: "<script>x</script>" }
+    const images = new Map([["https://x/a.jpg", "data:image/jpeg;base64,AAA"]])
+    const out = slides(TECH, list, { brand: "B", siteUrl: SITE, images })
     expect(out).toHaveLength(7)
-    expect(out[0]).toContain("Story number 1")
-    expect(out[1]).toContain("url('https://x/a.jpg')")
-    expect(out[1]).toContain("AI-generated illustration")
+    expect(out[0]).toContain("today, in 5 words.")
+    expect(out[0]).toContain("outshines. &lt;b&gt;. word.")
+    expect(out[1]).toContain("url('data:image/jpeg;base64,AAA')")
+    expect(out[1]).toContain("outshines.")
+    expect(out[1]).toContain("Ahead of Salman. Story in bio.")
+    expect(out[1]).toContain("CC BY 3.0, cropped")
     expect(out[2]).not.toContain("<script>")
-    expect(out[2]).toContain("Word")
+    expect(out[2]).not.toContain("<b>.")
+    expect(out[3]).toContain("Story number 3. Story in bio.")
     expect(out[6]).toContain("example.org/site")
+    // no downloaded copy: the photo is linked
+    expect(slides(TECH, list, { brand: "B", siteUrl: SITE })[1]).toContain(
+      "url('https://x/a.jpg')"
+    )
+  })
+  it("picks the found photo, else a free picture, else none", () => {
+    const s = story(1)
+    expect(photoFor(s)).toBeNull()
+    s.item.image = "https://x/ai.jpg"
+    s.item.imageCredit = "AI-generated illustration"
+    expect(photoFor(s)).toEqual({
+      image: "https://x/ai.jpg",
+      credit: "AI-generated illustration"
+    })
+    s.slidePhoto = { image: "https://x/p.jpg", credit: "c" }
+    expect(photoFor(s).image).toBe("https://x/p.jpg")
+    expect(wordsFor(story(2))).toEqual({ word: "word", line: "Story number 2" })
+  })
+  it("leaves stories out until they are approved", () => {
+    const list = many(5)
+    list[0].approved = false
+    expect(pickCarousel(list, "tech", {}, { now: NOW })).toBeNull()
+    list[0].approved = true
+    expect(pickCarousel(list, "tech", {}, { now: NOW })).toHaveLength(5)
   })
   it("builds the carousel, link and preview pages", () => {
     const list = many(5)
@@ -191,7 +230,7 @@ describe("buildPackages", () => {
     const dir = join(repoDir, "social", "2026-12-07-1000", "tech")
     expect(existsSync(join(dir, "8.jpg"))).toBe(true)
     expect(readFileSync(join(dir, "caption-instagram.txt"), "utf8")).toContain(
-      "Tech: 6 stories"
+      "in 6 words"
     )
     expect(existsSync(join(dir, "index.html"))).toBe(true)
     expect(
@@ -221,5 +260,79 @@ describe("buildPackages", () => {
     expect(pruneSocial(social, { now, socialDir })).toBe(1)
     expect(social.packages.map((p) => p.dir)).toEqual(["new/tech"])
     expect(Object.keys(social.posted.tech)).toEqual(["b"])
+  })
+})
+
+describe("slide photos", () => {
+  it("looks each subject up once and keeps the result", async () => {
+    const asked = []
+    const findPhoto = async (subject) => {
+      asked.push(subject)
+      if (subject === "Broken") throw new Error("down")
+      return subject === "Shraddha Kapoor"
+        ? { image: "https://x/s.jpg", credit: "c" }
+        : null
+    }
+    const list = [
+      { ...story(1), social: { photo: "Shraddha Kapoor" } },
+      { ...story(2), social: { photo: "Nobody" } },
+      { ...story(3), social: { photo: "Broken" } },
+      story(4),
+      { ...story(5), social: { photo: "Old" }, slidePhoto: null }
+    ]
+    const lines = []
+    await addPhotos(list, { findPhoto, log: (l) => lines.push(l) })
+    expect(asked).toEqual(["Shraddha Kapoor", "Nobody", "Broken"])
+    expect(list[0].slidePhoto.image).toBe("https://x/s.jpg")
+    expect(list[1].slidePhoto).toBeNull()
+    expect(list[2].slidePhoto).toBeUndefined()
+    expect(lines.join(" ")).toContain("down")
+  })
+  it("downloads each photo once, skipping failures", async () => {
+    const a = {
+      ...story(1),
+      slidePhoto: { image: "https://x/a.jpg", credit: "c" }
+    }
+    const b = {
+      ...story(2),
+      slidePhoto: { image: "https://x/a.jpg", credit: "c" }
+    }
+    const c = {
+      ...story(3),
+      slidePhoto: { image: "https://x/bad.jpg", credit: "c" }
+    }
+    let calls = 0
+    const fetchPhoto = async (url) => {
+      calls++
+      if (url.includes("bad")) throw new Error("nope")
+      return "data:image/jpeg;base64,AAA"
+    }
+    const images = await downloadPhotos([a, b, c, story(4)], { fetchPhoto })
+    expect(calls).toBe(2)
+    expect([...images.keys()]).toEqual(["https://x/a.jpg"])
+  })
+  it("turns a picture into a data URL, and refuses what isn't one", async () => {
+    const reply =
+      (status, type, body = "hi") =>
+      async () =>
+        new Response(body, { status, headers: { "content-type": type } })
+    expect(
+      await photoAsDataUrl("u", {
+        userAgent: "t",
+        fetchImpl: reply(200, "image/jpeg")
+      })
+    ).toBe("data:image/jpeg;base64,aGk=")
+    await expect(
+      photoAsDataUrl("u", {
+        userAgent: "t",
+        fetchImpl: reply(404, "image/jpeg")
+      })
+    ).rejects.toThrow("HTTP 404")
+    await expect(
+      photoAsDataUrl("u", {
+        userAgent: "t",
+        fetchImpl: reply(200, "text/html")
+      })
+    ).rejects.toThrow("not a picture")
   })
 })

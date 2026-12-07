@@ -4,15 +4,19 @@
  * which stories go in, the captions, and the HTML of each slide (turned into
  * JPEGs by social-run.mjs). Nothing here posts anything: you post by hand.
  *
- * Rules: a channel gets a carousel only when it has at least `min` stories it
- * hasn't had before, at most `maxPapers` of them research papers, and a story
- * is never in the same channel's carousels twice.
+ * Rules: a channel gets a carousel only when it has at least `min` approved
+ * stories it hasn't had before, at most `maxPapers` of them research papers,
+ * and a story is never in the same channel's carousels twice.
+ *
+ * Design ("One Word"): a full photo, one lowercase word that makes people ask
+ * what happened, and one short line. Emoji go in the captions, never on slides.
  */
 import { storyChannels } from "./channels.mjs"
 import { esc, page } from "./site.mjs"
 import { tagsFromList } from "./tags.mjs"
 
-export const SLIDE_SIZE = 1080
+export const SLIDE_WIDTH = 1080
+export const SLIDE_HEIGHT = 1350
 export const CAROUSEL_RULES = { min: 5, max: 8, maxPapers: 2, days: 2 }
 
 /** A colour pair per channel, for slides without a picture */
@@ -32,10 +36,9 @@ const CHANNEL_COLOURS = {
 const colours = (id) => CHANNEL_COLOURS[id] ?? ["#334155", "#0f172a"]
 
 /**
- * Pictures whose licence lets us build them into a new image without
- * conditions: our AI pictures, NASA's, public domain and CC0. Others (CC BY,
- * CC BY-SA, Pexels) stay off the slides until their terms are checked; those
- * slides get the channel's colours and the story's cover word instead.
+ * A story's own picture can go on its slide when its licence carries no
+ * conditions: our AI pictures, NASA's, public domain and CC0. Photos of the
+ * story's subject come from slidephoto.mjs instead, with their credit.
  */
 export function slideSafePicture(item) {
   if (!item.image) return false
@@ -59,6 +62,7 @@ export function pickCarousel(
     .filter(
       (s) =>
         !posted[s.item.id] &&
+        s.approved !== false &&
         Date.parse(s.item.publishedAt) >= since &&
         storyChannels(s).includes(channelId)
     )
@@ -106,107 +110,143 @@ export function hashtags(channel, stories) {
   return [...new Set(tags.filter(Boolean))].slice(0, 8)
 }
 
+/** An emoji per channel, for the captions only */
+const EMOJI = {
+  tech: "💡",
+  science: "🔬",
+  space: "🚀",
+  environment: "🌿",
+  startups: "🚀",
+  finance: "📈",
+  art: "🎨",
+  movies: "🎬",
+  music: "🎧",
+  games: "🎮",
+  india: "🇮🇳"
+}
+
 /**
  * The two captions. Instagram doesn't make links in captions clickable, so it
- * points to the link in the bio; Facebook gets the carousel's own page.
+ * points to the link in the bio; Facebook gets the carousel's own page, which
+ * also lists the photo credits and licences.
  */
 export function captions(channel, stories, { pageUrl }) {
   const list = stories
-    .map((s, i) => `${i + 1}. ${shorten(s.item.title, 110)}`)
+    .map(
+      (s, i) => `${i + 1}. ${wordsFor(s).word} — ${shorten(s.item.title, 100)}`
+    )
     .join("\n")
-  const head = `${channel.name}: ${stories.length} stories worth your time today`
+  const head = `${EMOJI[channel.id] ?? "📰"} today in ${channel.name.toLowerCase()}, in ${stories.length} words`
   const tags = hashtags(channel, stories).join(" ")
+  const credits = `📷 Photo credits and licences: ${pageUrl}`
   return {
-    instagram: `${head}\n\n${list}\n\nSwipe through, then read every story through the link in our bio.\n\n${tags}`,
-    facebook: `${head}\n\n${list}\n\nRead every story: ${pageUrl}\n\n${tags}`
+    instagram: `${head}\n\n${list}\n\n👉 Every story is one tap away: link in bio\n\n${credits}\n\n${tags}`,
+    facebook: `${head}\n\n${list}\n\n👉 Read every story: ${pageUrl}\n\n${tags}`
   }
 }
 
+const FONTS =
+  '<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,300&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">'
+
 const SLIDE_CSS = `
 *{box-sizing:border-box;margin:0}
-html,body{width:${SLIDE_SIZE}px;height:${SLIDE_SIZE}px}
-body{font-family:"Inter","Segoe UI",system-ui,-apple-system,Roboto,"Noto Sans",sans-serif;color:#fff;overflow:hidden}
-.slide{position:relative;width:100%;height:100%;padding:72px;display:flex;flex-direction:column;background-size:cover;background-position:center}
-.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,.15) 35%,rgba(0,0,0,.85) 72%,rgba(0,0,0,.92) 100%)}
-.word{position:absolute;right:-20px;top:120px;font-size:200px;font-weight:900;letter-spacing:-.04em;opacity:.12;text-transform:uppercase;white-space:nowrap}
-.top,.bottom{position:relative;z-index:1}
-.top{display:flex;justify-content:space-between;align-items:center;font-size:28px;font-weight:700}
-.chip{background:rgba(255,255,255,.18);border:2px solid rgba(255,255,255,.35);padding:8px 22px;border-radius:999px}
-.bottom{margin-top:auto}
-h1{font-size:64px;line-height:1.08;font-weight:800;letter-spacing:-.02em}
-.summary{margin-top:28px;font-size:32px;line-height:1.4;opacity:.92}
-.credit{margin-top:32px;font-size:22px;opacity:.7}
-.list{margin-top:48px;font-size:32px;line-height:1.35;font-weight:600;list-style:none;padding:0}
-.list li{display:flex;gap:18px;margin-top:18px}.list b{opacity:.6;min-width:40px}
-.big{font-size:96px;line-height:1;font-weight:900;letter-spacing:-.03em}
-.cta{display:inline-block;margin-top:40px;background:#fff;color:#111;font-size:36px;font-weight:800;padding:20px 40px;border-radius:999px}
+html,body{width:${SLIDE_WIDTH}px;height:${SLIDE_HEIGHT}px;overflow:hidden;background:#000}
+body{font-family:"Space Grotesk","Segoe UI",system-ui,sans-serif;color:#fff}
+.s{position:relative;width:100%;height:100%;overflow:hidden}
+.ph{position:absolute;inset:0;background-size:cover;background-position:50% 18%}
+.bw{filter:grayscale(1) contrast(1.1)}
+.g{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28) 0%,transparent 16%,transparent 52%,rgba(0,0,0,.78) 100%)}
+.tl,.tr{position:absolute;top:60px;font-size:22px;font-weight:500;opacity:.88}.tl{left:64px}.tr{right:64px}
+.w{position:absolute;left:62px;right:62px;bottom:168px;font:300 italic 150px/1 Fraunces,Georgia,serif;letter-spacing:-.04em;overflow-wrap:anywhere}
+.l{position:absolute;left:66px;right:66px;bottom:92px;display:flex;justify-content:space-between;gap:24px;font-size:26px;opacity:.94}
+.c{position:absolute;left:66px;right:66px;bottom:46px;font-size:15px;opacity:.55}
+.two{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr}.two div{background-size:cover;background-position:50% 18%}
 `
 
-function frame(inner, style) {
-  return `<!doctype html><html><head><meta charset="utf-8"><style>${SLIDE_CSS}</style></head><body><div class="slide" style="${style}">${inner}</div></body></html>`
+const frame = (inner) =>
+  `<!doctype html><html><head><meta charset="utf-8">${FONTS}<style>${SLIDE_CSS}</style></head><body><div class="s">${inner}</div></body></html>`
+
+/** A CSS url(), using the downloaded copy in `images` when there is one */
+const cssUrl = (url, images) => {
+  const src = images?.get(url) ?? encodeURI(url)
+  return `url('${src.replace(/'/g, "%27")}')`
+}
+const fill = (id) => `background:${colours(id)[1]}`
+
+/**
+ * The slide photo of a story: the one found for its subject (slidephoto.mjs),
+ * else its own picture when that can go on a slide, else none.
+ */
+export function photoFor(story) {
+  if (story.slidePhoto?.image) return story.slidePhoto
+  if (slideSafePicture(story.item)) {
+    return { image: story.item.image, credit: story.item.imageCredit ?? "" }
+  }
+  return null
 }
 
-const gradient = (id) => {
-  const [a, b] = colours(id)
-  return `background-image:linear-gradient(135deg,${a},${b})`
+/** The slide's one word and short line, with fallbacks for older stories */
+export function wordsFor(story) {
+  const fallback = String(
+    story.item.cover?.word ?? story.item.topics?.[0] ?? "news"
+  )
+  return {
+    word: story.social?.word ?? fallback.toLowerCase(),
+    line: story.social?.line ?? shorten(story.item.title, 60)
+  }
 }
 
-/** The opening slide: channel, date and the headlines */
-export function coverSlide(channel, stories, { date, brand }) {
-  const items = stories
-    .map(
-      (s, i) =>
-        `<li><b>${i + 1}</b><span>${esc(shorten(s.item.title, 70))}</span></li>`
-    )
-    .join("")
+/** The opening slide: two photos in black and white, and the day's words */
+export function coverSlide(channel, stories, { brand, images }) {
+  const photos = stories.map(photoFor).filter(Boolean).slice(0, 2)
+  const back = photos.length
+    ? `<div class="two">${photos.map((p) => `<div class="bw" style="background-image:${cssUrl(p.image, images)}"></div>`).join("")}</div>`
+    : `<div class="ph" style="${fill(channel.id)}"></div>`
+  const words = stories.map((s) => `${wordsFor(s).word}.`).join(" ")
   return frame(
-    `<div class="top"><span>${esc(brand)}</span><span class="chip">${esc(date)}</span></div>
-<div class="bottom"><div class="big">${esc(channel.name)}</div><ol class="list">${items}</ol><p class="credit">Swipe for the stories →</p></div>`,
-    gradient(channel.id)
+    `${back}<div class="g" style="background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.72))"></div>
+<div class="tl">${esc(brand.toLowerCase())}</div><div class="tr">${esc(channel.name.toLowerCase())}</div>
+<div class="w" style="font-size:132px">today, in ${stories.length} words.</div>
+<div class="l"><span>${esc(shorten(words, 70))}</span><span>→</span></div>`
   )
 }
 
-/** One slide per story: picture (when allowed), headline, summary, source */
-export function storySlide(channel, story, { index, total, brand }) {
-  const { item } = story
-  const picture = slideSafePicture(item)
-  const credit = [
-    `Source: ${item.source}`,
-    picture && item.imageCredit ? item.imageCredit : ""
-  ]
-    .filter(Boolean)
-    .join(" · ")
-  const style = picture
-    ? `background-image:url('${encodeURI(item.image).replace(/'/g, "%27")}');background-color:#111`
-    : gradient(channel.id)
-  const word =
-    !picture && item.cover?.word
-      ? `<div class="word">${esc(item.cover.word)}</div>`
-      : ""
+/** One slide per story: the photo, one word, one short line */
+export function storySlide(channel, story, { index, total, images }) {
+  const photo = photoFor(story)
+  const { word, line } = wordsFor(story)
+  const back = photo
+    ? `<div class="ph" style="background-image:${cssUrl(photo.image, images)}"></div><div class="g"></div>`
+    : `<div class="ph" style="${fill(channel.id)}"></div>`
+  const size = word.length > 10 ? 116 : 150
   return frame(
-    `${picture ? '<div class="shade"></div>' : ""}${word}
-<div class="top"><span class="chip">${esc(channel.name)}</span><span>${index}/${total}</span></div>
-<div class="bottom"><h1>${esc(shorten(item.title, 110))}</h1><p class="summary">${esc(shorten(item.summary, 220))}</p><p class="credit">${esc(credit)} · ${esc(brand)}</p></div>`,
-    style
+    `${back}<div class="tl">${esc(channel.name.toLowerCase())}</div><div class="tr">${String(index).padStart(2, "0")}/${String(total).padStart(2, "0")}</div>
+<div class="w" style="font-size:${size}px">${esc(word)}.</div>
+<div class="l"><span>${esc(line)}. Story in bio.</span><span>→</span></div>
+${photo?.credit ? `<div class="c">${esc(photo.credit)}, cropped</div>` : ""}`
   )
 }
 
 /** The last slide: where to read the stories */
 export function closingSlide(channel, { brand, siteHost }) {
   return frame(
-    `<div class="top"><span>${esc(brand)}</span><span class="chip">${esc(channel.name)}</span></div>
-<div class="bottom"><div class="big">Read every story</div><p class="summary">Short summaries with links to the original reporting.</p><span class="cta">Link in bio · ${esc(siteHost)}</span></div>`,
-    gradient(channel.id)
+    `<div class="ph" style="${fill(channel.id)}"></div>
+<div class="tl">${esc(brand.toLowerCase())}</div><div class="tr">${esc(channel.name.toLowerCase())}</div>
+<div class="w" style="font-size:132px">the rest of the story.</div>
+<div class="l"><span>link in bio · ${esc(siteHost)}</span><span>↗</span></div>`
   )
 }
 
-/** Every slide of a carousel, in order */
-export function slides(channel, stories, { date, brand, siteUrl }) {
+/**
+ * Every slide of a carousel, in order. `images` maps a photo's address to a
+ * downloaded copy (a data: URL), so the browser doesn't wait on slow hosts.
+ */
+export function slides(channel, stories, { brand, siteUrl, images }) {
   const siteHost = siteUrl.replace(/^https?:\/\//, "")
   return [
-    coverSlide(channel, stories, { date, brand }),
+    coverSlide(channel, stories, { brand, images }),
     ...stories.map((s, i) =>
-      storySlide(channel, s, { index: i + 1, total: stories.length, brand })
+      storySlide(channel, s, { index: i + 1, total: stories.length, images })
     ),
     closingSlide(channel, { brand, siteHost })
   ]
@@ -223,14 +263,33 @@ function storyList(stories, siteUrl) {
     .join("\n")
 }
 
-/** The public page for one carousel: its stories, linking to their pages */
+/** The credits of a carousel's photos, with their licences */
+export function photoCredits(stories) {
+  return stories
+    .map((s) => ({ story: s, photo: photoFor(s) }))
+    .filter(({ photo }) => photo?.credit)
+}
+
+/** The public page for one carousel: its stories, and its photo credits */
 export function carouselPage(channel, stories, { siteUrl, url, date }) {
+  const credits = photoCredits(stories)
+  const shareAlike = credits.some(({ photo }) => /by-sa/i.test(photo.credit))
+  const creditList = credits.length
+    ? `<h2>Photo credits</h2><ul>${credits
+        .map(
+          ({ story, photo }) =>
+            `<li>${esc(wordsFor(story).word)}: ${photo.source ? `<a href="${esc(photo.source)}" rel="noopener">${esc(photo.credit)}</a>` : esc(photo.credit)}${photo.licenceUrl ? ` (<a href="${esc(photo.licenceUrl)}" rel="noopener">licence</a>)` : ""}, cropped, with text added.</li>`
+        )
+        .join(
+          ""
+        )}</ul>${shareAlike ? '<p class="meta">Slides with a CC BY-SA photo are shared under the same licence.</p>' : ""}`
+    : ""
   return page({
     title: `${channel.name}, ${date} · New Tab News`,
     description: `${stories.length} ${channel.name} stories from New Tab News.`,
     url,
     siteUrl,
-    body: `<article><h1>${esc(channel.name)}</h1><p class="meta">${esc(date)}</p><ol>${storyList(stories, siteUrl)}</ol></article>`
+    body: `<article><h1>${esc(channel.name)}</h1><p class="meta">${esc(date)}</p><ol>${storyList(stories, siteUrl)}</ol>${creditList}</article>`
   })
 }
 
@@ -267,7 +326,7 @@ export function previewPage(packages, { siteUrl }) {
       const thumbs = Array.from(
         { length: slideCount },
         (_, i) =>
-          `<a href="${esc(base)}/${i + 1}.jpg" download><img src="${esc(base)}/${i + 1}.jpg" alt="Slide ${i + 1}" loading="lazy" style="width:160px;border-radius:8px;margin:0 6px 6px 0"></a>`
+          `<a href="${esc(base)}/${i + 1}.jpg" download><img src="${esc(base)}/${i + 1}.jpg" alt="Slide ${i + 1}" loading="lazy" style="width:160px;aspect-ratio:4/5;object-fit:cover;border-radius:8px;margin:0 6px 6px 0"></a>`
       ).join("")
       return `<section><h2>${esc(channel.name)} <span class="meta">${esc(date)}</span></h2>
 <p>${thumbs}</p>

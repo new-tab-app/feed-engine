@@ -15,7 +15,7 @@
  *
  * Settings: config.json in the engine folder (see store.mjs). Log: engine.log there.
  */
-import { appendFileSync, mkdirSync, readFileSync } from "node:fs"
+import { appendFileSync, mkdirSync, readFileSync, writeFileSync } from "node:fs"
 import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
 
@@ -28,6 +28,7 @@ import { createFetcher, mapLimit } from "./http.mjs"
 import { extractArticle, limitWords, parseFeed } from "./parse.mjs"
 import { assembleFeed, gitPublish, toFeedEntry, writeSite } from "./publish.mjs"
 import { balancePicks } from "./channels.mjs"
+import { hiddenIds, isPending, renderReview } from "./review.mjs"
 import { writeDrafts } from "./social.mjs"
 import {
   engineHome,
@@ -201,6 +202,11 @@ async function write({
     made.push({
       ...toFeedEntry(id, c, story, page, found ?? undefined),
       score: c.score,
+      // new stories wait for your approval before the site and posts show them
+      ...(config.requireApproval ? { approved: false } : {}),
+      ...(story.social && Object.keys(story.social).length
+        ? { social: story.social }
+        : {}),
       ...(c.region ? { region: c.region } : {}),
       ...(story.imageQuery ? { imageQuery: story.imageQuery } : {}),
       ...(found?.imageSource === "ai" ? { aiKeyedV4: true } : {}),
@@ -279,6 +285,9 @@ export async function upgradeExcerpts({
       entry,
       toFeedEntry(item.id, candidate, out.story, page, found ?? undefined),
       out.story.imageQuery ? { imageQuery: out.story.imageQuery } : {},
+      out.story.social && Object.keys(out.story.social).length
+        ? { social: out.story.social }
+        : {},
       found?.imageSource === "ai" ? { aiKeyedV4: true } : {},
       found ? {} : { pictureTries: (entry.pictureTries ?? 0) + 1 }
     )
@@ -358,6 +367,26 @@ export async function backfillImages({
     log(`  picture (${found.imageSource}): ${item.id}`)
   }
   return added
+}
+
+/**
+ * Writes the feed, the site and the review page into the gh-pages clone, and
+ * commits (and pushes) it. Pending and rejected stories get no site page.
+ */
+export function publishSite(state, config, log = () => {}) {
+  const feed = assembleFeed(state.stories, join(REPO, "feed"))
+  const count = writeSite(config.feedRepoDir, feed, {
+    ...config,
+    hidden: hiddenIds(state.stories)
+  })
+  writeFileSync(
+    join(config.feedRepoDir, "review.html"),
+    renderReview(state.stories, config)
+  )
+  const waiting = state.stories.filter(isPending).length
+  log(
+    `Published ${count} stories${waiting ? ` (${waiting} waiting for approval)` : ""}: ${gitPublish(config.feedRepoDir, { push: config.push })}`
+  )
 }
 
 export async function main(argv = process.argv.slice(2)) {
@@ -468,11 +497,7 @@ export async function main(argv = process.argv.slice(2)) {
     }
     saveState(home, state)
     if (opts.publish && config.feedRepoDir) {
-      const feed = assembleFeed(state.stories, join(REPO, "feed"))
-      const count = writeSite(config.feedRepoDir, feed, config)
-      log(
-        `Published ${count} stories: ${gitPublish(config.feedRepoDir, { push: config.push })}`
-      )
+      publishSite(state, config, log)
     } else if (opts.publish) {
       log(
         'Not published: set "feedRepoDir" in config.json to your gh-pages clone'

@@ -17,16 +17,19 @@ import { join } from "node:path"
 import { fileURLToPath } from "node:url"
 
 import {
-  SLIDE_SIZE,
+  SLIDE_HEIGHT,
+  SLIDE_WIDTH,
   captions,
   carouselPage,
   linksPage,
+  photoFor,
   pickCarousel,
   previewPage,
   slides
 } from "./carousel.mjs"
 import { CHANNELS } from "./channels.mjs"
 import { gitPublish } from "./publish.mjs"
+import { findSlidePhoto } from "./slidephoto.mjs"
 import {
   engineHome,
   loadConfig,
@@ -89,6 +92,8 @@ export async function buildPackages({
   render,
   now = new Date(),
   channels = CHANNELS,
+  findPhoto = async () => null,
+  fetchPhoto = async () => null,
   log = () => {}
 }) {
   const social = state.social ?? (state.social = {})
@@ -109,7 +114,9 @@ export async function buildPackages({
     const out = join(socialDir, dir)
     mkdirSync(out, { recursive: true })
     const pageUrl = `${siteUrl}/social/${dir}/`
-    const html = slides(channel, picked, { date, brand: BRAND, siteUrl })
+    await addPhotos(picked, { findPhoto, log })
+    const images = await downloadPhotos(picked, { fetchPhoto, log })
+    const html = slides(channel, picked, { brand: BRAND, siteUrl, images })
     await render(html, out)
     const text = captions(channel, picked, { pageUrl })
     writeFileSync(join(out, "caption-instagram.txt"), text.instagram)
@@ -135,6 +142,60 @@ export async function buildPackages({
   pruneSocial(social, { now, socialDir })
   writePages({ social, stories: state.stories, channels, siteUrl, socialDir })
   return made
+}
+
+/**
+ * Looks up a slide photo for each story that has a subject and hasn't been
+ * looked up yet. The result (or null, for none) is kept on the story.
+ */
+export async function addPhotos(stories, { findPhoto, log = () => {} }) {
+  for (const s of stories) {
+    if (s.slidePhoto !== undefined || !s.social?.photo) continue
+    try {
+      s.slidePhoto = await findPhoto(s.social.photo)
+    } catch (error) {
+      log(`  no slide photo for ${s.item.id}: ${error.message}`)
+      continue
+    }
+    if (s.slidePhoto) log(`  slide photo: ${s.social.photo}`)
+  }
+}
+
+/** At most this many bytes per photo */
+const MAX_PHOTO_BYTES = 8 * 1024 * 1024
+
+/**
+ * Downloads each slide photo once and returns a map from its address to a
+ * data: URL. A photo that fails is left out, and its slide links it instead.
+ */
+export async function downloadPhotos(stories, { fetchPhoto, log = () => {} }) {
+  const images = new Map()
+  for (const s of stories) {
+    const url = photoFor(s)?.image
+    if (!url || images.has(url)) continue
+    try {
+      const data = await fetchPhoto(url)
+      if (data) images.set(url, data)
+    } catch (error) {
+      log(`  photo not downloaded: ${url} (${error.message})`)
+    }
+  }
+  return images
+}
+
+/** A picture as a data: URL, with our user agent (Wikimedia asks for one) */
+export async function photoAsDataUrl(url, { userAgent, fetchImpl = fetch }) {
+  const res = await fetchImpl(url, {
+    headers: { "user-agent": userAgent },
+    signal: AbortSignal.timeout(30_000)
+  })
+  if (!res.ok) throw new Error(`HTTP ${res.status}`)
+  const type = res.headers.get("content-type") ?? ""
+  if (!/^image\/(jpeg|png|webp)/.test(type))
+    throw new Error(`not a picture: ${type}`)
+  const bytes = Buffer.from(await res.arrayBuffer())
+  if (bytes.length > MAX_PHOTO_BYTES) throw new Error("too big")
+  return `data:${type.split(";")[0]};base64,${bytes.toString("base64")}`
 }
 
 /** The preview page and the link-in-bio page */
@@ -173,7 +234,7 @@ export async function createRenderer(env = process.env) {
       : {}
   )
   const page = await browser.newPage({
-    viewport: { width: SLIDE_SIZE, height: SLIDE_SIZE }
+    viewport: { width: SLIDE_WIDTH, height: SLIDE_HEIGHT }
   })
   return {
     async render(htmlList, dir) {
@@ -209,11 +270,14 @@ export async function main(env = process.env) {
   try {
     const state = loadState(home)
     renderer = await createRenderer(env)
+    const userAgent = `NewTabFeedBot/1.0 (+${config.siteUrl}/about.html)`
     const made = await buildPackages({
       state,
       config,
       repoDir: config.feedRepoDir,
       render: renderer.render,
+      findPhoto: (subject) => findSlidePhoto(subject, { userAgent }),
+      fetchPhoto: (url) => photoAsDataUrl(url, { userAgent }),
       log
     })
     saveState(home, state)
