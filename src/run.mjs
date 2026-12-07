@@ -219,7 +219,10 @@ export async function upgradeExcerpts({
     } catch {
       page = null
     }
-    if (!page?.text) continue
+    if (!page?.text) {
+      log(`  can't re-read: ${item.id}`)
+      continue
+    }
     const candidate = {
       url: article.sourceUrl,
       title: item.title,
@@ -235,6 +238,8 @@ export async function upgradeExcerpts({
       run: runner,
       config: { command: config.claudeCommand, model }
     })
+    if (out.error) log(`  upgrade failed: ${item.id} (${out.error})`)
+    if (out.skipped) log(`  upgrade not kept: ${item.id} (${out.skipped})`)
     if (out.error?.startsWith("rate limited")) break
     if (!out.story?.topics?.length) continue
     Object.assign(entry, toFeedEntry(item.id, candidate, out.story, page))
