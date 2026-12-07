@@ -27,6 +27,7 @@ import { canonicalUrl, dedupe, ignoreReason, rank, storyId } from "./filter.mjs"
 import { createFetcher, mapLimit } from "./http.mjs"
 import { extractArticle, limitWords, parseFeed } from "./parse.mjs"
 import { assembleFeed, gitPublish, toFeedEntry, writeSite } from "./publish.mjs"
+import { balancePicks } from "./channels.mjs"
 import { writeDrafts } from "./social.mjs"
 import {
   engineHome,
@@ -112,6 +113,7 @@ async function collect({ sources, state, fetcher, log, now }) {
       sourceId: e.source.id,
       tier: e.source.tier,
       topics: e.source.topics,
+      ...(e.source.region ? { region: e.source.region } : {}),
       hnPoints: signal.get(url) ?? 0
     })
   }
@@ -199,6 +201,7 @@ async function write({
     made.push({
       ...toFeedEntry(id, c, story, page, found ?? undefined),
       score: c.score,
+      ...(c.region ? { region: c.region } : {}),
       ...(story.imageQuery ? { imageQuery: story.imageQuery } : {}),
       ...(found?.imageSource === "ai" ? { aiKeyedV4: true } : {}),
       ...(found ? {} : { pictureTries: 1 })
@@ -403,10 +406,11 @@ export async function main(argv = process.argv.slice(2)) {
         config.maxWritesPerDay - doneToday
       )
     )
-    const picks = rank(dedupe(fresh), {
-      perSource: config.perSource,
-      now
-    }).slice(0, room)
+    // in turns by channel, so one busy channel can't take every slot
+    const picks = balancePicks(
+      rank(dedupe(fresh), { perSource: config.perSource, now }),
+      room
+    )
     log(`${fresh.length} new articles, ${picks.length} picked`)
     if (opts.dryRun) {
       for (const p of picks)

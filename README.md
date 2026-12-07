@@ -58,11 +58,12 @@ With the Claude API instead (at most 120 summaries a day, roughly 4,000 tokens i
 
 ## What it fetches, skips and keeps
 
-- **Sources:** `src/sources.json` lists 81 RSS/Atom feeds, each with a tier (A–C), a schedule (hourly, daily or weekly) and topics. Hacker News is used only as a signal: stories it ranks highly score higher.
+- **Sources:** `src/sources.json` lists 105 RSS/Atom feeds, each with a tier (A–C), a schedule (hourly, daily or weekly) and topics. Hacker News is used only as a signal: stories it ranks highly score higher.
 - **Politeness:** it identifies itself as `NewTabFeedBot`, follows robots.txt, and waits 2 seconds between requests to the same site. It uses ETag and Last-Modified, caps pages at 2 MB, and backs off from failing sites.
 - **Skipped:** deals, sponsored posts, job ads, webinars, podcasts, round-ups, press releases, anything older than 3 days, and paywalled pages with too little text.
 - **Merged:** the same story from several sites (similar titles within 48 hours). The best source keeps it and the others are listed as "also covered by".
 - **Ranked:** by source tier, freshness, coverage, Hacker News points and substance.
+- **Balanced by channel:** each run takes its picks in turns across the channels in `config/channels.json` (Tech, Science, Space, Environment, Startups, Finance, Art, Movies & TV, Music, Games, India), so one busy channel can't take every slot. A channel takes stories by topic, or by region (India: the story's `region` tag, or its source's `region`).
 - **Summaries:**
   - The article text is untrusted, so the model gets no tools, and the text is fenced off in the prompt.
   - The reply must be JSON of the right shape with known topics.
