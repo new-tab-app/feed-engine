@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — New Tab</title>
+<meta name="description" content="Privacy Policy — New Tab: what the New Tab extension stores and why.">
+<link rel="canonical" href="https://new-tab-app.github.io/feed-engine/privacy.html">
+<link rel="alternate" type="application/rss+xml" title="New Tab News" href="https://new-tab-app.github.io/feed-engine/rss.xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Privacy Policy — New Tab">
+<meta property="og:description" content="Privacy Policy — New Tab: what the New Tab extension stores and why.">
+<meta property="og:url" content="https://new-tab-app.github.io/feed-engine/privacy.html">
+
+<meta name="twitter:card" content="summary">
+<style>
+:root{--bg:#f7f7f5;--fg:#16181d;--muted:#5d6370;--card:#fff;--line:#e3e4e8;--accent:#0f766e}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1115;--fg:#eceef2;--muted:#9aa1ad;--card:#171a21;--line:#2a2e38;--accent:#2dd4bf}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--accent)}header,main,footer{max-width:1100px;margin:0 auto;padding:16px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header a.brand{font-weight:800;font-size:20px;color:var(--fg);text-decoration:none}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card a{color:inherit;text-decoration:none}.card .cover{aspect-ratio:2/1;display:grid;place-items:center;font-weight:800;letter-spacing:.04em;color:#fff;font-size:28px;text-transform:uppercase}
+.card .in{padding:14px 16px}.meta{color:var(--muted);font-size:13px}.card h2{font-size:18px;line-height:1.3;margin:6px 0}
+.card p{margin:0;color:var(--muted);font-size:15px}
+article{max-width:720px;margin:0 auto}article h1{font-size:32px;line-height:1.2;margin:8px 0 16px}
+.lede{font-size:19px;font-weight:500}.why{border-left:4px solid var(--accent);padding:12px 16px;background:var(--card);border-radius:12px}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 18px;border-radius:999px;font-weight:600;text-decoration:none}
+.legal table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}.legal th,.legal td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:32px}
+</style>
+</head>
+<body>
+<header><a class="brand" href="https://new-tab-app.github.io/feed-engine/">New Tab News</a><nav><a href="https://new-tab-app.github.io/feed-engine/about.html">About</a> · <a href="https://new-tab-app.github.io/feed-engine/rss.xml">RSS</a></nav></header>
+<main>
+<article class="legal"><h1>Privacy Policy — New Tab</h1>
+<p><em>Last updated: 7 December 2026 (the feed is now served by GitHub Pages)</em></p>
+<p>New Tab is a browser extension that replaces your browser&#39;s new tab page.
+This policy explains what it stores, what leaves your device, and why.</p>
+<p><strong>Short version:</strong> New Tab has no analytics and no tracking. If you use the
+free version, everything you set up stays in your browser and there is no
+account. If you buy <strong>New Tab Premium</strong> and sign in, a copy of your New Tab
+settings, Quick Links, notes and background is stored on our server so it can
+sync to your other devices — nothing else. The only other things that reach
+other websites are the searches you type and the pictures (icons and
+backgrounds) the page needs to show. You can download or delete all of your
+data at any time in <strong>Settings → Privacy &amp; Data</strong>.</p>
+<h2>What New Tab stores, and where</h2>
+<p>All of it is stored by your browser, on your device. Unless you sign in to
+Premium (below), the developer never receives any of it.</p>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Where it is kept</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Settings: which widgets are on, search engine, theme, Quick Links and their layout</td>
+<td><code>chrome.storage.sync</code>. If you have turned on your browser&#39;s own sync, your browser copies these to your other devices through your browser account. New Tab has no sync service of its own.</td>
+</tr>
+<tr>
+<td>Quick Notes text</td>
+<td><code>chrome.storage.local</code> (this device only)</td>
+</tr>
+<tr>
+<td>Background you choose (an image link, a colour or a gradient) and your recent background links</td>
+<td><code>chrome.storage.local</code> (this device only)</td>
+</tr>
+<tr>
+<td>Small caches that make the page open faster (current background, last search engine, hints you have dismissed)</td>
+<td>the page&#39;s <code>localStorage</code> (this device only)</td>
+</tr>
+<tr>
+<td>Feed: what it has learned (a weight per topic), articles you opened, liked, saved or hid, and the last copy of the feed and of up to 30 articles you read</td>
+<td><code>chrome.storage.local</code> (this device only)</td>
+</tr>
+</tbody></table>
+<p><strong>To download everything</strong>, open Settings → Privacy &amp; Data → Download my data.
+You get one JSON file with all of the above (it leaves out the Premium sign-in
+session, which is a password-like secret, not your data).</p>
+<p><strong>To delete everything</strong>, open Settings → Privacy &amp; Data → Delete all data, or
+remove the extension: the browser then deletes all of the above. Notes and
+Quick Links can also be cleared one by one on the page.</p>
+<h2>What leaves your device</h2>
+<p>New Tab itself sends nothing to the developer or to any analytics, advertising
+or tracking service. The page contacts other websites only in these cases:</p>
+<ol>
+<li><p><strong>Searches.</strong> When you search, the page opens your query on the search
+engine or AI assistant you picked (for example Google, Bing, DuckDuckGo,
+ChatGPT, Claude, Gemini, Grok, Perplexity or Copilot). That website then
+handles your query under its own privacy policy.</p>
+</li>
+<li><p><strong>AI assistants.</strong> For the AI assistants listed above, New Tab opens the
+assistant&#39;s site in a new tab and types your query into its message box
+for you. This is why the extension asks for access to those six sites
+and for the <code>scripting</code> permission. It does this only when you search
+with one of them, only in the tab it opened, and it does not read
+anything else on those sites.</p>
+</li>
+<li><p><strong>Quick Link icons.</strong> To show an icon for a Quick Link, the page loads the
+icon from that site itself (for example <code>https://github.com/favicon.ico</code>),
+the same site the link opens. No icon service or other third party is
+involved. If the site has no icon, the first letter of the name is shown.</p>
+</li>
+<li><p><strong>Background images from a link.</strong> If you set a background by entering an
+image link, your browser downloads the image from that address.</p>
+</li>
+<li><p><strong>Wallpaper gallery.</strong> Opening the gallery loads image previews directly
+from Wikimedia Commons. Applying an online photo or starting an online
+rotation downloads the current image from Commons when needed. The extension
+saves the selected catalog ID and rotation preference, and your browser may
+cache the images. Gallery search runs on your device.</p>
+</li>
+<li><p><strong>Opening a Quick Link.</strong> Clicking a Quick Link opens that website, like
+any bookmark. Preloading is off by default. If you turn it on in
+Settings, hovering a link asks the browser to preload that page, and
+clicking into the search box opens a connection to your search engine
+ahead of time (no query is sent until you search).</p>
+</li>
+<li><p><strong>Feed.</strong> When the feed is on, the page downloads one public file listing
+the day&#39;s articles (<code>feed.json</code>) — the same file for everyone — at most
+every 30 minutes, and an article&#39;s text when you open it, from the
+project&#39;s public website (<code>new-tab-app.github.io</code>, hosted by GitHub
+Pages). These requests carry no account, cookie or identifier, so they
+don&#39;t say who you are or what you like; like any web server, GitHub sees
+your IP address.
+Ranking and everything the feed learns happen on your device and are never
+sent anywhere. Article pictures are loaded from the publisher&#39;s site,
+without telling it which page you were on; that site sees your IP address
+like any image on the web. &quot;Read the original&quot; opens the publisher&#39;s page.</p>
+</li>
+</ol>
+<p>Engine logos, fonts, and the built-in wallpapers are bundled inside the extension and are not
+downloaded.</p>
+<h2>New Tab Premium (optional, paid)</h2>
+<p>Premium is a one-time purchase that syncs your New Tab across devices and
+browsers. Nothing here applies unless you sign in.</p>
+<p><strong>What is stored on our server</strong>, and only while you have an account:</p>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Your email address</td>
+<td>To sign you in with an emailed code.</td>
+</tr>
+<tr>
+<td>Your New Tab settings, Quick Links, Quick Notes text and background link</td>
+<td>To sync them to your other devices.</td>
+</tr>
+<tr>
+<td>Whether you bought Premium, and the order number</td>
+<td>To unlock sync.</td>
+</tr>
+<tr>
+<td>When your data last changed</td>
+<td>To know which device has the newest copy.</td>
+</tr>
+</tbody></table>
+<p><strong>Who handles it:</strong></p>
+<ul>
+<li><strong>Supabase</strong> (database and sign-in) stores the items above. Your data can
+be read only by your signed-in account; this is enforced by the database
+itself.</li>
+<li><strong>Lemon Squeezy</strong> handles the payment as the seller of record. You give
+your payment details to them, not to New Tab; we receive only the order
+number, the product and that it was paid, plus the email you gave them.</li>
+<li>The sign-in email is sent through our email provider.</li>
+</ul>
+<p>We never see your card details, and we don&#39;t use this data for anything
+other than signing you in and syncing.</p>
+<p><strong>On your device</strong>, the signed-in session is kept in <code>chrome.storage.local</code>
+(this device only). When you sign in on a device that already has New Tab
+set up, the account&#39;s data replaces it; the device&#39;s previous data is kept
+in a local backup on that device.</p>
+<p><strong>Deleting your data:</strong> Settings → Premium → Delete account deletes your
+account and everything synced to it from our server immediately. Signing out
+removes the session from that device. The data on each device stays there
+until you remove it. A Premium purchase belongs to the account it was bought
+with and can&#39;t be moved after the account is deleted.</p>
+<h2>Your rights (GDPR and similar laws)</h2>
+<p><strong>Who is responsible.</strong> The developer of New Tab, Saurav Sharan, is the data
+controller for the Premium data described above. Contact:
+<a href="mailto:contact@sauravsharan.com">contact@sauravsharan.com</a>. For the free version there is no data for us to
+control: it never leaves your browser.</p>
+<p><strong>Why we may use it (legal basis).</strong></p>
+<table>
+<thead>
+<tr>
+<th>Use</th>
+<th>Legal basis (GDPR Art. 6)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Keeping your settings, Quick Links and notes in your browser</td>
+<td>Not processing by us: the data stays on your device.</td>
+</tr>
+<tr>
+<td>Premium sign-in and sync</td>
+<td>Performance of the contract you enter when you buy Premium (Art. 6(1)(b)).</td>
+</tr>
+<tr>
+<td>Keeping the order record</td>
+<td>Legal obligations for tax and accounting (Art. 6(1)(c)); Lemon Squeezy keeps it as the seller of record.</td>
+</tr>
+<tr>
+<td>Preloading pages (off by default)</td>
+<td>Your choice when you turn it on in Settings (Art. 6(1)(a)); turn it off at any time.</td>
+</tr>
+</tbody></table>
+<p><strong>Your rights.</strong> You can, at any time and free of charge:</p>
+<ul>
+<li><strong>See and get a copy</strong> of your data (access and portability): Settings →
+Privacy &amp; Data → Download my data. For Premium data on our server, email us
+and we will send it within one month.</li>
+<li><strong>Correct</strong> it: edit it on the page; Premium sync copies the change.</li>
+<li><strong>Delete</strong> it (erasure): Settings → Privacy &amp; Data → Delete all data on each
+device, and Settings → Premium → Delete account for the server copy.</li>
+<li><strong>Object to or restrict</strong> a use, or <strong>withdraw</strong> a choice you made (such as
+preloading), without affecting what happened before.</li>
+<li><strong>Complain</strong> to your data protection authority (in the EU/EEA, the one where
+you live or work; in the UK, the ICO). We&#39;d appreciate the chance to fix it
+first: <a href="mailto:contact@sauravsharan.com">contact@sauravsharan.com</a>.</li>
+</ul>
+<p><strong>How long we keep it.</strong> Data on your device stays until you delete it or
+remove the extension. Premium data on our server stays while you have an
+account and is deleted immediately when you delete the account. Order records
+are kept by Lemon Squeezy for as long as tax law requires.</p>
+<p><strong>International transfers.</strong> Supabase and Lemon Squeezy may process Premium
+data outside your country, including in the United States. Where data leaves
+the EU/EEA or UK, these providers rely on the European Commission&#39;s Standard
+Contractual Clauses (and the UK addendum) or an adequacy decision.</p>
+<p><strong>No automated decisions.</strong> New Tab makes no automated decisions or profiles
+about you.</p>
+<p><strong>Security.</strong> Premium data is sent only over encrypted connections (HTTPS),
+and the database lets each account read only its own row.</p>
+<h2>What New Tab does not do</h2>
+<ul>
+<li>No account is needed. Sign-in exists only for Premium sync.</li>
+<li>No analytics, telemetry, crash reporting or advertising.</li>
+<li>No reading of your browsing history, bookmarks, open tabs or the pages you
+visit.</li>
+<li>No selling of your data, and no sharing of it with anyone except the
+services that run Premium for you (above).</li>
+<li>No remote code: all code ships inside the extension package.</li>
+</ul>
+<h2>Permissions</h2>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Why it is needed</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>storage</code></td>
+<td>To save your settings, Quick Links, notes and background.</td>
+</tr>
+<tr>
+<td><code>scripting</code></td>
+<td>To type your query into the AI assistant you searched with.</td>
+</tr>
+<tr>
+<td>Access to <code>chatgpt.com</code>, <code>claude.ai</code>, <code>grok.com</code>, <code>perplexity.ai</code>, <code>gemini.google.com</code>, <code>copilot.microsoft.com</code></td>
+<td>The only sites where <code>scripting</code> is used, for the reason above.</td>
+</tr>
+</tbody></table>
+<p>New Tab also replaces the new tab page, which needs no permission. Premium
+sync needs no extra permission.</p>
+<h2>Children</h2>
+<p>New Tab is a general-purpose tool and does not knowingly collect any
+information from anyone, including children. The free version collects
+nothing. Premium accounts are for people aged 16 or over (or the age of
+digital consent where you live, if lower); if you believe a child has created
+an account, contact us and we will delete it.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published at this address
+with a new &quot;Last updated&quot; date. If a future version needs to handle data in
+a new way, that will be stated here before the release that does it.</p>
+<h2>Terms</h2>
+<p>Use of New Tab is also covered by the <a href="terms.html">Terms of Use</a>.</p>
+<h2>Contact</h2>
+<p>Questions or concerns: <a href="mailto:contact@sauravsharan.com">contact@sauravsharan.com</a>.</p>
+</article>
+</main>
+<footer>Short summaries of what's new in tech, science and culture, linking to the original reporting. Made by New Tab. <a href="https://new-tab-app.github.io/feed-engine/about.html">How it works</a> · <a href="https://new-tab-app.github.io/feed-engine/privacy.html">Privacy</a> · <a href="https://new-tab-app.github.io/feed-engine/terms.html">Terms</a>.</footer>
+</body>
+</html>
