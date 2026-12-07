@@ -199,7 +199,7 @@ async function write({
       ...toFeedEntry(id, c, story, page, found ?? undefined),
       score: c.score,
       ...(story.imageQuery ? { imageQuery: story.imageQuery } : {}),
-      ...(found?.imageSource === "ai" ? { aiKeyedV2: true } : {}),
+      ...(found?.imageSource === "ai" ? { aiKeyedV3: true } : {}),
       ...(found ? {} : { pictureTries: 1 })
     })
     log(`  + ${id}`)
@@ -270,7 +270,7 @@ export async function upgradeExcerpts({
       entry,
       toFeedEntry(item.id, candidate, out.story, page, found ?? undefined),
       out.story.imageQuery ? { imageQuery: out.story.imageQuery } : {},
-      found?.imageSource === "ai" ? { aiKeyedV2: true } : {},
+      found?.imageSource === "ai" ? { aiKeyedV3: true } : {},
       found ? {} : { pictureTries: (entry.pictureTries ?? 0) + 1 }
     )
     upgraded++
@@ -295,7 +295,7 @@ export async function backfillImages({
   for (const entry of state.stories) {
     const watermarked =
       entry.item.imageCredit === "AI-generated illustration" &&
-      (!env.POLLINATIONS_TOKEN || !entry.aiKeyedV2)
+      (!env.POLLINATIONS_TOKEN || !entry.aiKeyedV3)
     if (!watermarked) continue
     Object.assign(entry.item, { image: "", imageAlt: "" })
     delete entry.item.imageCredit
@@ -314,7 +314,8 @@ export async function backfillImages({
       title: item.title,
       summary: item.summary,
       imageQuery: entry.imageQuery,
-      cover: item.cover
+      cover: item.cover,
+      topics: item.topics
     }
     const found = await picture(story, { sourceId: "" }, null, item.id)
     entry.pictureTries = (entry.pictureTries ?? 0) + 1
@@ -324,7 +325,7 @@ export async function backfillImages({
       imageAlt: found.imageAlt,
       imageCredit: found.imageCredit
     }
-    if (found.imageSource === "ai") entry.aiKeyedV2 = true
+    if (found.imageSource === "ai") entry.aiKeyedV3 = true
     Object.assign(item, fields)
     Object.assign(article, { image: found.image, imageAlt: found.imageAlt })
     added++

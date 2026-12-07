@@ -156,10 +156,18 @@ export async function fromPexels(query, { fetchImpl, env }) {
   }
 }
 
-/** The words an illustration is drawn from */
+/**
+ * The words an illustration is drawn from. Image models draw what a prompt
+ * names, even after "no", so it only says what to show: the model's concrete
+ * imageQuery, or the cover word and topic. Never the title or summary, which
+ * can name people or brands.
+ */
 export function aiPrompt(story) {
-  const subject = story.imageQuery || story.cover?.word || story.title
-  return `Editorial illustration for a news story: ${subject}. ${story.summary ?? ""} Show objects, places, machines or abstract shapes, not people: no portraits, no faces, no recognisable person. Modern, clean, flat colours, soft light. No text, letters, logos, coins or currency symbols.`
+  const subject =
+    story.imageQuery ||
+    [story.cover?.word, story.topics?.[0]].filter(Boolean).join(", ") ||
+    "technology and science"
+  return `Minimal flat vector illustration of ${String(subject).toLowerCase()}, as an empty scene of objects and shapes, wide composition, calm pastel palette, soft light, plenty of empty space, magazine cover art`
 }
 
 /** Pollinations: draws an illustration and saves it into the site */

@@ -155,9 +155,16 @@ describe("pictures", () => {
     })
     expect(found).toBeNull()
     expect(called).toBe(false)
-    expect(aiPrompt({ title: "T", imageQuery: "a dam" })).toMatch(
-      /a dam\..*No text/
+    expect(aiPrompt({ title: "T", imageQuery: "A Dam" })).toMatch(
+      /^Minimal flat vector illustration of a dam,/
     )
+    const named = aiPrompt({
+      title: "Norman Foster says",
+      cover: { word: "DESIGN" },
+      topics: ["design"]
+    })
+    expect(named).toContain("design, design")
+    expect(named).not.toMatch(/foster|no /i)
   })
   it("uses NASA's own picture first", async () => {
     const found = await findImage(
@@ -245,7 +252,7 @@ describe("watermarked pictures", () => {
       },
       article: { image: "x", imageAlt: "i" },
       pictureTries: 1,
-      ...(keyed ? { aiKeyedV2: true } : {})
+      ...(keyed ? { aiKeyedV3: true } : {})
     })
     const keyed = ai("k", true)
     const old = ai("o", false)
