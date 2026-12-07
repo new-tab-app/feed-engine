@@ -12,6 +12,8 @@ import { mkdtempSync, rmSync } from "node:fs"
 import { tmpdir } from "node:os"
 import { join } from "node:path"
 
+import { normaliseTags, tagsPrompt } from "./tags.mjs"
+
 export const MOTIFS = [
   "orbits",
   "matrix",
@@ -71,7 +73,7 @@ Reply with ONE JSON object and nothing else:
   "kind": one of ${JSON.stringify(KINDS)},
   "topics": 1 or 2 of ${JSON.stringify(topics)},
   "chart": optional {"title": "...", "bars": [{"label": "...", "value": number}]} only when the article gives 2–6 comparable numbers,
-  "imageQuery": "2–5 words naming ONE concrete, photographable thing in the story (a place, building, object, animal, vehicle, landscape), for a photo search; null if nothing concrete (no brand or product names)",
+  "tags": ${tagsPrompt()},
   "cover": {"motif": one of ${JSON.stringify(MOTIFS)}, "word": "ONE word, max 16 letters, that names the subject"}
 }
 
@@ -126,13 +128,11 @@ export function checkStory(story, topics) {
   if (!str(story.title, 120)) problems.push("title")
   if (!str(story.summary, 320)) problems.push("summary")
   if (!str(story.body, 3000)) problems.push("body")
-  // the photo search words are optional: a bad value is dropped, not an error
-  if (
-    story.imageQuery != null &&
-    (typeof story.imageQuery !== "string" || story.imageQuery.length > 60)
-  ) {
-    delete story.imageQuery
-  }
+  // tags are optional: bad ones are dropped, not an error. The visual tag is
+  // also the picture search words.
+  story.tags = normaliseTags(story.tags)
+  if (story.tags.visual) story.imageQuery = story.tags.visual
+  else delete story.imageQuery
   // a near-miss kind ("research", "tutorial") isn't worth losing the story over
   if (!KINDS.includes(story.kind))
     story.kind = KIND_ALIASES[story.kind] ?? "news"

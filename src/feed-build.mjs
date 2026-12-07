@@ -275,7 +275,8 @@ const ITEM_FIELDS = [
   "duration",
   "quote",
   "alsoCoveredBy",
-  "lean"
+  "lean",
+  "tags"
 ]
 const ARTICLE_FIELDS = ["whyItMatters", "keyFacts", "chart", "links", "facts"]
 

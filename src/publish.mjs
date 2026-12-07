@@ -21,6 +21,7 @@ import { fileURLToPath } from "node:url"
 
 import { buildFeed } from "./feed-build.mjs"
 import { renderLab } from "./lab.mjs"
+import { tagList } from "./tags.mjs"
 import {
   renderAbout,
   renderIndex,
@@ -69,6 +70,9 @@ export function toFeedEntry(id, candidate, story, page, found) {
     pick: false,
     kind: story.kind,
     cover,
+    ...(story.tags && Object.keys(story.tags).length
+      ? { tags: tagList(story.tags) }
+      : {}),
     ...(picture.imageCredit ? { imageCredit: picture.imageCredit } : {}),
     ...(candidate.alsoCoveredBy?.length
       ? { alsoCoveredBy: candidate.alsoCoveredBy }

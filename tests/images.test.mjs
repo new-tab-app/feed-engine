@@ -102,6 +102,8 @@ describe("pictures", () => {
     const fetchImpl = async (url) => {
       if (url.includes("wikimedia")) return { ok: false, status: 429 }
       if (url.includes("openverse")) return json({ results: [] })
+      if (url.includes("images-api.nasa.gov"))
+        return json({ collection: { items: [] } })
       return {
         ok: true,
         status: 200,
@@ -276,5 +278,56 @@ describe("layout lab", () => {
     for (const [id] of LAYOUTS) expect(html).toContain(`data-layout="${id}"`)
     expect(html).toContain('fetch("feed.json"')
     expect(html).not.toMatch(/<script[^>]+src=/)
+  })
+})
+
+describe("tags and picture sources", () => {
+  it("cleans the model's tags and lists them as facet:value", async () => {
+    const { normaliseTags, tagList, tagsFromList } = await import(
+      "../src/tags.mjs"
+    )
+    const tags = normaliseTags({
+      field: " Robotics ",
+      audience: "developers",
+      tone: "angry",
+      style: "futuristic",
+      visual: "null",
+      entity: "a:b",
+      extra: "x"
+    })
+    expect(tags).toEqual({
+      field: "robotics",
+      audience: "developers",
+      style: "futuristic"
+    })
+    const list = tagList(tags)
+    expect(list).toEqual([
+      "field:robotics",
+      "audience:developers",
+      "style:futuristic"
+    ])
+    expect(tagsFromList(list)).toEqual(tags)
+  })
+  it("orders picture sources by the story's topic and style", async () => {
+    const { sourcesFor } = await import("../src/images.mjs")
+    expect(
+      sourcesFor({ topics: ["space"], tags: { style: "scientific" } })
+    ).toEqual(["nasa", "nasa-library", "commons", "ai"])
+    expect(sourcesFor({ topics: ["ai"], tags: { style: "abstract" } })).toEqual(
+      ["ai", "nasa"]
+    )
+    expect(
+      sourcesFor({ topics: ["business"], tags: { style: "human" } })
+    ).toEqual(["nasa", "commons", "openverse", "pexels", "ai"])
+  })
+  it("draws in the story's style from its tags, never its title", async () => {
+    const { aiPrompt } = await import("../src/images.mjs")
+    const p = aiPrompt({
+      title: "Jane Doe resigns",
+      tags: { visual: "wind turbines", style: "natural" }
+    })
+    expect(p).toContain("wind turbines")
+    expect(p).toContain("natural greens")
+    expect(p).not.toMatch(/jane/i)
   })
 })

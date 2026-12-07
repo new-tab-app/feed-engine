@@ -70,19 +70,28 @@ With the Claude API instead (at most 120 summaries a day, roughly 4,000 tokens i
 - **Pictures:** only NASA's, credited, and only when they come with a description. Everything else gets a cover the extension draws.
 - **Kept:** 7 days of stories. Article text is never stored.
 
+## Tags
+
+Every summary comes with up to 10 tags, one per facet (`src/tags.mjs`): `field`, `entity`, `region`, `audience`, `tone`, `timeliness`, `depth`, `impact`, `visual` (a concrete thing to picture) and `style` (the look a picture should have). Facets with a fixed list reject anything else, and a bad tag is dropped, never the story.
+
+The feed carries them as `"facet:value"` strings in each item's `tags`, for the extension's ranking and filters. Story pages show the field, organisation, region and audience. Stories made before tags existed are re-summarised when the day's quota has room.
+
 ## Pictures
 
-Each new story gets a picture from the first source that has one (`images` in `config/cloud.json` sets the order; `src/images.mjs`):
+Pictures are chosen by the story's tags from the sources in **`src/image-sources.json`**. Edit that file to reorder sources, switch one off (`"enabled": false`) or change what each is good for (`goodFor` topics and styles). Entries the engine has no code for yet (Unsplash, Pixabay, The Met, Smithsonian, Europeana, Library of Congress, ESA) are kept there as a catalogue, with their sites, API docs, licences and keys.
+
+The engine can use:
 
 1. **NASA**'s own picture, on NASA stories.
-2. **Wikimedia Commons**, searched with the model's `imageQuery` (a concrete thing to show). Only landscape files under CC0, public domain, CC BY or CC BY-SA.
-3. **Openverse** (Creative Commons images that allow commercial use). No key is needed, but anonymous use is often throttled.
-4. **Pexels**, only when the `PEXELS_API_KEY` secret is set (free key at pexels.com/api).
-5. An **AI illustration** from Pollinations, saved into the site as `images/<id>.jpg`, only when the `POLLINATIONS_API_KEY` secret is set (from an account at enter.pollinations.ai). Without a token, Pollinations stamps its logo on every picture, so the engine skips it. At most `aiImagesPerRun` (3) per run.
+2. **NASA Image Library** for space, science and climate stories.
+3. **Wikimedia Commons**: only landscape files under CC0, public domain, CC BY or CC BY-SA.
+4. **Openverse**: Creative Commons images that allow commercial use. Anonymous use is often throttled.
+5. **Pexels**, only when the `PEXELS_API_KEY` secret is set.
+6. An **AI illustration** from Pollinations, saved into the site as `images/<id>.jpg`, only when the `POLLINATIONS_API_KEY` secret is set (without it, Pollinations adds a watermark). At most `aiImagesPerRun` per run. It's drawn in the story's `style`, from its `visual` or `field` tag, never from the title.
 
-If none fits, the story keeps the drawn cover the extension makes. Library pictures stay on their own CDN and carry a credit line with the author and licence. Each run also gives up to `imageBackfillPerRun` (10) older stories without a picture one try.
+Stories tagged abstract, futuristic, data or playful go to the AI illustration first; the rest try the photo libraries first, searching with the `visual` tag. If nothing fits, the story keeps the drawn cover. Library pictures stay on their own CDN with a credit line naming the author and licence. Each run also gives up to `imageBackfillPerRun` older stories without a picture another try (3 tries each).
 
-AI pictures add to the size of the `gh-pages` history over time (about 3 a run). Pictures of stories that have left the feed are deleted from the site, but stay in git history.
+AI pictures add to the size of the `gh-pages` history over time. Pictures of stories that have left the feed are deleted from the site, but stay in git history.
 
 ## Layout lab
 

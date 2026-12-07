@@ -22,6 +22,7 @@ import { fileURLToPath } from "node:url"
 import { runApi } from "./api.mjs"
 import { runGemini } from "./gemini.mjs"
 import { findImage } from "./images.mjs"
+import { tagsFromList } from "./tags.mjs"
 import { canonicalUrl, dedupe, ignoreReason, rank, storyId } from "./filter.mjs"
 import { createFetcher, mapLimit } from "./http.mjs"
 import { extractArticle, limitWords, parseFeed } from "./parse.mjs"
@@ -209,8 +210,9 @@ async function write({
 }
 
 /**
- * Stories published as excerpts (no key yet, or the quota ran out) get a real
- * summary once there's room: newest first, keeping their id so links stay.
+ * Stories published as excerpts (no key yet, or the quota ran out), or
+ * before tags existed, get a real summary once there's room: newest first,
+ * keeping their id so links stay.
  */
 export async function upgradeExcerpts({
   state,
@@ -225,7 +227,11 @@ export async function upgradeExcerpts({
 }) {
   if (!runner || room <= 0) return 0
   const excerpts = state.stories
-    .filter((s) => s.article.license.startsWith("Excerpt") && !s.upgradeTried)
+    .filter(
+      (s) =>
+        (s.article.license.startsWith("Excerpt") || !s.item.tags?.length) &&
+        !s.upgradeTried
+    )
     .sort((a, b) => b.item.publishedAt.localeCompare(a.item.publishedAt))
     .slice(0, room)
   let upgraded = 0
@@ -314,6 +320,7 @@ export async function backfillImages({
       title: item.title,
       summary: item.summary,
       imageQuery: entry.imageQuery,
+      tags: tagsFromList(item.tags),
       cover: item.cover,
       topics: item.topics
     }

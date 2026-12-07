@@ -59,6 +59,7 @@ article{max-width:720px;margin:0 auto}article h1{font-size:32px;line-height:1.2;
 .lede{font-size:19px;font-weight:500}.why{border-left:4px solid var(--accent);padding:12px 16px;background:var(--card);border-radius:12px}
 .btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 18px;border-radius:999px;font-weight:600;text-decoration:none}
 .legal table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}.legal th,.legal td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+.tags span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;color:var(--muted)}
 footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:32px}
 `
 
@@ -143,6 +144,15 @@ export function renderIndex(items, { siteUrl }) {
   })
 }
 
+/** The tags a reader cares about, as small labels */
+function tagChips(tags) {
+  const shown = (tags ?? []).filter((t) =>
+    /^(field|entity|region|audience):/.test(t)
+  )
+  if (!shown.length) return ""
+  return `<p class="tags">${shown.map((t) => `<span>${esc(t.slice(t.indexOf(":") + 1))}</span>`).join("")}</p>`
+}
+
 export function renderStory(item, article, { siteUrl }) {
   const [lede, ...rest] = article.body.split(/\n\s*\n/)
   const facts = article.keyFacts?.length
@@ -166,6 +176,7 @@ ${item.image ? `<figure class="hero"><img src="${esc(item.image)}" alt="${esc(it
 ${markdownToHtml(rest.join("\n\n"))}
 ${article.whyItMatters ? `<div class="why"><strong>Why it matters.</strong> ${esc(article.whyItMatters)}</div>` : ""}
 ${facts}
+${tagChips(item.tags)}
 ${also}
 <p class="meta">${esc(article.license)}</p>
 ${article.sourceUrl ? `<p><a class="btn" href="${esc(article.sourceUrl)}" rel="noopener">Read the full story on ${esc(article.source)}</a></p>` : ""}

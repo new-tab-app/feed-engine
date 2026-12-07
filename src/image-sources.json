@@ -1,0 +1,183 @@
+[
+  {
+    "id": "nasa",
+    "name": "NASA (picture on the article)",
+    "site": "https://www.nasa.gov",
+    "licence": "Public domain (NASA media policy)",
+    "key": null,
+    "enabled": true,
+    "goodFor": { "topics": [], "styles": [] },
+    "notes": "Used only for NASA's own articles, when the picture has a description."
+  },
+  {
+    "id": "nasa-library",
+    "name": "NASA Image and Video Library",
+    "site": "https://images.nasa.gov",
+    "api": "https://images-api.nasa.gov/search",
+    "docs": "https://images.nasa.gov/docs/images.nasa.gov_api_docs.pdf",
+    "licence": "Generally public domain; some items credit a partner",
+    "key": null,
+    "enabled": true,
+    "goodFor": {
+      "topics": ["space", "science", "climate"],
+      "styles": ["scientific", "futuristic"]
+    },
+    "notes": "Searched with the story's visual tag, then its field."
+  },
+  {
+    "id": "commons",
+    "name": "Wikimedia Commons",
+    "site": "https://commons.wikimedia.org",
+    "api": "https://commons.wikimedia.org/w/api.php",
+    "docs": "https://www.mediawiki.org/wiki/API:Search",
+    "licence": "Only CC0, public domain, CC BY and CC BY-SA files are taken",
+    "key": null,
+    "enabled": true,
+    "goodFor": {
+      "topics": [],
+      "styles": [
+        "natural",
+        "urban",
+        "industrial",
+        "cultural",
+        "scientific",
+        "human"
+      ]
+    },
+    "notes": "Best for places, buildings, machines and nature. Needs a polite user agent."
+  },
+  {
+    "id": "openverse",
+    "name": "Openverse",
+    "site": "https://openverse.org",
+    "api": "https://api.openverse.org/v1/images/",
+    "docs": "https://api.openverse.org/v1/",
+    "licence": "Creative Commons that allow commercial use and changes",
+    "key": null,
+    "enabled": true,
+    "goodFor": {
+      "topics": [],
+      "styles": [
+        "natural",
+        "urban",
+        "industrial",
+        "cultural",
+        "human",
+        "playful"
+      ]
+    },
+    "notes": "Searches Flickr, Commons and museums at once. Anonymous use is often throttled; free registered keys raise the limit."
+  },
+  {
+    "id": "pexels",
+    "name": "Pexels",
+    "site": "https://www.pexels.com",
+    "api": "https://api.pexels.com/v1/search",
+    "docs": "https://www.pexels.com/api/documentation/",
+    "licence": "Pexels licence: free to use, credit appreciated",
+    "key": "PEXELS_API_KEY",
+    "enabled": true,
+    "goodFor": {
+      "topics": ["business", "startups", "health", "productivity", "design"],
+      "styles": ["human", "urban", "natural", "playful"]
+    },
+    "notes": "Strong for everyday, office and lifestyle scenes. 200 requests an hour free."
+  },
+  {
+    "id": "ai",
+    "name": "Pollinations (AI illustration)",
+    "site": "https://pollinations.ai",
+    "api": "https://gen.pollinations.ai/image/",
+    "docs": "https://enter.pollinations.ai/api/docs",
+    "licence": "AI-generated; credited as such",
+    "key": "POLLINATIONS_TOKEN",
+    "enabled": true,
+    "goodFor": { "topics": [], "styles": [] },
+    "notes": "The fallback for every story, and the first choice for abstract, futuristic, data and playful stories. Saved into the site."
+  },
+  {
+    "id": "unsplash",
+    "name": "Unsplash",
+    "site": "https://unsplash.com",
+    "docs": "https://unsplash.com/documentation",
+    "licence": "Unsplash licence; the API requires hotlinking and credit",
+    "key": "UNSPLASH_ACCESS_KEY",
+    "enabled": false,
+    "goodFor": { "topics": [], "styles": ["natural", "urban", "human"] },
+    "notes": "Not wired up yet. Free key; 50 requests an hour in demo mode."
+  },
+  {
+    "id": "pixabay",
+    "name": "Pixabay",
+    "site": "https://pixabay.com",
+    "docs": "https://pixabay.com/api/docs/",
+    "licence": "Pixabay content licence; images must be downloaded, not hotlinked for long",
+    "key": "PIXABAY_API_KEY",
+    "enabled": false,
+    "goodFor": { "topics": [], "styles": ["natural", "playful", "abstract"] },
+    "notes": "Not wired up yet. Also has illustrations and vectors."
+  },
+  {
+    "id": "met",
+    "name": "The Met Open Access",
+    "site": "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+    "docs": "https://metmuseum.github.io/",
+    "licence": "CC0 for public-domain artworks",
+    "key": null,
+    "enabled": false,
+    "goodFor": {
+      "topics": ["design", "music", "film"],
+      "styles": ["cultural"]
+    },
+    "notes": "Not wired up yet. Artworks and objects: good for culture and history stories."
+  },
+  {
+    "id": "smithsonian",
+    "name": "Smithsonian Open Access",
+    "site": "https://www.si.edu/openaccess",
+    "docs": "https://edan.si.edu/openaccess/apidocs/",
+    "licence": "CC0 items only",
+    "key": "SMITHSONIAN_API_KEY (from api.data.gov)",
+    "enabled": false,
+    "goodFor": {
+      "topics": ["science", "space", "design"],
+      "styles": ["cultural", "scientific"]
+    },
+    "notes": "Not wired up yet. Science, nature, aircraft and space objects."
+  },
+  {
+    "id": "europeana",
+    "name": "Europeana",
+    "site": "https://www.europeana.eu",
+    "docs": "https://pro.europeana.eu/page/apis",
+    "licence": "Varies per item; filter to open licences",
+    "key": "EUROPEANA_API_KEY",
+    "enabled": false,
+    "goodFor": {
+      "topics": ["design", "film", "music"],
+      "styles": ["cultural"]
+    },
+    "notes": "Not wired up yet. European museums, libraries and archives."
+  },
+  {
+    "id": "loc",
+    "name": "Library of Congress",
+    "site": "https://www.loc.gov/free-to-use/",
+    "docs": "https://www.loc.gov/apis/",
+    "licence": "Varies; the Free to Use sets are cleared",
+    "key": null,
+    "enabled": false,
+    "goodFor": { "topics": ["policy"], "styles": ["cultural"] },
+    "notes": "Not wired up yet. History, maps and American archives."
+  },
+  {
+    "id": "esa",
+    "name": "ESA Multimedia",
+    "site": "https://www.esa.int/ESA_Multimedia/Images",
+    "licence": "Many images CC BY-SA 3.0 IGO; check each",
+    "key": null,
+    "enabled": false,
+    "goodFor": { "topics": ["space"], "styles": ["scientific"] },
+    "notes": "No public API. Worth a manual look for space stories."
+  }
+]

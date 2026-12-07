@@ -141,11 +141,21 @@ describe("excerpt upgrades", () => {
       stories: [
         entry("old", "2026-12-06T00:00:00Z", "Excerpt from Site's own feed."),
         entry("new", "2026-12-07T00:00:00Z", "Excerpt from Site's own feed."),
-        entry(
-          "done",
-          "2026-12-07T01:00:00Z",
-          "Summary © New Tab. Original: Site."
-        )
+        {
+          ...entry(
+            "done",
+            "2026-12-07T01:00:00Z",
+            "Summary © New Tab. Original: Site."
+          ),
+          item: {
+            id: "done",
+            title: "Done",
+            source: "Site",
+            publishedAt: "2026-12-07T01:00:00Z",
+            topics: ["ai"],
+            tags: ["field:robotics"]
+          }
+        }
       ]
     }
     const html =

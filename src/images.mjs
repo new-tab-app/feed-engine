@@ -1,32 +1,79 @@
 /**
  * @file images.mjs
- * @description A picture for each story, from free sources, tried in order:
+ * @description A picture for each story, chosen by its tags from the sources in
+ * image-sources.json (edit that file to add, reorder or switch off sources;
+ * entries marked "enabled": false are a catalogue of places still to wire up).
  *
- *   nasa       NASA's own picture on the article (public domain)
- *   commons    Wikimedia Commons search (free licences only, no key)
- *   openverse  Openverse search (Creative Commons, no key; often throttled)
- *   pexels     Pexels search (free licence; only with a PEXELS_API_KEY secret)
- *   ai         an AI illustration from Pollinations (needs a POLLINATIONS_API_KEY secret, passed in as POLLINATIONS_TOKEN:
- *              without one it adds a watermark)
+ * The engine can use: nasa (the article's own NASA picture), nasa-library,
+ * commons, openverse, pexels (with PEXELS_API_KEY) and ai (Pollinations, with
+ * POLLINATIONS_TOKEN; without one it adds a watermark).
  *
- * When none fits, the story keeps its drawn cover. Library pictures are linked
- * from their own CDN with a credit line naming the author and licence. AI
- * pictures are saved into the site (images/<id>.jpg) and credited as AI-made.
- *
- * The search words come from the model's `imageQuery` (a concrete thing to
- * show). A story without one has nothing photographable, so it skips the
- * photo libraries.
+ * A source is tried when its "goodFor" topics or styles match the story's
+ * topic or style tag (or when it lists none). Abstract, futuristic, data and
+ * playful stories go to the AI illustration first; the rest try the photo
+ * libraries first. Library searches use the story's visual tag. When nothing
+ * fits, the story keeps its drawn cover. Library pictures are linked from
+ * their own CDN with a credit line; AI pictures are saved into the site
+ * (images/<id>.jpg) and credited as AI-made.
  */
-import { mkdirSync, writeFileSync } from "node:fs"
-import { join } from "node:path"
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs"
+import { dirname, join } from "node:path"
+import { fileURLToPath } from "node:url"
 
-export const DEFAULT_IMAGE_SOURCES = [
+/** The editable list of picture sources */
+export const IMAGE_SOURCES = JSON.parse(
+  readFileSync(
+    join(dirname(fileURLToPath(import.meta.url)), "image-sources.json"),
+    "utf8"
+  )
+)
+/** Sources the engine has code for */
+const ADAPTED = new Set([
   "nasa",
+  "nasa-library",
   "commons",
   "openverse",
   "pexels",
   "ai"
-]
+])
+export const DEFAULT_IMAGE_SOURCES = IMAGE_SOURCES.filter(
+  (s) => s.enabled && ADAPTED.has(s.id)
+).map((s) => s.id)
+/** Styles an illustration suits better than a photo */
+const AI_FIRST = new Set(["abstract", "futuristic", "data", "playful"])
+/** How each style tag is drawn */
+const STYLE_WORDS = {
+  futuristic: "sleek futuristic forms, glowing accents, deep blues and violets",
+  scientific: "precise scientific illustration, clean lines, cool tones",
+  natural: "organic shapes, natural greens and earth tones",
+  industrial: "machines and structures, steel greys with orange accents",
+  urban: "city architecture, crisp geometry, warm evening light",
+  cultural: "rich textures, warm heritage colours",
+  abstract: "abstract geometric composition, bold overlapping shapes",
+  human: "warm everyday objects and spaces, friendly colours",
+  playful: "playful rounded shapes, bright cheerful colours",
+  data: "charts, grids and flowing lines, teal and indigo"
+}
+
+/** The sources to try for this story, in order */
+export function sourcesFor(story, allowed = DEFAULT_IMAGE_SOURCES) {
+  const style = story.tags?.style
+  const topic = story.topics?.[0]
+  const fits = (s) => {
+    const { topics = [], styles = [] } = s.goodFor ?? {}
+    if (!topics.length && !styles.length) return true
+    if (topic && topics.includes(topic)) return true
+    if (styles.length && !style) return true
+    return Boolean(style && styles.includes(style))
+  }
+  const list = IMAGE_SOURCES.filter(
+    (s) => allowed.includes(s.id) && ADAPTED.has(s.id) && fits(s)
+  ).map((s) => s.id)
+  if (style && AI_FIRST.has(style) && list.includes("ai")) {
+    return ["ai", ...list.filter((id) => id !== "ai")]
+  }
+  return list
+}
 
 /** Licences that allow reuse with a credit (no "non-commercial", no "no derivatives") */
 const FREE_LICENCE =
@@ -134,6 +181,36 @@ export async function fromOpenverse(query, { fetchImpl, userAgent }) {
   }
 }
 
+/** NASA's image library: mostly public domain; picks a large rendition */
+export async function fromNasaLibrary(query, { fetchImpl, userAgent }) {
+  const params = new URLSearchParams({
+    q: query,
+    media_type: "image",
+    page_size: "5"
+  })
+  const data = await getJson(
+    fetchImpl,
+    `https://images-api.nasa.gov/search?${params}`,
+    { "user-agent": userAgent }
+  )
+  for (const item of data?.collection?.items ?? []) {
+    const info = item.data?.[0]
+    const links = (item.links ?? []).map((l) => l.href)
+    const href =
+      links.find((h) => /~large\.jpe?g$/i.test(h)) ??
+      links.find((h) => /~medium\.jpe?g$/i.test(h)) ??
+      links.find((h) => /~small\.jpe?g$/i.test(h))
+    if (!info || !href) continue
+    const credit = info.secondary_creator || info.center || "NASA"
+    return {
+      image: href,
+      imageAlt: short(plain(info.description_508 || info.title), 200),
+      imageCredit: `Image: ${short(credit, 60)} / NASA Image Library`
+    }
+  }
+  return null
+}
+
 /** Pexels: free licence, credit asked for; needs a free key */
 export async function fromPexels(query, { fetchImpl, env }) {
   if (!env.PEXELS_API_KEY) return null
@@ -163,11 +240,15 @@ export async function fromPexels(query, { fetchImpl, env }) {
  * can name people or brands.
  */
 export function aiPrompt(story) {
+  const tags = story.tags ?? {}
   const subject =
+    tags.visual ||
     story.imageQuery ||
+    tags.field ||
     [story.cover?.word, story.topics?.[0]].filter(Boolean).join(", ") ||
     "technology and science"
-  return `Bold flat vector illustration of ${String(subject).toLowerCase()}, one clear central subject, simple geometric shapes, vivid contrasting colours, wide editorial magazine illustration`
+  const look = STYLE_WORDS[tags.style] ?? "vivid contrasting colours"
+  return `Bold flat vector illustration of ${String(subject).toLowerCase()}, one clear central subject, simple geometric shapes, ${look}, wide editorial magazine illustration`
 }
 
 /** Pollinations: draws an illustration and saves it into the site */
@@ -211,7 +292,10 @@ export async function fromAi(
   writeFileSync(join(repoDir, "images", `${id}.jpg`), bytes)
   return {
     image: `${siteUrl}/images/${id}.jpg`,
-    imageAlt: short(`Illustration: ${story.imageQuery || story.title}`, 200),
+    imageAlt: short(
+      `Illustration: ${story.tags?.visual || story.imageQuery || story.tags?.field || story.title}`,
+      200
+    ),
     imageCredit: "AI-generated illustration"
   }
 }
@@ -226,7 +310,7 @@ export async function findImage(
   page,
   {
     id,
-    sources = DEFAULT_IMAGE_SOURCES,
+    sources: allowed = DEFAULT_IMAGE_SOURCES,
     budget = { ai: 0 },
     fetchImpl = fetch,
     env = process.env,
@@ -237,9 +321,9 @@ export async function findImage(
     log = () => {}
   }
 ) {
-  const query = String(story.imageQuery ?? "").trim()
+  const query = String(story.tags?.visual ?? story.imageQuery ?? "").trim()
   const ctx = { fetchImpl, env, userAgent, id, repoDir, siteUrl, aiGapMs }
-  for (const source of sources) {
+  for (const source of sourcesFor(story, allowed)) {
     try {
       let found = null
       if (source === "nasa") {
@@ -258,6 +342,7 @@ export async function findImage(
       } else if (query) {
         const finder = {
           commons: fromCommons,
+          "nasa-library": fromNasaLibrary,
           openverse: fromOpenverse,
           pexels: fromPexels
         }[source]
