@@ -11,8 +11,8 @@
 <meta property="og:title" content="Why continuous latent reasoning fails in language models · New Tab News">
 <meta property="og:description" content="Researchers test continuous latent reasoning to speed up language models by skipping text tokens, but find that unanchored latent vectors often collapse without direct training signals.">
 <meta property="og:url" content="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-when-continuous-latent-reasoning-fails-a-controlled-study.html">
-
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://new-tab-app.github.io/feed-engine/images/2026-12-07-when-continuous-latent-reasoning-fails-a-controlled-study.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--bg:#f7f7f5;--fg:#16181d;--muted:#5d6370;--card:#fff;--line:#e3e4e8;--accent:#0f766e}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1115;--fg:#eceef2;--muted:#9aa1ad;--card:#171a21;--line:#2a2e38;--accent:#2dd4bf}}
@@ -39,7 +39,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
 <article>
 <div class="meta">arXiv cs.CL · 2026-12-07</div>
 <h1>Why continuous latent reasoning fails in language models</h1>
-
+<figure class="hero"><img src="https://new-tab-app.github.io/feed-engine/images/2026-12-07-when-continuous-latent-reasoning-fails-a-controlled-study.jpg" alt="Illustration: Why continuous latent reasoning fails in language models"><figcaption class="meta">AI-generated illustration</figcaption></figure>
 <p class="lede">Large language models often rely on explicit chain-of-thought reasoning to solve complex problems, yet generating these extra tokens slows down inference. To bypass text generation, continuous latent reasoning feeds a continuous vector back as the next input. Without the vocabulary acting as an anchor, however, these latent vectors can lose vital information or be ignored by the model entirely.</p>
 <p>Because these hidden vectors cannot be read as text, such failures are difficult to detect at scale. The study categorises continuous reasoning methods by strategy, architecture and training stage, while defining four distinct collapse modes. These predictions are tested using a fine-tuned GPT-2 model with 124 million parameters on synthetic arithmetic tasks of four and six steps.</p>
 <p>The findings show that latent vectors only succeed when each one receives its own training signal. Compression using a loss on every latent maintains 99% accuracy on four-step problems and runs up to 3.2 times faster than traditional chain-of-thought processing. Without this specific loss, compression and recurrence strategies tend to collapse.</p>
