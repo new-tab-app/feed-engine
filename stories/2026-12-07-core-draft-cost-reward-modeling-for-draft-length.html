@@ -11,7 +11,7 @@
 <meta property="og:title" content="CoRe-Draft optimizes speculative decoding for large language models · New Tab News">
 <meta property="og:description" content="Researchers introduce CoRe-Draft, a cost-reward framework that optimizes draft length selection in batched speculative decoding to boost throughput.">
 <meta property="og:url" content="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-core-draft-cost-reward-modeling-for-draft-length.html">
-<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled">
+<meta property="og:image" content="https://new-tab-app.github.io/feed-engine/images/2026-12-07-core-draft-cost-reward-modeling-for-draft-length.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--bg:#f7f7f5;--fg:#16181d;--muted:#5d6370;--card:#fff;--line:#e3e4e8;--accent:#0f766e}
@@ -40,7 +40,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
 <article>
 <div class="meta">arXiv cs.LG · 2026-12-07</div>
 <h1>CoRe-Draft optimizes speculative decoding for large language models</h1>
-<figure class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Part of Epstein Files released by the DOJ on December 19 2025"><figcaption class="meta">Photo: Federal Bureau of Investigation / Wikimedia Commons, Public domain</figcaption></figure>
+<figure class="hero"><img src="https://new-tab-app.github.io/feed-engine/images/2026-12-07-core-draft-cost-reward-modeling-for-draft-length.jpg" alt="Illustration: computer server racks"><figcaption class="meta">AI-generated illustration</figcaption></figure>
 <p class="lede">Autoregressive large language models traditionally generate one token per target model step, limiting parallel work. Speculative decoding speeds this up by drafting and verifying multiple tokens at once. However, in large batches, longer drafts increase the verification workload while offering diminishing returns, turning draft length selection into a complex tradeoff.</p>
 <p>To solve this, researchers have developed CoRe-Draft, a cost-reward framework designed for batched speculative decoding. At each verification step, the system estimates candidate action latencies from workload features and calculates expected token progress using draft model probabilities. It then solves a fractional optimization problem to select optimal draft lengths across all active requests.</p>
 <p>Evaluations across various target models and datasets demonstrate clear performance improvements. Compared to a static 16-token draft length policy at a batch size of 32, CoRe-Draft achieves throughput gains ranging between 12.2% and 44.6% across all tested target models.</p>
