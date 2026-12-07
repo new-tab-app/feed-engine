@@ -6,7 +6,7 @@
  *   commons    Wikimedia Commons search (free licences only, no key)
  *   openverse  Openverse search (Creative Commons, no key; often throttled)
  *   pexels     Pexels search (free licence; only with a PEXELS_API_KEY secret)
- *   ai         an AI illustration from Pollinations (needs a POLLINATIONS_TOKEN secret:
+ *   ai         an AI illustration from Pollinations (needs a POLLINATIONS_API_KEY secret, passed in as POLLINATIONS_TOKEN:
  *              without one it adds a watermark)
  *
  * When none fits, the story keeps its drawn cover. Library pictures are linked

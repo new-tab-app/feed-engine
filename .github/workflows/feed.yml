@@ -41,7 +41,7 @@ jobs:
           FEED_GEMINI_MODEL: ${{ vars.FEED_GEMINI_MODEL }}
           # optional: more pictures (free keys)
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-          POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
+          POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_API_KEY }}
           # paid alternative: the Claude API
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           FEED_MODEL: ${{ vars.FEED_MODEL }}

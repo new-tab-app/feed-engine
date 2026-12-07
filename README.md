@@ -78,7 +78,7 @@ Each new story gets a picture from the first source that has one (`images` in `c
 2. **Wikimedia Commons**, searched with the model's `imageQuery` (a concrete thing to show). Only landscape files under CC0, public domain, CC BY or CC BY-SA.
 3. **Openverse** (Creative Commons images that allow commercial use). No key is needed, but anonymous use is often throttled.
 4. **Pexels**, only when the `PEXELS_API_KEY` secret is set (free key at pexels.com/api).
-5. An **AI illustration** from Pollinations, saved into the site as `images/<id>.jpg`, only when the `POLLINATIONS_TOKEN` secret is set (from an account at enter.pollinations.ai). Without a token, Pollinations stamps its logo on every picture, so the engine skips it. At most `aiImagesPerRun` (3) per run.
+5. An **AI illustration** from Pollinations, saved into the site as `images/<id>.jpg`, only when the `POLLINATIONS_API_KEY` secret is set (from an account at enter.pollinations.ai). Without a token, Pollinations stamps its logo on every picture, so the engine skips it. At most `aiImagesPerRun` (3) per run.
 
 If none fits, the story keeps the drawn cover the extension makes. Library pictures stay on their own CDN and carry a credit line with the author and licence. Each run also gives up to `imageBackfillPerRun` (10) older stories without a picture one try.
 
