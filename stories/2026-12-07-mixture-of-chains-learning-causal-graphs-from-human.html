@@ -23,6 +23,7 @@ header a.brand{font-weight:800;font-size:20px;color:var(--fg);text-decoration:no
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
 .card a{color:inherit;text-decoration:none}.card .cover{aspect-ratio:2/1;display:grid;place-items:center;font-weight:800;letter-spacing:.04em;color:#fff;font-size:28px;text-transform:uppercase}
+img.cover{width:100%;object-fit:cover;display:block}.hero{margin:0 0 16px}.hero img{width:100%;border-radius:16px;display:block}.hero figcaption{margin-top:6px}
 .card .in{padding:14px 16px}.meta{color:var(--muted);font-size:13px}.card h2{font-size:18px;line-height:1.3;margin:6px 0}
 .card p{margin:0;color:var(--muted);font-size:15px}
 article{max-width:720px;margin:0 auto}article h1{font-size:32px;line-height:1.2;margin:8px 0 16px}
@@ -38,6 +39,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
 <article>
 <div class="meta">arXiv cs.LG · 2026-12-07</div>
 <h1>New Framework Learns Causal Graphs From Human Knowledge</h1>
+
 <p class="lede">Causal discovery typically relies heavily on data-driven methods, treating human input merely as auxiliary constraints. However, human causal knowledge provides valuable structural information, despite being heterogeneous and noisy across different individuals. Existing approaches often fail to capture this underlying structure properly, frequently resulting in unreliable or cyclic graphs.</p>
 <p>To address these limitations, researchers have introduced the Mixture-of-Chains framework. MOC directly learns causal graphs from human causal judgments by modeling them as a mixture of latent causal chains. Each individual chain represents a coherent pathway inside human belief structures, enabling the system to account for variations across different people and reasoning contexts.</p>
 <p>The framework adaptively extracts these chains from noisy inputs and integrates them to form a globally consistent causal graph. Experiments using synthetic Bayesian network benchmarks and real human data indicate that MOC can recover ground-truth causal structures effectively while remaining robust to input noise and inter-subject variability. Theoretical analysis further supports the recovery conditions for the method.</p>

@@ -23,6 +23,7 @@ header a.brand{font-weight:800;font-size:20px;color:var(--fg);text-decoration:no
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
 .card a{color:inherit;text-decoration:none}.card .cover{aspect-ratio:2/1;display:grid;place-items:center;font-weight:800;letter-spacing:.04em;color:#fff;font-size:28px;text-transform:uppercase}
+img.cover{width:100%;object-fit:cover;display:block}.hero{margin:0 0 16px}.hero img{width:100%;border-radius:16px;display:block}.hero figcaption{margin-top:6px}
 .card .in{padding:14px 16px}.meta{color:var(--muted);font-size:13px}.card h2{font-size:18px;line-height:1.3;margin:6px 0}
 .card p{margin:0;color:var(--muted);font-size:15px}
 article{max-width:720px;margin:0 auto}article h1{font-size:32px;line-height:1.2;margin:8px 0 16px}
@@ -36,7 +37,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
 <header><a class="brand" href="https://new-tab-app.github.io/feed-engine/">New Tab News</a><nav><a href="https://new-tab-app.github.io/feed-engine/about.html">About</a> · <a href="https://new-tab-app.github.io/feed-engine/rss.xml">RSS</a></nav></header>
 <main>
 <article class="legal"><h1>Privacy Policy — New Tab</h1>
-<p><em>Last updated: 7 December 2026 (the feed is now served by GitHub Pages)</em></p>
+<p><em>Last updated: 7 December 2026 (the feed is served by GitHub Pages; where story pictures come from)</em></p>
 <p>New Tab is a browser extension that replaces your browser&#39;s new tab page.
 This policy explains what it stores, what leaves your device, and why.</p>
 <p><strong>Short version:</strong> New Tab has no analytics and no tracking. If you use the
@@ -128,9 +129,11 @@ Pages). These requests carry no account, cookie or identifier, so they
 don&#39;t say who you are or what you like; like any web server, GitHub sees
 your IP address.
 Ranking and everything the feed learns happen on your device and are never
-sent anywhere. Article pictures are loaded from the publisher&#39;s site,
-without telling it which page you were on; that site sees your IP address
-like any image on the web. &quot;Read the original&quot; opens the publisher&#39;s page.</p>
+sent anywhere. Story pictures are loaded from where they&#39;re hosted: free
+photo libraries (Wikimedia Commons, Openverse&#39;s sources such as Flickr,
+Pexels), NASA, or the project&#39;s own website. They&#39;re loaded without
+telling that site which page you were on; like any image on the web, the
+site sees your IP address. &quot;Read the original&quot; opens the publisher&#39;s page.</p>
 </li>
 </ol>
 <p>Engine logos, fonts, and the built-in wallpapers are bundled inside the extension and are not

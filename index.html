@@ -23,6 +23,7 @@ header a.brand{font-weight:800;font-size:20px;color:var(--fg);text-decoration:no
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
 .card a{color:inherit;text-decoration:none}.card .cover{aspect-ratio:2/1;display:grid;place-items:center;font-weight:800;letter-spacing:.04em;color:#fff;font-size:28px;text-transform:uppercase}
+img.cover{width:100%;object-fit:cover;display:block}.hero{margin:0 0 16px}.hero img{width:100%;border-radius:16px;display:block}.hero figcaption{margin-top:6px}
 .card .in{padding:14px 16px}.meta{color:var(--muted);font-size:13px}.card h2{font-size:18px;line-height:1.3;margin:6px 0}
 .card p{margin:0;color:var(--muted);font-size:15px}
 article{max-width:720px;margin:0 auto}article h1{font-size:32px;line-height:1.2;margin:8px 0 16px}
@@ -50,8 +51,8 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
 <div class="cover" style="background:linear-gradient(135deg,#15803d,#134e4a)" aria-hidden="true">ai</div>
 <div class="in"><div class="meta">Simon Willison · 2026-12-07</div><h2>LLM UI Smells &amp; How to Avoid Them</h2><p>Everyone is familiar with the tells of LLM-generated text - &quot;worth naming&quot;, &quot;No X, no Y&quot;, &quot;that's why X mattered&quot;, etc. The more you lean into tools like Claude to …</p></div></a></div>
 <div class="card"><a href="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-why-personalized-llm-agents-fail-at-implicit-preference.html">
-<div class="cover" style="background:linear-gradient(135deg,#b45309,#7f1d1d)" aria-hidden="true">ai</div>
-<div class="in"><div class="meta">arXiv cs.AI · 2026-12-07</div><h2>Why Personalized LLM Agents Fail at Implicit Preference Updates</h2><p>Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers wi</p></div></a></div>
+<img class="cover" src="https://new-tab-app.github.io/feed-engine/images/2026-12-07-why-personalized-llm-agents-fail-at-implicit-preference.jpg" alt="Illustration: Personalized AI assistants struggle to update implicit preferences" loading="lazy">
+<div class="in"><div class="meta">arXiv cs.AI · 2026-12-07</div><h2>Personalized AI assistants struggle to update implicit preferences</h2><p>Recent research reveals that nine popular language models fail to update user preferences when changes are implied by life events rather than stated directly, scoring between 2.2% and 13.3% accuracy.</p></div></a></div>
 <div class="card"><a href="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-how-large-language-models-can-autonomously-perform-decision.html">
 <div class="cover" style="background:linear-gradient(135deg,#be185d,#4c1d95)" aria-hidden="true">Decision</div>
 <div class="in"><div class="meta">arXiv cs.AI · 2026-12-07</div><h2>Evaluating Large Language Models on Decision Analysis Tasks</h2><p>Researchers test seven models on the classical Oil Wildcatter influence diagram to see how well they handle decision analysis. The results show that delegating computation to code drastically improves accuracy compared to direct answers.</p></div></a></div>
@@ -62,11 +63,11 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
 <div class="cover" style="background:linear-gradient(135deg,#b45309,#7f1d1d)" aria-hidden="true">causality</div>
 <div class="in"><div class="meta">arXiv cs.LG · 2026-12-07</div><h2>New Framework Learns Causal Graphs From Human Knowledge</h2><p>Researchers have proposed Mixture-of-Chains (MOC), a framework that treats human causal judgments as a primary source for learning causal graphs by handling noise and individual differences.</p></div></a></div>
 <div class="card"><a href="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-errata-for-the-autologi-english-verifiers-missing-global.html">
-<div class="cover" style="background:linear-gradient(135deg,#7c3aed,#1e3a8a)" aria-hidden="true">ai</div>
-<div class="in"><div class="meta">arXiv cs.LG · 2026-12-07</div><h2>Errata for the AutoLogi English Verifiers: Missing Global Rules, Mis-encoded Constraints, and Unsatisfiable Variants</h2><p>AutoLogi grades open-ended logic-puzzle answers with a program verifier for each puzzle. While using the English test set in our own experiments, we found answers that the official verifier accepts although they break a rule stated in the puzzle text,</p></div></a></div>
+<div class="cover" style="background:linear-gradient(135deg,#7c3aed,#1e3a8a)" aria-hidden="true">verifier</div>
+<div class="in"><div class="meta">arXiv cs.LG · 2026-12-07</div><h2>Errors found in AutoLogi benchmark puzzle verifier</h2><p>Researchers audit the AutoLogi logic-puzzle verifier and find errors in 38 of 93 base puzzles, affecting evaluation scores for language models.</p></div></a></div>
 <div class="card"><a href="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-core-draft-cost-reward-modeling-for-draft-length.html">
-<div class="cover" style="background:linear-gradient(135deg,#be185d,#4c1d95)" aria-hidden="true">ai</div>
-<div class="in"><div class="meta">arXiv cs.LG · 2026-12-07</div><h2>CORE-DRAFT: Cost-Reward Modeling for Draft Length Routing in Batched Speculative Decoding</h2><p>Autoregressive large language model decoding advances one token per target-model step, leaving little parallel work within each request. Speculative decoding improves utilization by drafting multiple future tokens and verifying them together. However, the situ</p></div></a></div>
+<div class="cover" style="background:linear-gradient(135deg,#be185d,#4c1d95)" aria-hidden="true">Routing</div>
+<div class="in"><div class="meta">arXiv cs.LG · 2026-12-07</div><h2>CoRe-Draft optimizes speculative decoding batch throughput</h2><p>Researchers introduce CoRe-Draft, a framework that dynamically routes draft lengths in batched speculative decoding to improve LLM serving throughput by up to 44.6 percent.</p></div></a></div>
 <div class="card"><a href="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-when-continuous-latent-reasoning-fails-a-controlled-study.html">
 <div class="cover" style="background:linear-gradient(135deg,#b45309,#7f1d1d)" aria-hidden="true">Latent</div>
 <div class="in"><div class="meta">arXiv cs.CL · 2026-12-07</div><h2>Why continuous latent reasoning fails in language models</h2><p>Researchers test continuous latent reasoning to speed up language models by skipping text tokens, but find that unanchored latent vectors often collapse without direct training signals.</p></div></a></div>
