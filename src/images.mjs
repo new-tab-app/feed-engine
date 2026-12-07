@@ -176,13 +176,14 @@ export async function fromAi(
     width: "1200",
     height: "630",
     nologo: "true",
+    model: "flux",
     seed: String(
       // Pollinations refuses seeds past 2^31 - 1
       [...id].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) % 2147483647, 7)
     )
   })
   const res = await fetchImpl(
-    `https://image.pollinations.ai/prompt/${encodeURIComponent(aiPrompt(story))}?${params}`,
+    `https://gen.pollinations.ai/image/${encodeURIComponent(aiPrompt(story))}?${params}`,
     {
       headers: env.POLLINATIONS_TOKEN
         ? { authorization: `Bearer ${env.POLLINATIONS_TOKEN}` }
