@@ -6,7 +6,8 @@
  * domain, CC BY, CC BY-SA). Never copied from social media or news sites.
  *
  * Slides are tall, so portraits are preferred; bigger and newer is better,
- * and the subject's name should be in the file's title.
+ * and the subject's name should be in the file's title. Photos with a
+ * watermark or a source's logo are skipped.
  */
 
 /** Licences that allow commercial reuse and changes, with a credit */
@@ -15,6 +16,24 @@ const FREE =
 /** Files that are not photos of the subject */
 const NOT_A_PHOTO =
   /signature|logo|autograph|poster|map|diagram|chart|icon|coat of arms|flag of/i
+
+/** Commons marks these files, or the text says so */
+const WATERMARK = /watermark/i
+/**
+ * Sources whose photos usually carry a logo even when Commons hasn't marked
+ * them. Matched against the author, the credit and the categories.
+ */
+const WATERMARKED_SOURCES = /bollywood ?hungama/i
+
+/** True when the file carries, or likely carries, a watermark or logo */
+export function watermarked(meta, title = "") {
+  const field = (key) => plain(meta?.[key]?.value)
+  if (WATERMARK.test(title)) return true
+  if (WATERMARK.test(field("Categories"))) return true
+  if (WATERMARK.test(field("ImageDescription"))) return true
+  const from = [field("Artist"), field("Credit"), field("Categories")].join(" ")
+  return WATERMARKED_SOURCES.test(from)
+}
 
 /** Words that say what kind of thing it is, not which one */
 const GENERIC = new Set([
@@ -62,6 +81,7 @@ export function scorePhoto(info, title, subject) {
   const licence = plain(meta.LicenseShortName?.value)
   if (!FREE.test(licence) || /\b(nc|nd)\b/i.test(licence)) return null
   if (NOT_A_PHOTO.test(title) || !info.thumburl) return null
+  if (watermarked(meta, title)) return null
   const { width = 0, height = 0 } = info
   if (Math.max(width, height) < 700 || Math.min(width, height) < 450)
     return null
@@ -72,7 +92,10 @@ export function scorePhoto(info, title, subject) {
     .filter((w) => w.length > 2 && !GENERIC.has(w))
   if (!words.length) return null
   const lower = title.toLowerCase()
-  if (!words.every((w) => lower.includes(w))) return null
+  // or Commons files it under a category that is exactly the subject's name
+  const categories = plain(meta.Categories?.value).toLowerCase().split("|")
+  const filed = categories.includes(subject.toLowerCase().trim())
+  if (!filed && !words.every((w) => lower.includes(w))) return null
   const named = 1
   const year =
     Number(String(meta.DateTimeOriginal?.value ?? "").match(/\d{4}/)?.[0]) || 0

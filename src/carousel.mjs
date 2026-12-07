@@ -160,6 +160,8 @@ body{font-family:"Space Grotesk","Segoe UI",system-ui,sans-serif;color:#fff}
 .w{position:absolute;left:62px;right:62px;bottom:168px;font:300 italic 150px/1 Fraunces,Georgia,serif;letter-spacing:-.04em;overflow-wrap:anywhere}
 .l{position:absolute;left:66px;right:66px;bottom:92px;display:flex;justify-content:space-between;gap:24px;font-size:26px;opacity:.94}
 .c{position:absolute;left:66px;right:66px;bottom:46px;font-size:15px;opacity:.55}
+.tx .w{bottom:auto;top:50%;transform:translateY(-58%);left:56px;right:56px;line-height:.9}
+.tx .l,.tx .tl,.tx .tr{opacity:1}
 .two{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr}.two div{background-size:cover;background-position:50% 18%}
 `
 
@@ -215,15 +217,37 @@ export function coverSlide(channel, stories, { brand, images }) {
 export function storySlide(channel, story, { index, total, images }) {
   const photo = photoFor(story)
   const { word, line } = wordsFor(story)
-  const back = photo
-    ? `<div class="ph" style="background-image:${cssUrl(photo.image, images)}"></div><div class="g"></div>`
-    : `<div class="ph" style="${fill(channel.id)}"></div>`
+  if (!photo) return textSlide(channel, { word, line, index, total })
+  const back = `<div class="ph" style="background-image:${cssUrl(photo.image, images)}"></div><div class="g"></div>`
   const size = word.length > 10 ? 116 : 150
   return frame(
     `${back}<div class="tl">${esc(channel.name.toLowerCase())}</div><div class="tr">${String(index).padStart(2, "0")}/${String(total).padStart(2, "0")}</div>
 <div class="w" style="font-size:${size}px">${esc(word)}.</div>
 <div class="l"><span>${esc(line)}. Story in bio.</span><span>→</span></div>
 ${photo?.credit ? `<div class="c">${esc(photo.credit)}, cropped</div>` : ""}`
+  )
+}
+
+/**
+ * Font size that lets one word fill the slide's width (Fraunces italic
+ * averages about 0.36 em a letter), between 150 and 330 px
+ */
+export function fillSize(word) {
+  const letters = Math.max(1, [...word].length + 1)
+  return Math.max(150, Math.min(330, Math.floor(968 / (letters * 0.36))))
+}
+
+/**
+ * A story slide without a photo: the channel's bright colour, and the word
+ * as big as the width allows, so it reads as a design and not a gap
+ */
+export function textSlide(channel, { word, line, index, total }) {
+  const [bright, deep] = colours(channel.id)
+  return frame(
+    `<div class="tx"><div class="ph" style="background:radial-gradient(120% 90% at 20% 15%,${bright} 0%,${bright} 45%,${deep} 140%)"></div>
+<div class="tl">${esc(channel.name.toLowerCase())}</div><div class="tr">${String(index).padStart(2, "0")}/${String(total).padStart(2, "0")}</div>
+<div class="w" style="font-size:${fillSize(word)}px">${esc(word)}.</div>
+<div class="l"><span>${esc(line)}. Story in bio.</span><span>→</span></div></div>`
   )
 }
 

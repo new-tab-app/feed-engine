@@ -6,6 +6,7 @@ import { describe, expect, it } from "vitest"
 import {
   captions,
   carouselPage,
+  fillSize,
   hashtag,
   hashtags,
   linksPage,
@@ -14,6 +15,7 @@ import {
   photoFor,
   slideSafePicture,
   slides,
+  storySlide,
   wordsFor
 } from "../src/carousel.mjs"
 import {
@@ -334,5 +336,33 @@ describe("slide photos", () => {
         fetchImpl: reply(200, "text/html")
       })
     ).rejects.toThrow("not a picture")
+  })
+})
+
+describe("slides without a photo", () => {
+  it("fill the slide with the word on the channel's bright colour", () => {
+    const channel = { id: "movies", name: "Movies & TV" }
+    const html = storySlide(
+      channel,
+      {
+        item: { title: "T", topics: ["film"] },
+        social: { word: "multiverse", line: "Miles meets himself" }
+      },
+      { index: 5, total: 5 }
+    )
+    expect(html).toContain('class="tx"')
+    expect(html).toContain("#b91c1c")
+    expect(html).toContain(`font-size:${fillSize("multiverse")}px`)
+    expect(html).toContain("multiverse.")
+    expect(html).toContain("Miles meets himself. Story in bio.")
+    expect(html).toContain("05/05")
+    expect(html).not.toContain("cropped")
+  })
+  it("size the word to the width, within limits", () => {
+    expect(fillSize("ai")).toBe(330)
+    expect(fillSize("multiverse")).toBe(244)
+    expect(fillSize("extraordinarily")).toBe(168)
+    expect(fillSize("internationalisation")).toBe(150)
+    expect(fillSize("")).toBe(330)
   })
 })

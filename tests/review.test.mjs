@@ -11,7 +11,12 @@ import {
   parseIds,
   renderReview
 } from "../src/review.mjs"
-import { artistName, findSlidePhoto, scorePhoto } from "../src/slidephoto.mjs"
+import {
+  artistName,
+  findSlidePhoto,
+  scorePhoto,
+  watermarked
+} from "../src/slidephoto.mjs"
 import { checkStory, normaliseSocial } from "../src/summarise.mjs"
 
 const entry = (id, extra = {}) => ({
@@ -172,6 +177,20 @@ describe("slide photo finder", () => {
     expect(scorePhoto(info(), "Someone else.jpg", "Shraddha Kapoor")).toBeNull()
     expect(
       scorePhoto(
+        info({}, { Categories: { value: "Shraddha Kapoor|Events" } }),
+        "Shraddha at an event.jpg",
+        "Shraddha Kapoor"
+      )
+    ).toBeGreaterThan(0)
+    expect(
+      scorePhoto(
+        info({}, { Categories: { value: "Shraddha Kapoor films" } }),
+        "Poster wall.jpg",
+        "Shraddha Kapoor"
+      )
+    ).toBeNull()
+    expect(
+      scorePhoto(
         info({}, { LicenseShortName: { value: "CC BY-NC 2.0" } }),
         "Shraddha Kapoor.jpg",
         "Shraddha Kapoor"
@@ -199,6 +218,42 @@ describe("slide photo finder", () => {
       "Shah Rukh Khan"
     )
     expect(alone).toBeGreaterThan(crowd)
+  })
+  it("skips watermarked photos and sources that add logos", () => {
+    const meta = (extra) => ({
+      LicenseShortName: { value: "CC BY 3.0" },
+      ...extra
+    })
+    expect(watermarked(meta({}), "Samantha.jpg")).toBe(false)
+    expect(
+      watermarked(
+        meta({ Categories: { value: "Images with watermarks|Samantha" } }),
+        "Samantha.jpg"
+      )
+    ).toBe(true)
+    expect(watermarked(meta({}), "Samantha (watermarked).jpg")).toBe(true)
+    expect(
+      watermarked(
+        meta({ ImageDescription: { value: "Photo with a watermark" } }),
+        "x.jpg"
+      )
+    ).toBe(true)
+    expect(
+      watermarked(meta({ Artist: { value: "Bollywood Hungama" } }), "x.jpg")
+    ).toBe(true)
+    expect(
+      watermarked(
+        meta({ Credit: { value: "http://www.bollywoodhungama.com/photos" } }),
+        "x.jpg"
+      )
+    ).toBe(true)
+    expect(
+      scorePhoto(
+        info({}, { Artist: { value: "Bollywood Hungama" } }),
+        "Samantha Ruth Prabhu.jpg",
+        "Samantha Ruth Prabhu"
+      )
+    ).toBeNull()
   })
   it("cleans author names", () => {
     expect(
