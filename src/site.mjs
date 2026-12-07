@@ -79,14 +79,16 @@ function gradientFor(id) {
   return `background:linear-gradient(135deg,${a},${b})`
 }
 
-function page({
+/** The site's page frame. `noindex` asks search engines to skip the page. */
+export function page({
   title,
   description,
   url,
   image,
   body,
   siteUrl,
-  type = "website"
+  type = "website",
+  noindex = false
 }) {
   return `<!doctype html>
 <html lang="en">
@@ -96,7 +98,7 @@ function page({
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${esc(url)}">
-<link rel="alternate" type="application/rss+xml" title="New Tab News" href="${esc(siteUrl)}/rss.xml">
+${noindex ? '<meta name="robots" content="noindex">\n' : ""}<link rel="alternate" type="application/rss+xml" title="New Tab News" href="${esc(siteUrl)}/rss.xml">
 <meta property="og:type" content="${type}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">

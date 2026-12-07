@@ -107,6 +107,18 @@ Every run also publishes `lab.html`, which shows the live feed in six layouts (m
 
 On gh-pages, `state/social/<date>-daily-top-5.md` is written once a day, once there are enough stories. `…-weekly-top-10.md` is written once a week. Each holds an opening post listing the stories, then one post per story sized for X, Bluesky and LinkedIn, each linking to its page on the site. Read them before posting.
 
+## Instagram and Facebook carousels
+
+Twice a day (`.github/workflows/social.yml`, 02:47 and 12:47 UTC) the engine makes a ready-to-post carousel for every channel in `config/channels.json` that has enough new stories. Nothing is posted for you: open **`<site>/social/`**, download the slides in order, copy the caption and post.
+
+- **Which stories:** at least 5 and at most 8 from the channel's last 2 days that it hasn't used before, best first. At most 2 research papers, placed after the news. No 5, no carousel.
+- **Slides:** 1080×1080 JPEGs, drawn by a headless Chromium: a cover with the headlines, one slide per story (headline, summary, source) and a closing slide. A story's picture goes on its slide only when it is an AI illustration, NASA's, public domain or CC0; other pictures (CC BY, CC BY-SA, Pexels) need their terms checked first, so those slides use the channel's colours.
+- **Captions:** `caption-instagram.txt` points to the link in the bio, because Instagram doesn't make caption links clickable. `caption-facebook.txt` links to the carousel's own page. Both end with up to 8 hashtags.
+- **Link in bio:** put `<site>/social/links.html` in the Instagram bio. It always lists the stories of each channel's newest carousel.
+- **Kept:** carousels for 14 days. `state.social.posted` remembers which stories each channel used.
+
+`npm run social` runs it at home, with the same settings as the feed.
+
 ## Developing
 
 ```bash

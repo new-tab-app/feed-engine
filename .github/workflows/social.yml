@@ -1,0 +1,53 @@
+# Twice a day: make ready-to-post Instagram and Facebook carousels from the
+# feed's stories, one per channel with enough new stories, and publish them to
+# the site under social/. Nothing is posted: open <site>/social/ and post by hand.
+name: Social posts
+
+on:
+  schedule:
+    # 02:47 and 12:47 UTC (08:17 and 18:17 in India), away from the hourly
+    # feed run at :17 past
+    - cron: "47 2,12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# the same group as the feed run, so the two never write the site at once
+concurrency:
+  group: feed
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check out the published site
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: site
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci --omit=dev --no-audit --no-fund
+
+      - name: Install the browser that draws the slides
+        run: npx playwright install --with-deps chromium
+
+      - name: Make the carousels
+        env:
+          FEED_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          FEED_REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+          NEWTAB_FEED_CONFIG: config/cloud.json
+          NEWTAB_FEED_HOME: ${{ github.workspace }}/site/state
+        run: |
+          git -C site config user.name "github-actions[bot]"
+          git -C site config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          node src/social-run.mjs
