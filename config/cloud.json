@@ -8,5 +8,6 @@
   "feedRepoDir": "site",
   "push": true,
   "socialTopDaily": 5,
-  "socialTopWeekly": 10
+  "socialTopWeekly": 10,
+  "aiImagesPerRun": 6
 }

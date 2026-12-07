@@ -199,6 +199,7 @@ async function write({
       ...toFeedEntry(id, c, story, page, found ?? undefined),
       score: c.score,
       ...(story.imageQuery ? { imageQuery: story.imageQuery } : {}),
+      ...(found?.imageSource === "ai" ? { aiKeyed: true } : {}),
       ...(found ? {} : { imageTries: 1 })
     })
     log(`  + ${id}`)
@@ -269,6 +270,7 @@ export async function upgradeExcerpts({
       entry,
       toFeedEntry(item.id, candidate, out.story, page, found ?? undefined),
       out.story.imageQuery ? { imageQuery: out.story.imageQuery } : {},
+      found?.imageSource === "ai" ? { aiKeyed: true } : {},
       found ? {} : { imageTries: (entry.imageTries ?? 0) + 1 }
     )
     upgraded++
@@ -288,19 +290,17 @@ export async function backfillImages({
   log,
   env = process.env
 }) {
-  // AI pictures made without a token carry a watermark: take them down
-  if (!env.POLLINATIONS_TOKEN) {
-    for (const entry of state.stories) {
-      if (entry.item.imageCredit === "AI-generated illustration") {
-        Object.assign(entry.item, {
-          image: "",
-          imageAlt: "",
-          imageCredit: undefined
-        })
-        Object.assign(entry.article, { image: "", imageAlt: "" })
-        delete entry.item.imageCredit
-      }
-    }
+  // AI pictures made without a token (or before the keyed endpoint) carry a
+  // watermark: take them down so they're drawn again
+  for (const entry of state.stories) {
+    const watermarked =
+      entry.item.imageCredit === "AI-generated illustration" &&
+      (!env.POLLINATIONS_TOKEN || !entry.aiKeyed)
+    if (!watermarked) continue
+    Object.assign(entry.item, { image: "", imageAlt: "" })
+    delete entry.item.imageCredit
+    Object.assign(entry.article, { image: "", imageAlt: "" })
+    entry.imageTries = 0
   }
   if (limit <= 0) return 0
   const bare = state.stories
@@ -324,6 +324,7 @@ export async function backfillImages({
       imageAlt: found.imageAlt,
       imageCredit: found.imageCredit
     }
+    if (found.imageSource === "ai") entry.aiKeyed = true
     Object.assign(item, fields)
     Object.assign(article, { image: found.image, imageAlt: found.imageAlt })
     added++

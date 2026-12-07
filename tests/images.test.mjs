@@ -233,6 +233,35 @@ describe("pictures", () => {
   })
 })
 
+describe("watermarked pictures", () => {
+  it("keeps keyed AI pictures and redraws older ones when a token is set", async () => {
+    const ai = (id, keyed) => ({
+      item: {
+        id,
+        publishedAt: "x",
+        image: `https://s/images/${id}.jpg`,
+        imageAlt: "i",
+        imageCredit: "AI-generated illustration"
+      },
+      article: { image: "x", imageAlt: "i" },
+      imageTries: 1,
+      ...(keyed ? { aiKeyed: true } : {})
+    })
+    const keyed = ai("k", true)
+    const old = ai("o", false)
+    await backfillImages({
+      state: { stories: [keyed, old] },
+      limit: 0,
+      picture: async () => null,
+      log() {},
+      env: { POLLINATIONS_TOKEN: "t" }
+    })
+    expect(keyed.item.image).toBe("https://s/images/k.jpg")
+    expect(old.item.image).toBe("")
+    expect(old.imageTries).toBe(0)
+  })
+})
+
 describe("layout lab", () => {
   it("publishes lab.html with every layout and no outside scripts", async () => {
     const { renderLab, LAYOUTS } = await import("../src/lab.mjs")
