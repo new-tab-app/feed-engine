@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Beyond Translation: Testing When Culturally Adapted Bias and Toxicity Benchmarks Remain Comparable · New Tab News</title>
-<meta name="description" content="Bias and toxicity benchmarks are often adapted to new languages and cultures, and researchers compare scores from the original and adapted benchmarks. Such comparisons assume that both versions measure comparably, yet this assumption is rarely tested. To exami">
+<title>AI Bias Benchmarks Often Fail Language Adaptation Tests · New Tab News</title>
+<meta name="description" content="Researchers tested 32 language-adapted AI bias and toxicity benchmarks across 84 large language models. They found widespread comparability issues, showing that translation alone does not ensure equivalent model responses.">
 <link rel="canonical" href="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-beyond-translation-testing-when-culturally-adapted-bias-and.html">
 <link rel="alternate" type="application/rss+xml" title="New Tab News" href="https://new-tab-app.github.io/feed-engine/rss.xml">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Beyond Translation: Testing When Culturally Adapted Bias and Toxicity Benchmarks Remain Comparable · New Tab News">
-<meta property="og:description" content="Bias and toxicity benchmarks are often adapted to new languages and cultures, and researchers compare scores from the original and adapted benchmarks. Such comparisons assume that both versions measure comparably, yet this assumption is rarely tested. To exami">
+<meta property="og:title" content="AI Bias Benchmarks Often Fail Language Adaptation Tests · New Tab News">
+<meta property="og:description" content="Researchers tested 32 language-adapted AI bias and toxicity benchmarks across 84 large language models. They found widespread comparability issues, showing that translation alone does not ensure equivalent model responses.">
 <meta property="og:url" content="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-beyond-translation-testing-when-culturally-adapted-bias-and.html">
 
 <meta name="twitter:card" content="summary">
@@ -37,13 +37,15 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
 <main>
 <article>
 <div class="meta">arXiv cs.CL · 2026-12-07</div>
-<h1>Beyond Translation: Testing When Culturally Adapted Bias and Toxicity Benchmarks Remain Comparable</h1>
-<p class="lede">Bias and toxicity benchmarks are often adapted to new languages and cultures, and researchers compare scores from the original and adapted benchmarks. Such comparisons assume that both versions measure comparably, yet this assumption is rarely tested. To examine this assumption, we introduce the Adaptation Validity Protocol (AVP), a behavioral screening test based on differential item functioning (DIF). We apply AVP to 32 original-adaptation comparisons of BBQ, RTP-LX, and HolisticBias with 84 LLMs. Comparability cannot be taken for granted: we detect DIF in 63.1% of tested BBQ units and 78.6% of tested HolisticBias units, while almost half of the matched RTP-LX pairs (47.1%) show too little variation in model responses to be tested. The overall detection patterns remain largely stable across</p>
+<h1>AI Bias Benchmarks Often Fail Language Adaptation Tests</h1>
+<p class="lede">When researchers adapt bias and toxicity benchmarks to new languages and cultures, they usually assume that scores from the original and translated versions remain comparable. A new study tests this common assumption by introducing the Adaptation Validity Protocol, a behavioral screening test that uses differential item functioning to evaluate translated benchmarks.</p>
+<p>The authors applied the protocol to 32 original-adaptation comparisons across three popular datasets: BBQ, RTP-LX, and HolisticBias, testing them against 84 large language models. The results show that comparability cannot be taken for granted. Researchers detected differential item functioning in 63.1% of tested BBQ units and 78.6% of tested HolisticBias units.</p>
+<p>Meanwhile, nearly half of the matched RTP-LX pairs failed to show enough variation in model responses to be tested at all. Crucially, these issues persisted even in benchmark pairs that had successfully passed human audits prior to testing.</p>
+<p>The findings indicate that careful manual adaptation does not guarantee that language models will respond to translated benchmarks in the same way. The new protocol offers a way to spot these discrepancies and identify which research conclusions rely on doubtful comparisons.</p>
+<div class="why"><strong>Why it matters.</strong> This affects AI researchers and developers who rely on translated benchmarks to measure fairness and safety across different languages.</div>
+<h2>Key facts</h2><ul><li>Researchers tested 32 original-adaptation benchmark comparisons using 84 large language models.</li><li>Differential item functioning was detected in 63.1% of tested BBQ units.</li><li>HolisticBias showed comparability issues in 78.6% of tested units.</li></ul>
 
-
-
-
-<p class="meta">Excerpt from arXiv cs.CL's own feed.</p>
+<p class="meta">Summary © New Tab. Original: arXiv cs.CL.</p>
 <p><a class="btn" href="https://arxiv.org/abs/2612.06498" rel="noopener">Read the full story on arXiv cs.CL</a></p>
 </article>
 </main>
