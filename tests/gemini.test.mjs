@@ -122,3 +122,67 @@ describe("legal pages", () => {
     )
   })
 })
+
+describe("excerpt upgrades", () => {
+  it("replaces excerpts with summaries, newest first, keeping the id", async () => {
+    const { upgradeExcerpts } = await import("../src/run.mjs")
+    const entry = (id, publishedAt, license) => ({
+      score: 1,
+      item: {
+        id,
+        title: `Title ${id}`,
+        source: "Site",
+        publishedAt,
+        topics: ["ai"]
+      },
+      article: { sourceUrl: `https://site.example/${id}`, license, body: "x" }
+    })
+    const state = {
+      stories: [
+        entry("old", "2026-12-06T00:00:00Z", "Excerpt from Site's own feed."),
+        entry("new", "2026-12-07T00:00:00Z", "Excerpt from Site's own feed."),
+        entry(
+          "done",
+          "2026-12-07T01:00:00Z",
+          "Summary © New Tab. Original: Site."
+        )
+      ]
+    }
+    const html =
+      "<html><body><article><p>" +
+      "The lab released 3 models today. ".repeat(40) +
+      "</p></article></body></html>"
+    const fetcher = { get: async () => ({ status: 200, body: html }) }
+    const reply = JSON.stringify({
+      keep: true,
+      title: "Lab releases 3 models",
+      summary: "The lab released 3 models.",
+      body: "The lab released 3 models.\n\nMore detail here.",
+      whyItMatters: "It matters.",
+      keyFacts: ["3 models"],
+      kind: "news",
+      topics: ["ai"],
+      cover: { motif: "circuit", word: "MODELS" }
+    })
+    const lines = []
+    const n = await upgradeExcerpts({
+      state,
+      room: 1,
+      runner: async () => reply,
+      model: "m",
+      config: {},
+      topics: ["ai"],
+      fetcher,
+      log: (l) => lines.push(l)
+    })
+    expect(n).toBe(1)
+    const [old, upgraded] = state.stories
+    expect(upgraded.item.id).toBe("new")
+    expect(upgraded.item.title).toBe("Lab releases 3 models")
+    expect(upgraded.article.license).toMatch(/^Summary/)
+    expect(old.article.license).toMatch(/^Excerpt/)
+    expect(
+      await upgradeExcerpts({ state, room: 5, runner: null, fetcher, log() {} })
+    ).toBe(0)
+  })
+})

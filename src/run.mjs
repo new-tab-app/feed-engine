@@ -190,6 +190,60 @@ async function write({ picks, opts, config, topics, fetcher, log, state }) {
   return made
 }
 
+/**
+ * Stories published as excerpts (no key yet, or the quota ran out) get a real
+ * summary once there's room: newest first, keeping their id so links stay.
+ */
+export async function upgradeExcerpts({
+  state,
+  room,
+  runner,
+  model,
+  config,
+  topics,
+  fetcher,
+  log
+}) {
+  if (!runner || room <= 0) return 0
+  const excerpts = state.stories
+    .filter((s) => s.article.license.startsWith("Excerpt"))
+    .sort((a, b) => b.item.publishedAt.localeCompare(a.item.publishedAt))
+    .slice(0, room)
+  let upgraded = 0
+  for (const entry of excerpts) {
+    const { item, article } = entry
+    let page = null
+    try {
+      const res = await fetcher.get(article.sourceUrl)
+      page = res.status === 200 ? extractArticle(res.body) : null
+    } catch {
+      page = null
+    }
+    if (!page?.text) continue
+    const candidate = {
+      url: article.sourceUrl,
+      title: item.title,
+      source: item.source,
+      publishedAt: item.publishedAt,
+      topics: item.topics,
+      alsoCoveredBy: item.alsoCoveredBy,
+      description: page.description || article.body,
+      text: page.text
+    }
+    const out = await summarise(candidate, {
+      topics,
+      run: runner,
+      config: { command: config.claudeCommand, model }
+    })
+    if (out.error?.startsWith("rate limited")) break
+    if (!out.story?.topics?.length) continue
+    Object.assign(entry, toFeedEntry(item.id, candidate, out.story, page))
+    upgraded++
+    log(`  ↑ ${item.id}`)
+  }
+  return upgraded
+}
+
 export async function main(argv = process.argv.slice(2)) {
   const opts = parseArgs(argv)
   const home = engineHome()
@@ -220,9 +274,10 @@ export async function main(argv = process.argv.slice(2)) {
       robotsCache: state.robots,
       userAgent: `NewTabFeedBot/1.0 (+${config.siteUrl}/about.html)`
     })
-    if (config.summariser === "api" && !process.env.ANTHROPIC_API_KEY) {
+    const runner = opts.summarise ? pickRunner(config) : null
+    if (!runner && opts.summarise && config.summariser !== "none") {
       log(
-        "No ANTHROPIC_API_KEY: publishing the sites' own descriptions instead of summaries"
+        "No summariser key (GEMINI_API_KEY or ANTHROPIC_API_KEY): publishing the sites' own descriptions instead of summaries"
       )
     }
     const fresh = await collect({ sources, state, fetcher, log, now })
@@ -254,7 +309,18 @@ export async function main(argv = process.argv.slice(2)) {
       log,
       state
     })
-    state.writes[day] = doneToday + made.length
+    const upgraded = await upgradeExcerpts({
+      state,
+      room: room - made.length,
+      runner,
+      model: runner === runGemini ? config.geminiModel : config.model,
+      config,
+      topics,
+      fetcher,
+      log
+    })
+    if (upgraded) log(`${upgraded} excerpts replaced with summaries`)
+    state.writes[day] = doneToday + made.length + upgraded
     for (const file of writeDrafts(home, state.stories, state.social, config)) {
       log(`Social drafts: ${file}`)
     }
