@@ -1,0 +1,9 @@
+{
+  "name": "new-tab-feed-engine",
+  "private": true,
+  "type": "module",
+  "description": "Copied from the New Tab repository by npm run feed:sync-engine. Edit it there.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.17.0"
+  }
+}

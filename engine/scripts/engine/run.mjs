@@ -1,0 +1,271 @@
+#!/usr/bin/env node
+/**
+ * @file run.mjs
+ * @description One run of the feed engine: check the sources that are due,
+ * pick the best new articles, summarise them, publish the feed and the site.
+ *
+ * Usage:
+ *   node scripts/engine/run.mjs [--dry-run] [--no-summarise] [--no-publish] [--limit N] [--sources a,b]
+ *
+ *   --dry-run        fetch and rank, print the picks, change nothing
+ *   --no-summarise   use the sites' own descriptions instead of the Claude CLI
+ *   --no-publish     update the engine's state but don't touch the feed repo
+ *   --limit N        summarise at most N stories this run
+ *   --sources a,b    only these source ids (ignores their schedule)
+ *
+ * Settings: config.json in the engine folder (see store.mjs). Log: engine.log there.
+ */
+import { appendFileSync, readFileSync } from "node:fs"
+import { dirname, join } from "node:path"
+import { fileURLToPath } from "node:url"
+
+import { runApi } from "./api.mjs"
+import { canonicalUrl, dedupe, ignoreReason, rank, storyId } from "./filter.mjs"
+import { createFetcher, mapLimit } from "./http.mjs"
+import { extractArticle, limitWords, parseFeed } from "./parse.mjs"
+import { assembleFeed, gitPublish, toFeedEntry, writeSite } from "./publish.mjs"
+import { writeDrafts } from "./social.mjs"
+import {
+  engineHome,
+  isDue,
+  loadConfig,
+  loadState,
+  prune,
+  releaseLock,
+  saveState,
+  takeLock
+} from "./store.mjs"
+import { runClaude, summarise } from "./summarise.mjs"
+
+const HERE = dirname(fileURLToPath(import.meta.url))
+const REPO = join(HERE, "..", "..")
+const MAX_AGE_MS = 3 * 86_400_000
+
+export function parseArgs(argv) {
+  const opts = {
+    dryRun: false,
+    summarise: true,
+    publish: true,
+    limit: null,
+    sources: null
+  }
+  for (let i = 0; i < argv.length; i++) {
+    const a = argv[i]
+    if (a === "--dry-run") opts.dryRun = true
+    else if (a === "--no-summarise") opts.summarise = false
+    else if (a === "--no-publish") opts.publish = false
+    else if (a === "--limit") opts.limit = Number(argv[++i])
+    else if (a === "--sources") opts.sources = argv[++i].split(",")
+  }
+  return opts
+}
+
+/** Points from Hacker News, by canonical link */
+function hnSignal(entries) {
+  const points = new Map()
+  for (const e of entries) {
+    const m = /Points:\s*(\d+)/i.exec(e.description)
+    points.set(canonicalUrl(e.url), m ? Number(m[1]) : 200)
+  }
+  return points
+}
+
+/** New, recent, story-like entries from the sources that are due */
+async function collect({ sources, state, fetcher, log, now }) {
+  const results = await mapLimit(sources, 6, async (source) => {
+    const st = state.sources[source.id] ?? {}
+    const res = await fetcher.get(source.url, st)
+    st.lastChecked = new Date(now).toISOString()
+    state.sources[source.id] = st
+    if (res.status === 304) return []
+    if (res.status !== 200) {
+      st.failures = (st.failures ?? 0) + 1
+      log(
+        `  ${source.id}: ${res.blocked ? "blocked by robots.txt" : `HTTP ${res.status}`}`
+      )
+      return []
+    }
+    st.failures = 0
+    st.etag = res.etag
+    st.lastModified = res.lastModified
+    return parseFeed(res.body).map((e) => ({ ...e, source }))
+  })
+  const entries = results.flatMap((r) => (Array.isArray(r) ? r : []))
+  const signal = hnSignal(entries.filter((e) => e.source.role === "signal"))
+  const fresh = []
+  for (const e of entries) {
+    if (e.source.role === "signal") continue
+    const url = canonicalUrl(e.url)
+    const age = now - (Date.parse(e.publishedAt) || now)
+    if (!url || state.seen[url] || age > MAX_AGE_MS || ignoreReason(e)) continue
+    state.seen[url] = new Date(now).toISOString()
+    fresh.push({
+      url,
+      title: e.title,
+      description: e.description,
+      publishedAt: e.publishedAt || new Date(now).toISOString(),
+      source: e.source.name,
+      sourceId: e.source.id,
+      tier: e.source.tier,
+      topics: e.source.topics,
+      hnPoints: signal.get(url) ?? 0
+    })
+  }
+  return fresh
+}
+
+function fallbackStory(candidate, topics) {
+  const text = limitWords(candidate.description, 120)
+  if (text.split(/\s+/).length < 25) return null
+  return {
+    title: candidate.title.slice(0, 120),
+    summary: limitWords(text, 40).slice(0, 260),
+    body: text,
+    kind: "news",
+    topics: candidate.topics.filter((t) => topics.includes(t)).slice(0, 2),
+    cover: { motif: "pages" },
+    excerpt: true
+  }
+}
+
+/** The CLI on your computer, the API in the cloud, or none (excerpts only) */
+/** @param {{ summariser: string }} config @param {Record<string, string | undefined>} [env] */
+export function pickRunner(config, env = process.env) {
+  if (config.summariser === "claude") return runClaude
+  if (config.summariser === "api" && env.ANTHROPIC_API_KEY) return runApi
+  return null
+}
+
+async function write({ picks, opts, config, topics, fetcher, log, state }) {
+  const made = []
+  for (const c of picks) {
+    let page = null
+    try {
+      const res = await fetcher.get(c.url)
+      page = res.status === 200 ? extractArticle(res.body) : null
+    } catch {
+      page = null
+    }
+    if (page?.paywall && (page.text ?? "").length < 800) {
+      log(`  skip (paywalled): ${c.title}`)
+      continue
+    }
+    const article = {
+      ...c,
+      text: page?.text ?? "",
+      description: page?.description || c.description
+    }
+    let story = null
+    const runner = pickRunner(config)
+    if (opts.summarise && runner) {
+      const out = await summarise(article, {
+        topics,
+        run: runner,
+        config: { command: config.claudeCommand, model: config.model }
+      })
+      if (out.skipped) log(`  not kept: ${c.title} (${out.skipped})`)
+      if (out.error) log(`  summary failed: ${c.title} (${out.error})`)
+      story = out.story
+    } else {
+      story = fallbackStory(article, topics)
+    }
+    if (!story?.topics?.length) continue
+    const id = storyId(story.title, c.publishedAt)
+    made.push({ ...toFeedEntry(id, c, story, page), score: c.score })
+    log(`  + ${id}`)
+  }
+  state.stories.push(...made)
+  return made
+}
+
+export async function main(argv = process.argv.slice(2)) {
+  const opts = parseArgs(argv)
+  const home = engineHome()
+  const config = loadConfig(home)
+  const logFile = join(home, "engine.log")
+  const log = (line) => {
+    console.log(line)
+    if (!opts.dryRun)
+      appendFileSync(logFile, `${new Date().toISOString()} ${line}\n`)
+  }
+  if (!takeLock(home)) {
+    console.log("Another run is still going; skipping this one.")
+    return 0
+  }
+  try {
+    const now = Date.now()
+    const state = prune(loadState(home), now)
+    const all = JSON.parse(readFileSync(join(HERE, "sources.json"), "utf8"))
+    const topics = JSON.parse(
+      readFileSync(join(REPO, "feed", "topics.json"), "utf8")
+    ).map((t) => t.id)
+    const sources = opts.sources
+      ? all.filter((s) => opts.sources.includes(s.id))
+      : all.filter((s) => isDue(s, state.sources[s.id], now))
+    log(`Run started: ${sources.length} of ${all.length} sources due`)
+    const fetcher = createFetcher({
+      robotsCache: state.robots,
+      userAgent: `NewTabFeedBot/1.0 (+${config.siteUrl}/about.html)`
+    })
+    if (config.summariser === "api" && !process.env.ANTHROPIC_API_KEY) {
+      log(
+        "No ANTHROPIC_API_KEY: publishing the sites' own descriptions instead of summaries"
+      )
+    }
+    const fresh = await collect({ sources, state, fetcher, log, now })
+    const day = new Date(now).toISOString().slice(0, 10)
+    const doneToday = state.writes[day] ?? 0
+    const room = Math.max(
+      0,
+      Math.min(
+        opts.limit ?? config.maxWritesPerRun,
+        config.maxWritesPerDay - doneToday
+      )
+    )
+    const picks = rank(dedupe(fresh), {
+      perSource: config.perSource,
+      now
+    }).slice(0, room)
+    log(`${fresh.length} new articles, ${picks.length} picked`)
+    if (opts.dryRun) {
+      for (const p of picks)
+        console.log(`  [${p.score}] ${p.source}: ${p.title}`)
+      return 0
+    }
+    const made = await write({
+      picks,
+      opts,
+      config,
+      topics,
+      fetcher,
+      log,
+      state
+    })
+    state.writes[day] = doneToday + made.length
+    for (const file of writeDrafts(home, state.stories, state.social, config)) {
+      log(`Social drafts: ${file}`)
+    }
+    saveState(home, state)
+    if (opts.publish && config.feedRepoDir) {
+      const feed = assembleFeed(state.stories, join(REPO, "feed"))
+      const count = writeSite(config.feedRepoDir, feed, config)
+      log(
+        `Published ${count} stories: ${gitPublish(config.feedRepoDir, { push: config.push })}`
+      )
+    } else if (opts.publish) {
+      log(
+        'Not published: set "feedRepoDir" in config.json to your new-tab-feed clone'
+      )
+    }
+    return 0
+  } catch (error) {
+    log(`Run failed: ${error.stack ?? error}`)
+    return 1
+  } finally {
+    releaseLock(home)
+  }
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  main().then((code) => process.exit(code))
+}

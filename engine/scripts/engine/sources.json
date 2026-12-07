@@ -1,0 +1,732 @@
+[
+  {
+    "id": "netflix",
+    "name": "Netflix TechBlog",
+    "url": "https://netflixtechblog.com/feed",
+    "topics": ["engineering"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "eng"
+  },
+  {
+    "id": "meta",
+    "name": "Meta Engineering",
+    "url": "https://engineering.fb.com/feed/",
+    "topics": ["engineering", "ai"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "eng"
+  },
+  {
+    "id": "googledev",
+    "name": "Google Developers Blog",
+    "url": "https://developers.googleblog.com/feeds/posts/default",
+    "topics": ["engineering", "web"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "eng"
+  },
+  {
+    "id": "awsnews",
+    "name": "AWS News Blog",
+    "url": "https://aws.amazon.com/blogs/aws/feed/",
+    "topics": ["engineering"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "eng"
+  },
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare Blog",
+    "url": "https://blog.cloudflare.com/rss/",
+    "topics": ["engineering", "security", "web"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "eng"
+  },
+  {
+    "id": "github",
+    "name": "GitHub Blog",
+    "url": "https://github.blog/engineering/feed/",
+    "topics": ["engineering"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "eng"
+  },
+  {
+    "id": "stripe",
+    "name": "Stripe Blog",
+    "url": "https://stripe.com/blog/feed.rss",
+    "topics": ["engineering", "business"],
+    "tier": "B",
+    "cadence": "weekly",
+    "kind": "eng"
+  },
+  {
+    "id": "figma",
+    "name": "Figma Blog",
+    "url": "https://www.figma.com/blog/feed/atom.xml",
+    "topics": ["design", "engineering"],
+    "tier": "B",
+    "cadence": "weekly",
+    "kind": "eng"
+  },
+  {
+    "id": "discord",
+    "name": "Discord Blog",
+    "url": "https://discord.com/blog/rss.xml",
+    "topics": ["engineering"],
+    "tier": "B",
+    "cadence": "weekly",
+    "kind": "eng"
+  },
+  {
+    "id": "chromium",
+    "name": "Chromium Blog",
+    "url": "https://blog.chromium.org/feeds/posts/default",
+    "topics": ["web"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "eng"
+  },
+  {
+    "id": "v8",
+    "name": "V8 Blog",
+    "url": "https://v8.dev/blog.atom",
+    "topics": ["web", "engineering"],
+    "tier": "B",
+    "cadence": "weekly",
+    "kind": "eng"
+  },
+  {
+    "id": "webdev",
+    "name": "web.dev",
+    "url": "https://web.dev/static/blog/feed.xml",
+    "topics": ["web"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "eng"
+  },
+  {
+    "id": "android",
+    "name": "Android Developers Blog",
+    "url": "https://android-developers.googleblog.com/feeds/posts/default",
+    "topics": ["engineering"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "eng"
+  },
+  {
+    "id": "rust",
+    "name": "Rust Blog",
+    "url": "https://blog.rust-lang.org/feed.xml",
+    "topics": ["engineering"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "eng"
+  },
+  {
+    "id": "go",
+    "name": "Go Blog",
+    "url": "https://go.dev/blog/feed.atom",
+    "topics": ["engineering"],
+    "tier": "A",
+    "cadence": "weekly",
+    "kind": "eng"
+  },
+  {
+    "id": "kubernetes",
+    "name": "Kubernetes Blog",
+    "url": "https://kubernetes.io/feed.xml",
+    "topics": ["engineering"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "eng"
+  },
+  {
+    "id": "lwn",
+    "name": "LWN.net",
+    "url": "https://lwn.net/headlines/rss",
+    "topics": ["engineering"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "fowler",
+    "name": "Martin Fowler",
+    "url": "https://martinfowler.com/feed.atom",
+    "topics": ["engineering"],
+    "tier": "A",
+    "cadence": "weekly",
+    "kind": "nl"
+  },
+  {
+    "id": "willison",
+    "name": "Simon Willison",
+    "url": "https://simonwillison.net/atom/everything/",
+    "topics": ["ai", "engineering"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "nl"
+  },
+  {
+    "id": "juliaevans",
+    "name": "Julia Evans",
+    "url": "https://jvns.ca/atom.xml",
+    "topics": ["engineering"],
+    "tier": "B",
+    "cadence": "weekly",
+    "kind": "nl"
+  },
+  {
+    "id": "pragmatic",
+    "name": "The Pragmatic Engineer",
+    "url": "https://newsletter.pragmaticengineer.com/feed",
+    "topics": ["engineering"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "nl"
+  },
+  {
+    "id": "infoq",
+    "name": "InfoQ",
+    "url": "https://feed.infoq.com/",
+    "topics": ["engineering"],
+    "tier": "B",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "url": "https://openai.com/news/rss.xml",
+    "topics": ["ai"],
+    "tier": "A",
+    "cadence": "hourly",
+    "kind": "lab"
+  },
+  {
+    "id": "deepmind",
+    "name": "Google DeepMind",
+    "url": "https://deepmind.google/blog/rss.xml",
+    "topics": ["ai", "research"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "lab"
+  },
+  {
+    "id": "googleresearch",
+    "name": "Google Research",
+    "url": "https://research.google/blog/rss/",
+    "topics": ["ai", "research"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "lab"
+  },
+  {
+    "id": "msresearch",
+    "name": "Microsoft Research",
+    "url": "https://www.microsoft.com/en-us/research/feed/",
+    "topics": ["ai", "research"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "lab"
+  },
+  {
+    "id": "nvidia",
+    "name": "NVIDIA Technical Blog",
+    "url": "https://developer.nvidia.com/blog/feed",
+    "topics": ["ai", "hardware"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "lab"
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "topics": ["ai"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "lab"
+  },
+  {
+    "id": "bair",
+    "name": "Berkeley AI Research",
+    "url": "https://bair.berkeley.edu/blog/feed.xml",
+    "topics": ["ai", "research"],
+    "tier": "B",
+    "cadence": "weekly",
+    "kind": "lab"
+  },
+  {
+    "id": "importai",
+    "name": "Import AI",
+    "url": "https://importai.substack.com/feed",
+    "topics": ["ai"],
+    "tier": "A",
+    "cadence": "weekly",
+    "kind": "nl"
+  },
+  {
+    "id": "interconnects",
+    "name": "Interconnects",
+    "url": "https://www.interconnects.ai/feed",
+    "topics": ["ai"],
+    "tier": "B",
+    "cadence": "weekly",
+    "kind": "nl"
+  },
+  {
+    "id": "raschka",
+    "name": "Ahead of AI",
+    "url": "https://magazine.sebastianraschka.com/feed",
+    "topics": ["ai", "research"],
+    "tier": "B",
+    "cadence": "weekly",
+    "kind": "nl"
+  },
+  {
+    "id": "arxiv-cs-ai",
+    "name": "arXiv cs.AI",
+    "url": "https://rss.arxiv.org/rss/cs.AI",
+    "topics": ["ai", "research"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "preprint"
+  },
+  {
+    "id": "arxiv-cs-lg",
+    "name": "arXiv cs.LG",
+    "url": "https://rss.arxiv.org/rss/cs.LG",
+    "topics": ["ai", "research"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "preprint"
+  },
+  {
+    "id": "arxiv-cs-cl",
+    "name": "arXiv cs.CL",
+    "url": "https://rss.arxiv.org/rss/cs.CL",
+    "topics": ["ai", "research"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "preprint"
+  },
+  {
+    "id": "krebs",
+    "name": "Krebs on Security",
+    "url": "https://krebsonsecurity.com/feed/",
+    "topics": ["security"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "therecord",
+    "name": "The Record",
+    "url": "https://therecord.media/feed",
+    "topics": ["security"],
+    "tier": "A",
+    "cadence": "hourly",
+    "kind": "news"
+  },
+  {
+    "id": "bleeping",
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/feed/",
+    "topics": ["security"],
+    "tier": "A",
+    "cadence": "hourly",
+    "kind": "news"
+  },
+  {
+    "id": "schneier",
+    "name": "Schneier on Security",
+    "url": "https://www.schneier.com/feed/atom/",
+    "topics": ["security"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "nl"
+  },
+  {
+    "id": "projectzero",
+    "name": "Google Project Zero",
+    "url": "https://googleprojectzero.blogspot.com/feeds/posts/default",
+    "topics": ["security"],
+    "tier": "A",
+    "cadence": "weekly",
+    "kind": "lab"
+  },
+  {
+    "id": "trailofbits",
+    "name": "Trail of Bits",
+    "url": "https://blog.trailofbits.com/feed/",
+    "topics": ["security"],
+    "tier": "A",
+    "cadence": "weekly",
+    "kind": "lab"
+  },
+  {
+    "id": "portswigger",
+    "name": "PortSwigger Research",
+    "url": "https://portswigger.net/research/rss",
+    "topics": ["security", "web"],
+    "tier": "A",
+    "cadence": "weekly",
+    "kind": "lab"
+  },
+  {
+    "id": "semianalysis",
+    "name": "SemiAnalysis",
+    "url": "https://semianalysis.com/feed/",
+    "topics": ["hardware", "ai"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "nl"
+  },
+  {
+    "id": "chipsandcheese",
+    "name": "Chips and Cheese",
+    "url": "https://chipsandcheese.com/feed/",
+    "topics": ["hardware"],
+    "tier": "A",
+    "cadence": "weekly",
+    "kind": "mag"
+  },
+  {
+    "id": "spectrum",
+    "name": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/feeds/feed.rss",
+    "topics": ["hardware", "science"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "mag"
+  },
+  {
+    "id": "servethehome",
+    "name": "ServeTheHome",
+    "url": "https://www.servethehome.com/feed/",
+    "topics": ["hardware"],
+    "tier": "B",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "verge",
+    "name": "The Verge",
+    "url": "https://www.theverge.com/rss/index.xml",
+    "topics": ["engineering", "business"],
+    "tier": "A",
+    "cadence": "hourly",
+    "kind": "news"
+  },
+  {
+    "id": "ars",
+    "name": "Ars Technica",
+    "url": "https://feeds.arstechnica.com/arstechnica/index",
+    "topics": ["science", "security", "engineering"],
+    "tier": "A",
+    "cadence": "hourly",
+    "kind": "news"
+  },
+  {
+    "id": "techcrunch",
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/feed/",
+    "topics": ["startups", "ai"],
+    "tier": "A",
+    "cadence": "hourly",
+    "kind": "news"
+  },
+  {
+    "id": "techreview",
+    "name": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/feed/",
+    "topics": ["ai", "science"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "mag"
+  },
+  {
+    "id": "restofworld",
+    "name": "Rest of World",
+    "url": "https://restofworld.org/feed/latest/",
+    "topics": ["business", "policy"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "quanta",
+    "name": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/feed/",
+    "topics": ["science", "research"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "mag"
+  },
+  {
+    "id": "naturenews",
+    "name": "Nature",
+    "url": "https://www.nature.com/nature.rss",
+    "topics": ["science", "research"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "journal"
+  },
+  {
+    "id": "sciencenews",
+    "name": "Science News",
+    "url": "https://www.sciencenews.org/feed",
+    "topics": ["science"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "knowable",
+    "name": "Knowable Magazine",
+    "url": "https://knowablemagazine.org/rss",
+    "topics": ["science"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "mag"
+  },
+  {
+    "id": "conversation",
+    "name": "The Conversation",
+    "url": "https://theconversation.com/global/technology/articles.atom",
+    "topics": ["science"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "mag"
+  },
+  {
+    "id": "nasa",
+    "name": "NASA",
+    "url": "https://www.nasa.gov/news-release/feed/",
+    "topics": ["space"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "gov"
+  },
+  {
+    "id": "spacenews",
+    "name": "SpaceNews",
+    "url": "https://spacenews.com/feed/",
+    "topics": ["space"],
+    "tier": "A",
+    "cadence": "hourly",
+    "kind": "news"
+  },
+  {
+    "id": "spaceflightnow",
+    "name": "Spaceflight Now",
+    "url": "https://spaceflightnow.com/feed/",
+    "topics": ["space"],
+    "tier": "B",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "stat",
+    "name": "STAT",
+    "url": "https://www.statnews.com/feed/",
+    "topics": ["health"],
+    "tier": "A",
+    "cadence": "hourly",
+    "kind": "news"
+  },
+  {
+    "id": "pipeline",
+    "name": "In the Pipeline",
+    "url": "https://www.science.org/blogs/pipeline/feed",
+    "topics": ["health", "science"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "nl"
+  },
+  {
+    "id": "who",
+    "name": "World Health Organization",
+    "url": "https://www.who.int/rss-feeds/news-english.xml",
+    "topics": ["health"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "gov"
+  },
+  {
+    "id": "carbonbrief",
+    "name": "Carbon Brief",
+    "url": "https://www.carbonbrief.org/feed/",
+    "topics": ["climate"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "canary",
+    "name": "Canary Media",
+    "url": "https://www.canarymedia.com/rss.rss",
+    "topics": ["climate"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "moneystuff",
+    "name": "Money Stuff",
+    "url": "https://www.bloomberg.com/opinion/authors/ARbTQlRLRjE/matthew-s-levine.rss",
+    "topics": ["business"],
+    "tier": "C",
+    "cadence": "daily",
+    "kind": "nl"
+  },
+  {
+    "id": "foreignaffairs",
+    "name": "Foreign Affairs",
+    "url": "https://www.foreignaffairs.com/rss.xml",
+    "topics": ["policy"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "mag"
+  },
+  {
+    "id": "eff",
+    "name": "EFF",
+    "url": "https://www.eff.org/rss/updates.xml",
+    "topics": ["policy", "security"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "nl"
+  },
+  {
+    "id": "nngroup",
+    "name": "Nielsen Norman Group",
+    "url": "https://www.nngroup.com/feed/rss/",
+    "topics": ["design"],
+    "tier": "A",
+    "cadence": "weekly",
+    "kind": "mag"
+  },
+  {
+    "id": "smashing",
+    "name": "Smashing Magazine",
+    "url": "https://www.smashingmagazine.com/feed/",
+    "topics": ["design", "web"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "mag"
+  },
+  {
+    "id": "dezeen",
+    "name": "Dezeen",
+    "url": "https://www.dezeen.com/feed/",
+    "topics": ["design"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "mag"
+  },
+  {
+    "id": "variety",
+    "name": "Variety",
+    "url": "https://variety.com/feed/",
+    "topics": ["film"],
+    "tier": "A",
+    "cadence": "hourly",
+    "kind": "news"
+  },
+  {
+    "id": "thr",
+    "name": "The Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/feed/",
+    "topics": ["film"],
+    "tier": "A",
+    "cadence": "hourly",
+    "kind": "news"
+  },
+  {
+    "id": "deadline",
+    "name": "Deadline",
+    "url": "https://deadline.com/feed/",
+    "topics": ["film"],
+    "tier": "A",
+    "cadence": "hourly",
+    "kind": "news"
+  },
+  {
+    "id": "indiewire",
+    "name": "IndieWire",
+    "url": "https://www.indiewire.com/feed/",
+    "topics": ["film"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "pitchfork",
+    "name": "Pitchfork",
+    "url": "https://pitchfork.com/feed/feed-news/rss",
+    "topics": ["music"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "mag"
+  },
+  {
+    "id": "billboard",
+    "name": "Billboard",
+    "url": "https://www.billboard.com/feed/",
+    "topics": ["music"],
+    "tier": "A",
+    "cadence": "hourly",
+    "kind": "news"
+  },
+  {
+    "id": "gamedeveloper",
+    "name": "Game Developer",
+    "url": "https://www.gamedeveloper.com/rss.xml",
+    "topics": ["games"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "gamesindustry",
+    "name": "GamesIndustry.biz",
+    "url": "https://www.gamesindustry.biz/feed",
+    "topics": ["games", "business"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "eurogamer",
+    "name": "Eurogamer",
+    "url": "https://www.eurogamer.net/feed",
+    "topics": ["games"],
+    "tier": "B",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "ycombinator",
+    "name": "Y Combinator",
+    "url": "https://www.ycombinator.com/blog/rss/",
+    "topics": ["startups"],
+    "tier": "B",
+    "cadence": "weekly",
+    "kind": "nl"
+  },
+  {
+    "id": "hn",
+    "name": "Hacker News",
+    "url": "https://hnrss.org/frontpage?points=200",
+    "topics": ["engineering"],
+    "tier": "S",
+    "cadence": "hourly",
+    "kind": "agg",
+    "role": "signal"
+  }
+]
