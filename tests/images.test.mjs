@@ -156,7 +156,7 @@ describe("pictures", () => {
     expect(found).toBeNull()
     expect(called).toBe(false)
     expect(aiPrompt({ title: "T", imageQuery: "a dam" })).toMatch(
-      /a dam\..*no text/
+      /a dam\..*No text/
     )
   })
   it("uses NASA's own picture first", async () => {
