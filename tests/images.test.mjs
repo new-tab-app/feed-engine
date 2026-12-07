@@ -232,3 +232,13 @@ describe("pictures", () => {
     expect(entry.article.image).toBe("")
   })
 })
+
+describe("layout lab", () => {
+  it("publishes lab.html with every layout and no outside scripts", async () => {
+    const { renderLab, LAYOUTS } = await import("../src/lab.mjs")
+    const html = renderLab()
+    for (const [id] of LAYOUTS) expect(html).toContain(`data-layout="${id}"`)
+    expect(html).toContain('fetch("feed.json"')
+    expect(html).not.toMatch(/<script[^>]+src=/)
+  })
+})

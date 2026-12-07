@@ -84,6 +84,10 @@ If none fits, the story keeps the drawn cover the extension makes. Library pictu
 
 AI pictures add to the size of the `gh-pages` history over time (about 3 a run). Pictures of stories that have left the feed are deleted from the site, but stay in git history.
 
+## Layout lab
+
+Every run also publishes `lab.html`, which shows the live feed in six layouts (magazine, grid, staggered, list, stream, headlines), with a phone-width toggle. It's for choosing which layouts go into the extension. Search engines are asked not to index it.
+
 ## Privacy policy and terms
 
 `legal/privacy.md` and `legal/terms.md` are the New Tab extension's privacy policy and terms of use. Every run publishes them as `privacy.html` and `terms.html`, which the extension and its Chrome Web Store listing link to. Edit them here, and change the "Last updated" line when you do.

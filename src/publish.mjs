@@ -5,7 +5,7 @@
  * Output (served by GitHub Pages):
  *   feed.json, articles/<id>.json     what the extension reads
  *   index.html, stories/<id>.html     the public site
- *   about.html, privacy.html, terms.html, rss.xml, .nojekyll
+ *   about.html, privacy.html, terms.html, lab.html, rss.xml, .nojekyll
  */
 import { execFileSync } from "node:child_process"
 import {
@@ -20,6 +20,7 @@ import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
 
 import { buildFeed } from "./feed-build.mjs"
+import { renderLab } from "./lab.mjs"
 import {
   renderAbout,
   renderIndex,
@@ -169,6 +170,7 @@ export function writeSite(repoDir, { index, articles }, { siteUrl, repoUrl }) {
       renderLegal(md, { siteUrl, slug })
     )
   }
+  writeFileSync(join(repoDir, "lab.html"), renderLab())
   writeFileSync(join(repoDir, "rss.xml"), renderRss(index.items, { siteUrl }))
   // AI pictures are saved here; drop those whose story has left the feed
   const imageDir = join(repoDir, "images")
