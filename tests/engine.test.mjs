@@ -304,7 +304,13 @@ describe("summarise", () => {
         },
         TOPICS
       )
-    ).toEqual(["kind", "topics", "cover.motif", "cover.word", "chart"])
+    ).toEqual(["topics", "cover.motif", "cover.word", "chart"])
+    const research = { ...STORY, kind: "research" }
+    expect(checkStory(research, TOPICS)).toEqual([])
+    expect(research.kind).toBe("paper")
+    const odd = { ...STORY, kind: "rumour" }
+    checkStory(odd, TOPICS)
+    expect(odd.kind).toBe("news")
   })
   it("finds numbers the article never mentions", () => {
     expect(numbersIn("1,200 and 3.5")).toEqual(["1200", "3.5"])

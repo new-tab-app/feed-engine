@@ -38,6 +38,22 @@ export const KINDS = [
   "opinion"
 ]
 
+/** Kinds models sometimes use instead of ours */
+const KIND_ALIASES = {
+  research: "paper",
+  study: "paper",
+  preprint: "paper",
+  announcement: "launch",
+  product: "launch",
+  update: "release",
+  tutorial: "analysis",
+  guide: "analysis",
+  explainer: "analysis",
+  review: "analysis",
+  essay: "opinion",
+  commentary: "opinion"
+}
+
 /** The instructions; the article follows between markers */
 export function buildPrompt(article, topics) {
   return `You write short, accurate news summaries for New Tab, a browser start page.
@@ -109,7 +125,9 @@ export function checkStory(story, topics) {
   if (!str(story.title, 120)) problems.push("title")
   if (!str(story.summary, 320)) problems.push("summary")
   if (!str(story.body, 3000)) problems.push("body")
-  if (!KINDS.includes(story.kind)) problems.push("kind")
+  // a near-miss kind ("research", "tutorial") isn't worth losing the story over
+  if (!KINDS.includes(story.kind))
+    story.kind = KIND_ALIASES[story.kind] ?? "news"
   if (
     !Array.isArray(story.topics) ||
     !story.topics.length ||
