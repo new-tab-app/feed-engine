@@ -168,7 +168,7 @@ describe("pictures", () => {
     )
     expect(found).toMatchObject({ imageCredit: "NASA", imageSource: "nasa" })
   })
-  it("gives older stories one try at a picture", async () => {
+  it("gives older stories up to 3 tries at a picture", async () => {
     const state = {
       stories: [
         {
@@ -196,14 +196,16 @@ describe("pictures", () => {
     expect(n).toBe(1)
     expect(state.stories[0].item.image).toBe("https://i/dam.jpg")
     expect(state.stories[0].article.image).toBe("https://i/dam.jpg")
-    expect(state.stories[0].imageTried).toBe(true)
-    expect(
+    expect(state.stories[0].imageTries).toBe(1)
+    state.stories[0].item.image = ""
+    for (let i = 0; i < 4; i++) {
       await backfillImages({
         state,
         limit: 5,
         picture: async () => null,
         log() {}
       })
-    ).toBe(0)
+    }
+    expect(state.stories[0].imageTries).toBe(3)
   })
 })

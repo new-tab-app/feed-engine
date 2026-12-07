@@ -42,6 +42,7 @@ import { runClaude, summarise } from "./summarise.mjs"
 const HERE = dirname(fileURLToPath(import.meta.url))
 const REPO = join(HERE, "..")
 const MAX_AGE_MS = 3 * 86_400_000
+const MAX_IMAGE_TRIES = 3
 
 export function parseArgs(argv) {
   const opts = {
@@ -198,7 +199,7 @@ async function write({
       ...toFeedEntry(id, c, story, page, found ?? undefined),
       score: c.score,
       ...(story.imageQuery ? { imageQuery: story.imageQuery } : {}),
-      ...(found ? {} : { imageTried: true })
+      ...(found ? {} : { imageTries: 1 })
     })
     log(`  + ${id}`)
   }
@@ -268,7 +269,7 @@ export async function upgradeExcerpts({
       entry,
       toFeedEntry(item.id, candidate, out.story, page, found ?? undefined),
       out.story.imageQuery ? { imageQuery: out.story.imageQuery } : {},
-      { imageTried: !found }
+      found ? {} : { imageTries: (entry.imageTries ?? 0) + 1 }
     )
     upgraded++
     log(`  ↑ ${item.id}`)
@@ -278,12 +279,12 @@ export async function upgradeExcerpts({
 
 /**
  * Stories with no picture yet (published before pictures, or when every
- * source failed) get one try each, newest first.
+ * source failed) get a few tries over later runs, newest first.
  */
 export async function backfillImages({ state, limit, picture, log }) {
   if (limit <= 0) return 0
   const bare = state.stories
-    .filter((s) => !s.item.image && !s.imageTried)
+    .filter((s) => !s.item.image && (s.imageTries ?? 0) < MAX_IMAGE_TRIES)
     .sort((a, b) => b.item.publishedAt.localeCompare(a.item.publishedAt))
     .slice(0, limit)
   let added = 0
@@ -296,7 +297,7 @@ export async function backfillImages({ state, limit, picture, log }) {
       cover: item.cover
     }
     const found = await picture(story, { sourceId: "" }, null, item.id)
-    entry.imageTried = true
+    entry.imageTries = (entry.imageTries ?? 0) + 1
     if (!found) continue
     const fields = {
       image: found.image,

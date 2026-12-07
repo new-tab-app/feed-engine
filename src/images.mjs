@@ -175,7 +175,8 @@ export async function fromAi(
     height: "630",
     nologo: "true",
     seed: String(
-      [...id].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) >>> 0, 7)
+      // Pollinations refuses seeds past 2^31 - 1
+      [...id].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) % 2147483647, 7)
     )
   })
   const res = await fetchImpl(
