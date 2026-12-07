@@ -1,4 +1,3 @@
-engine/node_modules/
 state/*.log
 state/run.lock
 state/state.json.tmp
