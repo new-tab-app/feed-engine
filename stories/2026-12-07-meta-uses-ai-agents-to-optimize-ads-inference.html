@@ -11,7 +11,7 @@
 <meta property="og:title" content="Meta Uses AI Agents to Optimize Ads Inference Fleet Efficiency · New Tab News">
 <meta property="og:description" content="Meta developed an AI agent orchestration system to continuously optimize its large-scale ads inference fleet, cutting required capacity for a resource-intensive ranking model by about 50%.">
 <meta property="og:url" content="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-meta-uses-ai-agents-to-optimize-ads-inference.html">
-<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/a/a1/EFTA00002518_-_Server_rack_with_multiple_hard_drives_and_network_cables_connected_in_a_data_center_environment.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled">
+<meta property="og:image" content="https://new-tab-app.github.io/feed-engine/images/2026-12-07-meta-uses-ai-agents-to-optimize-ads-inference.jpg?v=b8cccaab">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--bg:#f7f7f5;--fg:#16181d;--muted:#5d6370;--card:#fff;--line:#e3e4e8;--accent:#0f766e}
@@ -40,7 +40,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
 <article>
 <div class="meta">Meta Engineering · 2026-12-07</div>
 <h1>Meta Uses AI Agents to Optimize Ads Inference Fleet Efficiency</h1>
-<figure class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/EFTA00002518_-_Server_rack_with_multiple_hard_drives_and_network_cables_connected_in_a_data_center_environment.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Part of Epstein Files released by the DOJ on December 19 2025"><figcaption class="meta">Photo: Federal Bureau of Investigation / Wikimedia Commons, Public domain</figcaption></figure>
+<figure class="hero"><img src="https://new-tab-app.github.io/feed-engine/images/2026-12-07-meta-uses-ai-agents-to-optimize-ads-inference.jpg?v=b8cccaab" alt="Part of Epstein Files released by the DOJ on December 19 2025"><figcaption class="meta">Photo: Federal Bureau of Investigation / Wikimedia Commons, Public domain</figcaption></figure>
 <p class="lede">At the scale of Meta’s ads recommendation system, even slight over-provisioning significantly increases resource use and power consumption. Closing that gap manually across a large, heterogeneous fleet is difficult because optimal configurations change as models, hardware, and traffic evolve. Conservative defaults keep models reliable but quietly strand capacity.</p>
 <p>To scale this work, engineers built the Ads Serving Efficiency Agent (ASEA). ASEA coordinates specialized subagents using a shared data layer and domain skills that encode engineering rules and safety guardrails. In its first four months, ASEA contributed to about two-thirds of the capacity efficiency target for the ads inference service.</p>
 <p>The system handles four key workflows: tuning autoscaling policies, adjusting load-balancing signals, identifying inactive deployments for retirement, and detecting performance regressions after changes reach production. For a new ranking model that required twice the compute per request, ASEA helped engineers coalesce requests into larger batches and apply a model-specific autoscaling policy, cutting required serving capacity by roughly 50% relative to a naive deployment.</p>
