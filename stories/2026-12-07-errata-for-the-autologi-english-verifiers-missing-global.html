@@ -11,8 +11,8 @@
 <meta property="og:title" content="Errors discovered in AutoLogi logic-puzzle verifier · New Tab News">
 <meta property="og:description" content="An audit of the AutoLogi benchmark revealed that program verifiers for 38 out of 93 base puzzles contained inconsistencies with the puzzle rules.">
 <meta property="og:url" content="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-errata-for-the-autologi-english-verifiers-missing-global.html">
-<meta property="og:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/MuseScore_3.6_in_full_screen.png/1280px-MuseScore_3.6_in_full_screen.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail">
-<meta name="twitter:card" content="summary_large_image">
+
+<meta name="twitter:card" content="summary">
 <style>
 :root{--bg:#f7f7f5;--fg:#16181d;--muted:#5d6370;--card:#fff;--line:#e3e4e8;--accent:#0f766e}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1115;--fg:#eceef2;--muted:#9aa1ad;--card:#171a21;--line:#2a2e38;--accent:#2dd4bf}}
@@ -40,7 +40,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
 <article>
 <div class="meta">arXiv cs.LG · 2026-12-07</div>
 <h1>Errors discovered in AutoLogi logic-puzzle verifier</h1>
-<figure class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/MuseScore_3.6_in_full_screen.png/1280px-MuseScore_3.6_in_full_screen.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="MuseScore 3.6 in full screen, showing palettes panel with the expanded content of two of them, Clefs and Key Signatures."><figcaption class="meta">Photo: Pavel Fric / Wikimedia Commons, CC BY-SA 4.0</figcaption></figure>
+
 <p class="lede">Researchers auditing the AutoLogi benchmark for open-ended logic puzzles discovered significant discrepancies between the official program verifiers and the printed puzzle texts. While evaluating an English test set, the team found that official verifiers accepted invalid answers and rejected correct ones.</p>
 <p>To investigate, the authors examined the verifier code for 93 base puzzles underlying 698 tasks without executing it, writing independent checkers based directly on the text. They demonstrated verifier errors in 38 base puzzles, showing inconsistencies with the text on at least one complete task.</p>
 <p>Classifying the issues revealed global scenario rules that format checks ignored, constraints implemented differently from their textual descriptions, and even task variants that lacked any solution. Testing these findings on 13,262 model outputs altered 695 labels, resulting in a net pass rate change of -2.68 points.</p>

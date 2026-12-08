@@ -11,8 +11,8 @@
 <meta property="og:title" content="Why continuous latent reasoning fails in language models · New Tab News">
 <meta property="og:description" content="Researchers explore why continuous latent reasoning in language models often collapses and how supervision can prevent it.">
 <meta property="og:url" content="https://new-tab-app.github.io/feed-engine/stories/2026-12-07-when-continuous-latent-reasoning-fails-a-controlled-study.html">
-<meta property="og:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/1st_gen_Comparison_iPad_Mini_%26_Google_Nexus_7_%26_Kindle_Fire_Wikipedia_screen_03_2013_6262.jpg/1280px-1st_gen_Comparison_iPad_Mini_%26_Google_Nexus_7_%26_Kindle_Fire_Wikipedia_screen_03_2013_6262.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail">
-<meta name="twitter:card" content="summary_large_image">
+
+<meta name="twitter:card" content="summary">
 <style>
 :root{--bg:#f7f7f5;--fg:#16181d;--muted:#5d6370;--card:#fff;--line:#e3e4e8;--accent:#0f766e}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1115;--fg:#eceef2;--muted:#9aa1ad;--card:#171a21;--line:#2a2e38;--accent:#2dd4bf}}
@@ -40,7 +40,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
 <article>
 <div class="meta">arXiv cs.CL · 2026-12-07</div>
 <h1>Why continuous latent reasoning fails in language models</h1>
-<figure class="hero"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/1st_gen_Comparison_iPad_Mini_%26_Google_Nexus_7_%26_Kindle_Fire_Wikipedia_screen_03_2013_6262.jpg/1280px-1st_gen_Comparison_iPad_Mini_%26_Google_Nexus_7_%26_Kindle_Fire_Wikipedia_screen_03_2013_6262.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Tablet comparison: Amazon Kindle Fire (left), Apple iPad Mini (center) and Google Nexus 7 (right), all showing a page of the English Wikipedia"><figcaption class="meta">Photo: Mariordo (Mario Roberto Durán Ortiz) / Wikimedia Commons, CC BY-SA 4.0</figcaption></figure>
+
 <p class="lede">Large language models often rely on explicit text steps to solve complex multi-step problems. This chain-of-thought approach makes inference slow and expensive. Researchers investigate continuous latent reasoning as an alternative, where a model feeds a continuous vector back as its next input instead of generating text. Without the vocabulary acting as a stable anchor, these latent vectors can easily collapse or lose information.</p>
 <p>The study classifies continuous reasoning methods into compression, superposition, and recurrence, outlining four distinct collapse modes. To test these predictions, researchers fine-tuned a 124M-parameter GPT-2 model on synthetic arithmetic tasks featuring four and six steps.</p>
 <p>The main finding shows that latent vectors succeed only when each one receives its own specific training signal. Compression with a loss applied to every latent maintains high accuracy while running significantly faster than standard text methods. Without this explicit loss, compression and recurrence mechanisms tend to fail.</p>
