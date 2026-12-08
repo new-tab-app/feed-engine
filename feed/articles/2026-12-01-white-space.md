@@ -2,6 +2,7 @@
 title: White space is not empty space
 summary: Space groups related things and separates the rest. Using it on purpose makes interfaces easier to scan.
 topics: [design]
+tags: ["field:layout design", "audience:creatives", "tone:neutral", "timeliness:evergreen", "depth:quick", "visual:minimalist white room", "style:abstract"]
 source: New Tab Notes
 author: New Tab
 publishedAt: 2026-12-01

@@ -2,6 +2,7 @@
 title: Write prompts like small specifications
 summary: The best results from AI assistants come from the same habits as good briefs: context, goal, constraints and an example.
 topics: [ai, productivity]
+tags: ["field:prompt engineering", "audience:developers", "tone:neutral", "timeliness:evergreen", "depth:standard", "visual:blueprint on a desk", "style:data"]
 source: New Tab Notes
 author: New Tab
 publishedAt: 2026-11-30

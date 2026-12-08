@@ -2,6 +2,7 @@
 title: Why your to-do list keeps growing
 summary: Lists grow because adding is cheap and deciding is hard. Three small habits that keep yours honest.
 topics: [productivity]
+tags: ["field:task management", "audience:general", "tone:neutral", "timeliness:evergreen", "depth:quick", "visual:notebook with checklist", "style:human"]
 source: New Tab Notes
 author: New Tab
 publishedAt: 2026-11-26

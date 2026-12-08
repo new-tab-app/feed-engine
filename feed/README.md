@@ -18,6 +18,7 @@ Create `feed/articles/2026-12-03-my-article.md` (the date prefix is only for sor
 title: A plain guide to embeddings # required, ≤ 120 characters
 summary: One or two sentences for the card. # required, ≤ 280 characters
 topics: [ai] # required, ids from topics.json
+tags: ["field:embeddings", "audience:general", "depth:standard"] # optional, up to 10 "facet:value" (see src/tags.mjs)
 source: Model Notes # required: who wrote / where it's from
 author: Jane Doe # optional
 sourceUrl: https://example.com/original # optional: where it first appeared

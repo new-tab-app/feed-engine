@@ -2,6 +2,7 @@
 title: Contrast is a feature, not a style
 summary: Low-contrast text looks calm in a mock-up and fails in sunlight. A quick guide to readable colour.
 topics: [design]
+tags: ["field:accessibility", "audience:creatives", "tone:neutral", "timeliness:evergreen", "depth:quick", "visual:black and white shapes", "style:abstract"]
 source: New Tab Notes
 author: New Tab
 publishedAt: 2026-11-27

@@ -2,6 +2,7 @@
 title: How sleep helps you remember
 summary: While you sleep, the brain replays the day and moves memories into longer-term storage.
 topics: [science]
+tags: ["field:neuroscience", "audience:general", "tone:positive", "timeliness:evergreen", "depth:standard", "visual:moon over a quiet bedroom", "style:scientific"]
 source: New Tab Notes
 author: New Tab
 publishedAt: 2026-12-03
