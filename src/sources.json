@@ -666,11 +666,11 @@
     "kind": "news"
   },
   {
-    "id": "pitchfork",
-    "name": "Pitchfork",
-    "url": "https://pitchfork.com/feed/feed-news/rss",
+    "id": "stereogum",
+    "name": "Stereogum",
+    "url": "https://www.stereogum.com/feed/",
     "topics": ["music"],
-    "tier": "A",
+    "tier": "B",
     "cadence": "daily",
     "kind": "mag"
   },
@@ -693,18 +693,18 @@
     "kind": "news"
   },
   {
-    "id": "gamesindustry",
-    "name": "GamesIndustry.biz",
-    "url": "https://www.gamesindustry.biz/feed",
-    "topics": ["games", "business"],
-    "tier": "A",
+    "id": "kotaku",
+    "name": "Kotaku",
+    "url": "https://kotaku.com/rss",
+    "topics": ["games"],
+    "tier": "B",
     "cadence": "daily",
     "kind": "news"
   },
   {
-    "id": "eurogamer",
-    "name": "Eurogamer",
-    "url": "https://www.eurogamer.net/feed",
+    "id": "pcgamer",
+    "name": "PC Gamer",
+    "url": "https://www.pcgamer.com/rss/",
     "topics": ["games"],
     "tier": "B",
     "cadence": "daily",

@@ -74,6 +74,21 @@ function hnSignal(entries) {
   return points
 }
 
+/**
+ * Before robots.txt wildcards were read properly, rules like `Disallow: *s=`
+ * blocked whole sites and backed them off for days. Clears those counts once.
+ */
+export function resetOldFailures(state) {
+  if (state.robotsReader === 2) return state
+  for (const st of Object.values(state.sources ?? {})) {
+    // fetch them on the next run rather than a day later
+    if (st.failures) delete st.lastChecked
+    delete st.failures
+  }
+  state.robotsReader = 2
+  return state
+}
+
 /** New, recent, story-like entries from the sources that are due */
 async function collect({ sources, state, fetcher, log, now }) {
   const results = await mapLimit(sources, 6, async (source) => {
@@ -83,13 +98,16 @@ async function collect({ sources, state, fetcher, log, now }) {
     state.sources[source.id] = st
     if (res.status === 304) return []
     if (res.status !== 200) {
-      st.failures = (st.failures ?? 0) + 1
+      st.lastError = res.blocked ? "robots.txt" : `HTTP ${res.status}`
+      // robots.txt is read again each day, so a block isn't backed off
+      if (!res.blocked) st.failures = (st.failures ?? 0) + 1
       log(
-        `  ${source.id}: ${res.blocked ? "blocked by robots.txt" : `HTTP ${res.status}`}`
+        `  ${source.id}: ${res.blocked ? "blocked by robots.txt" : st.lastError}`
       )
       return []
     }
     st.failures = 0
+    delete st.lastError
     st.etag = res.etag
     st.lastModified = res.lastModified
     return parseFeed(res.body).map((e) => ({ ...e, source }))
@@ -483,7 +501,7 @@ export async function main(argv = process.argv.slice(2)) {
   }
   try {
     const now = Date.now()
-    const state = prune(loadState(home), now)
+    const state = resetOldFailures(prune(loadState(home), now))
     const all = JSON.parse(readFileSync(join(HERE, "sources.json"), "utf8"))
     const topics = JSON.parse(
       readFileSync(join(REPO, "feed", "topics.json"), "utf8")

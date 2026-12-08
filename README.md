@@ -59,7 +59,7 @@ With the Claude API instead (at most 120 summaries a day, roughly 4,000 tokens i
 ## What it fetches, skips and keeps
 
 - **Sources:** `src/sources.json` lists 81 RSS/Atom feeds, each with a tier (A–C), a schedule (hourly, daily or weekly) and topics. Hacker News is used only as a signal: stories it ranks highly score higher.
-- **Politeness:** it identifies itself as `NewTabFeedBot`, follows robots.txt, and waits 2 seconds between requests to the same site. It uses ETag and Last-Modified, caps pages at 2 MB, and backs off from failing sites.
+- **Politeness:** it identifies itself as `NewTabFeedBot`, follows robots.txt, and waits 2 seconds between requests to the same site. It uses ETag and Last-Modified, caps pages at 2 MB, and backs off from failing sites. robots.txt rules are read with `*` and `$` wildcards (RFC 9309). Each source's last error is kept in `state.json` (`sources.<id>.lastError`). Sites that refuse the engine outright are replaced rather than worked around: Pitchfork, GamesIndustry.biz and Eurogamer answer 403 to it, so Stereogum, Kotaku and PC Gamer take their place.
 - **Skipped:** deals, sponsored posts, job ads, webinars, podcasts, round-ups, press releases, anything older than 3 days, and paywalled pages with too little text.
 - **Merged:** the same story from several sites (similar titles within 48 hours). The best source keeps it and the others are listed as "also covered by".
 - **Ranked:** by source tier, freshness, coverage, Hacker News points and substance.

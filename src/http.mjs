@@ -42,13 +42,29 @@ export function parseRobots(text, agent = "NewTabFeedBot") {
   return mine?.rules.filter((r) => r.path) ?? []
 }
 
-/** Longest matching rule wins; allowed when nothing matches */
+/**
+ * Whether a robots.txt path pattern matches a path (with its query): `*` is
+ * any run of characters and a final `$` anchors the end, as Google and RFC 9309
+ * read them. Patterns are matched from the start of the path.
+ */
+export function robotsMatches(pattern, path) {
+  const anchored = pattern.endsWith("$")
+  const body = anchored ? pattern.slice(0, -1) : pattern
+  const source = body
+    .split("*")
+    .map((part) => part.replace(/[.+?^${}()|[\]\\]/g, "\\$&"))
+    .join(".*")
+  return new RegExp(`^${source}${anchored ? "$" : ""}`).test(path)
+}
+
+/** Longest matching rule wins (allow on a tie); allowed when nothing matches */
 export function robotsAllows(rules, path) {
   let best = null
   for (const rule of rules) {
-    const prefix = rule.path.replace(/\*.*$/, "").replace(/\$$/, "")
-    if (path.startsWith(prefix) && (!best || prefix.length > best.len)) {
-      best = { len: prefix.length, allow: rule.allow }
+    if (!robotsMatches(rule.path, path)) continue
+    const len = rule.path.length
+    if (!best || len > best.len || (len === best.len && rule.allow)) {
+      best = { len, allow: rule.allow }
     }
   }
   return best ? best.allow : true
