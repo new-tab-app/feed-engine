@@ -23,7 +23,16 @@ import { runApi } from "./api.mjs"
 import { runGemini } from "./gemini.mjs"
 import { findImage, fitsStory, saveCopy } from "./images.mjs"
 import { normaliseTags, retagPrompt, tagList, tagsFromList } from "./tags.mjs"
-import { canonicalUrl, dedupe, ignoreReason, rank, storyId } from "./filter.mjs"
+import {
+  canonicalUrl,
+  dedupe,
+  dropTwins,
+  findTwin,
+  ignoreReason,
+  rank,
+  storyId
+} from "./filter.mjs"
+import { gradeOf, gradePrompt, qualityProblem } from "./quality.mjs"
 import { createFetcher, mapLimit } from "./http.mjs"
 import { extractArticle, limitWords, parseFeed } from "./parse.mjs"
 import { assembleFeed, gitPublish, toFeedEntry, writeSite } from "./publish.mjs"
@@ -212,6 +221,20 @@ async function write({
       story = fallbackStory(article, topics)
     }
     if (!story?.topics?.length) continue
+    // the same event from another site, already in the feed
+    const twin = findTwin(
+      {
+        title: story.title,
+        summary: story.summary,
+        tags: story.tags ? tagList(story.tags) : [],
+        publishedAt: c.publishedAt
+      },
+      [...state.stories, ...made].map((s) => s.item)
+    )
+    if (twin) {
+      log(`  same story as ${twin.id}: ${story.title}`)
+      continue
+    }
     const id = storyId(story.title, c.publishedAt)
     const found = await picture(story, c, page, id)
     made.push({
@@ -220,6 +243,7 @@ async function write({
       ...(story.imageQuery ? { imageQuery: story.imageQuery } : {}),
       ...(found?.imageSource === "ai" ? { aiKeyedV4: true } : {}),
       ...(found?.imageOrigin ? { imageOrigin: found.imageOrigin } : {}),
+      ...(story.quality ? { quality: story.quality } : {}),
       ...(found ? {} : { pictureTries: 1 })
     })
     log(`  + ${id}`)
@@ -293,6 +317,7 @@ export async function upgradeExcerpts({
       out.story.imageQuery ? { imageQuery: out.story.imageQuery } : {},
       found?.imageSource === "ai" ? { aiKeyedV4: true } : {},
       found?.imageOrigin ? { imageOrigin: found.imageOrigin } : {},
+      out.story.quality ? { quality: out.story.quality } : {},
       found ? {} : { pictureTries: (entry.pictureTries ?? 0) + 1 }
     )
     upgraded++
@@ -355,10 +380,88 @@ export async function retagStories({
   return tagged
 }
 
+/** Tries per story at grading before giving up on it */
+export const MAX_GRADE_TRIES = 3
+
 /**
- * Stories with no picture yet (published before pictures, or when every
- * source failed) get a few tries over later runs, newest first.
+ * Stories published before grading (and upgraded excerpts without a grade)
+ * get one from a short prompt, newest first. Weak ones are dropped by tidyFeed.
  */
+export async function gradeStories({
+  state,
+  limit,
+  runner,
+  model,
+  config = {},
+  log = () => {}
+}) {
+  if (!runner || limit <= 0) return 0
+  const excerpt = (s) => s.article?.license?.startsWith("Excerpt")
+  const ungraded = state.stories
+    .filter(
+      (s) =>
+        !gradeOf(s.quality) &&
+        !excerpt(s) &&
+        (s.gradeTries ?? 0) < MAX_GRADE_TRIES
+    )
+    .sort((a, b) => b.item.publishedAt.localeCompare(a.item.publishedAt))
+    .slice(0, limit)
+  let graded = 0
+  for (const entry of ungraded) {
+    entry.gradeTries = (entry.gradeTries ?? 0) + 1
+    try {
+      const reply = parseReply(
+        await runner(
+          gradePrompt({
+            title: entry.item.title,
+            summary: entry.item.summary,
+            body: entry.article?.body,
+            source: entry.item.source,
+            kind: entry.item.kind
+          }),
+          { command: config.claudeCommand, model }
+        )
+      )
+      const grade = gradeOf(reply?.quality)
+      if (!grade) continue
+      entry.quality = grade
+      graded++
+      log(`  graded ${grade}: ${entry.item.id}`)
+    } catch (error) {
+      log(`  grading failed: ${entry.item.id} (${error.message})`)
+      if (error.message.startsWith("rate limited")) break
+    }
+  }
+  return graded
+}
+
+/**
+ * The last check before publishing: one story per event (the better one
+ * stays), and graded stories below the bar are removed. Excerpts stay in the
+ * state to be summarised later but are only shown when there's no summariser.
+ * Returns the stories to publish.
+ */
+export function tidyFeed(state, { showExcerpts = false, log = () => {} } = {}) {
+  const weak = state.stories.filter((s) =>
+    qualityProblem({ quality: s.quality, kind: s.item.kind })
+  )
+  for (const s of weak) {
+    log(
+      `  removed (${qualityProblem({ quality: s.quality, kind: s.item.kind })}): ${s.item.id}`
+    )
+  }
+  const strong = state.stories.filter((s) => !weak.includes(s))
+  const twins = dropTwins(strong)
+  for (const { story, twin } of twins) {
+    log(`  removed (same story as ${twin.item.id}): ${story.item.id}`)
+  }
+  const gone = new Set([...weak, ...twins.map((t) => t.story)])
+  state.stories = state.stories.filter((s) => !gone.has(s))
+  return state.stories.filter(
+    (s) => showExcerpts || !s.article?.license?.startsWith("Excerpt")
+  )
+}
+
 /** Clears a story's picture so later runs look for another */
 function dropPicture(entry) {
   Object.assign(entry.item, { image: "", imageAlt: "" })
@@ -414,6 +517,10 @@ export async function localiseImages({
   return done
 }
 
+/**
+ * Stories with no picture yet (published before pictures, or when every
+ * source failed) get a few tries over later runs, newest first.
+ */
 export async function backfillImages({
   state,
   limit,
@@ -530,10 +637,18 @@ export async function main(argv = process.argv.slice(2)) {
         config.maxWritesPerDay - doneToday
       )
     )
+    // skip what the feed already covers before spending a summary on it
+    const known = state.stories.map((s) => s.item)
     const picks = rank(dedupe(fresh), {
       perSource: config.perSource,
       now
-    }).slice(0, room)
+    })
+      .filter((c) => {
+        const twin = findTwin(c, known)
+        if (twin) log(`  already covered: ${c.title} (${twin.id})`)
+        return !twin
+      })
+      .slice(0, room)
     log(`${fresh.length} new articles, ${picks.length} picked`)
     if (opts.dryRun) {
       for (const p of picks)
@@ -588,6 +703,15 @@ export async function main(argv = process.argv.slice(2)) {
       log
     })
     if (tagged) log(`${tagged} older stories got tags`)
+    const graded = await gradeStories({
+      state,
+      limit: config.gradePerRun,
+      runner,
+      model: runner === runGemini ? config.geminiModel : config.model,
+      config,
+      log
+    })
+    if (graded) log(`${graded} older stories graded`)
     if (opts.publish && config.feedRepoDir) {
       await localiseImages({
         state,
@@ -609,12 +733,13 @@ export async function main(argv = process.argv.slice(2)) {
       log
     })
     if (pictured) log(`${pictured} older stories got a picture`)
-    for (const file of writeDrafts(home, state.stories, state.social, config)) {
+    const shown = tidyFeed(state, { showExcerpts: !runner, log })
+    for (const file of writeDrafts(home, shown, state.social, config)) {
       log(`Social drafts: ${file}`)
     }
     saveState(home, state)
     if (opts.publish && config.feedRepoDir) {
-      const feed = assembleFeed(state.stories, join(REPO, "feed"))
+      const feed = assembleFeed(shown, join(REPO, "feed"))
       const count = writeSite(config.feedRepoDir, feed, config)
       log(
         `Published ${count} stories: ${gitPublish(config.feedRepoDir, { push: config.push })}`

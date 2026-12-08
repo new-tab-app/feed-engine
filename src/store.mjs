@@ -52,6 +52,7 @@ export const DEFAULT_CONFIG = {
   imageBackfillPerRun: 10,
   /** Older stories without tags given tags per run (a short, cheap prompt each) */
   retagPerRun: 10,
+  gradePerRun: 15,
   maxWritesPerRun: 15,
   maxWritesPerDay: 120,
   perSource: 3,

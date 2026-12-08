@@ -167,7 +167,7 @@ describe("excerpt upgrades", () => {
       keep: true,
       title: "Lab releases 3 models",
       summary: "The lab released 3 models.",
-      body: "The lab released 3 models.\n\nMore detail here.",
+      body: `The lab released 3 models.\n\nMore detail here. ${"Plain words. ".repeat(60)}`,
       whyItMatters: "It matters.",
       keyFacts: ["3 models"],
       kind: "news",

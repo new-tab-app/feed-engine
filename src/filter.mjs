@@ -126,6 +126,162 @@ export function dedupe(candidates) {
   return kept
 }
 
+/** Stories this close in time can be the same event */
+export const TWIN_WINDOW_HOURS = 72
+/** Weighted likeness (0–1) from which two stories count as the same event */
+export const TWIN_SCORE = 0.5
+/** …or a looser likeness when most of the shorter story's rare words recur */
+export const TWIN_SCORE_WITH_OVERLAP = 0.35
+export const TWIN_OVERLAP = 0.45
+
+const COMMON = new Set(
+  "a an the of to in on for and or with by at from is are was were be as its it this that new how why what has have had will would can could their they them into over after about more than also which who but not been said says first year years one two".split(
+    " "
+  )
+)
+
+/** Plural and tense endings off, so "images" and "image" match */
+function stem(word) {
+  for (const end of ["ing", "ed", "es", "s"]) {
+    if (word.length > 4 && word.endsWith(end)) return word.slice(0, -end.length)
+  }
+  return word
+}
+
+function terms(text) {
+  return String(text ?? "")
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, " ")
+    .split(/\s+/)
+    .filter((w) => w.length > 2 && !COMMON.has(w))
+    .map(stem)
+}
+
+/**
+ * The words that describe a story: its headline (twice), the opening of its
+ * summary and its named organisation (twice). Works on published stories
+ * ({ title, summary, tags }) and on raw candidates ({ title, description }).
+ */
+export function storyTerms(story) {
+  const lead = String(story.summary || story.description || "")
+    .split(/\s+/)
+    .slice(0, 60)
+    .join(" ")
+  const tags = Array.isArray(story.tags) ? story.tags : []
+  const entity = tags
+    .filter((t) => t.startsWith("entity:"))
+    .map((t) => t.slice(7))
+    .join(" ")
+  const title = terms(story.title)
+  const org = terms(entity)
+  return [...title, ...title, ...terms(lead), ...org, ...org]
+}
+
+/**
+ * Compares stories by their words, weighting rare words (names, places,
+ * products) far above common ones, across the whole pool being compared.
+ * Returns a function giving, for two stories in the pool, `cosine` (0–1: how
+ * alike their words are overall) and `overlap` (0–1: how much of the shorter
+ * one's weighted words the other shares).
+ */
+export function likeness(pool) {
+  const docs = new Map(pool.map((s) => [s, storyTerms(s)]))
+  const seenIn = new Map()
+  for (const words of docs.values()) {
+    for (const w of new Set(words)) seenIn.set(w, (seenIn.get(w) ?? 0) + 1)
+  }
+  // as if compared with at least 50 other stories, so a small pool (the first
+  // runs, or a test) weighs words the way a full feed does
+  const n = Math.max(docs.size, 50)
+  const vectors = new Map()
+  const vector = (s) => {
+    if (vectors.has(s)) return vectors.get(s)
+    const counts = new Map()
+    for (const w of docs.get(s) ?? storyTerms(s)) {
+      counts.set(w, (counts.get(w) ?? 0) + 1)
+    }
+    const v = new Map()
+    let norm = 0
+    let mass = 0
+    for (const [w, c] of counts) {
+      const rarity = Math.log((n + 1) / ((seenIn.get(w) ?? 0) + 0.5))
+      v.set(w, { weight: c * rarity, rarity })
+      norm += (c * rarity) ** 2
+      mass += rarity
+    }
+    const out = { v, norm: Math.sqrt(norm) || 1, mass: mass || 1 }
+    vectors.set(s, out)
+    return out
+  }
+  return (a, b) => {
+    const x = vector(a)
+    const y = vector(b)
+    let dot = 0
+    let shared = 0
+    for (const [w, { weight, rarity }] of x.v) {
+      const other = y.v.get(w)
+      if (!other) continue
+      dot += weight * other.weight
+      shared += rarity
+    }
+    return {
+      cosine: dot / (x.norm * y.norm),
+      overlap: shared / Math.min(x.mass, y.mass)
+    }
+  }
+}
+
+const hoursApart = (a, b) =>
+  Math.abs(
+    (Date.parse(a.publishedAt) || 0) - (Date.parse(b.publishedAt) || 0)
+  ) / 3600_000
+
+/**
+ * Whether two stories report the same event: near-identical headlines, or a
+ * strong weighted match on headline, summary and organisation, within 72 hours.
+ */
+export function sameEvent(a, b, like) {
+  if (hoursApart(a, b) > TWIN_WINDOW_HOURS) return false
+  if (similarity(a.title, b.title) >= SAME_STORY) return true
+  const { cosine, overlap } = like(a, b)
+  return (
+    cosine >= TWIN_SCORE ||
+    (cosine >= TWIN_SCORE_WITH_OVERLAP && overlap >= TWIN_OVERLAP)
+  )
+}
+
+/** The first of `others` that reports the same event as `story`, or null */
+export function findTwin(story, others) {
+  if (!others.length) return null
+  const like = likeness([...others, story])
+  return others.find((o) => o !== story && sameEvent(story, o, like)) ?? null
+}
+
+/**
+ * Keeps one story per event. `stories` are state entries ({ item, quality,
+ * score, article }); the better one stays (higher grade, a real summary, a
+ * stronger source, then the newer). Returns the stories dropped.
+ */
+export function dropTwins(stories) {
+  const items = stories.map((s) => s.item)
+  const like = likeness(items)
+  const excerpt = (s) => s.article?.license?.startsWith("Excerpt") ?? false
+  const better = (a, b) =>
+    (b.quality ?? 3) - (a.quality ?? 3) ||
+    Number(excerpt(a)) - Number(excerpt(b)) ||
+    (b.score ?? 0) - (a.score ?? 0) ||
+    Date.parse(b.item.publishedAt) - Date.parse(a.item.publishedAt)
+  const ranked = [...stories].sort(better)
+  const kept = []
+  const dropped = []
+  for (const s of ranked) {
+    const twin = kept.find((k) => sameEvent(s.item, k.item, like))
+    if (twin) dropped.push({ story: s, twin })
+    else kept.push(s)
+  }
+  return dropped
+}
+
 const TIER_POINTS = { S: 0, A: 30, B: 20, C: 10 }
 
 /**

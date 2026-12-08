@@ -71,7 +71,7 @@ const STORY = {
   keep: true,
   title: "Webb sees ice on a distant world",
   summary: "The telescope found ice 40 light years away.",
-  body: "Hook paragraph.\n\nMore detail about the 40 light years.",
+  body: `Hook paragraph.\n\nMore detail about the 40 light years. ${"Plain words. ".repeat(60)}`,
   whyItMatters: "It helps find habitable planets.",
   keyFacts: ["40 light years away"],
   kind: "news",
