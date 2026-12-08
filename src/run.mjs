@@ -22,7 +22,7 @@ import { fileURLToPath } from "node:url"
 import { runApi } from "./api.mjs"
 import { runGemini } from "./gemini.mjs"
 import { findImage } from "./images.mjs"
-import { tagsFromList } from "./tags.mjs"
+import { normaliseTags, retagPrompt, tagList, tagsFromList } from "./tags.mjs"
 import { canonicalUrl, dedupe, ignoreReason, rank, storyId } from "./filter.mjs"
 import { createFetcher, mapLimit } from "./http.mjs"
 import { extractArticle, limitWords, parseFeed } from "./parse.mjs"
@@ -38,7 +38,7 @@ import {
   saveState,
   takeLock
 } from "./store.mjs"
-import { runClaude, summarise } from "./summarise.mjs"
+import { parseReply, runClaude, summarise } from "./summarise.mjs"
 
 const HERE = dirname(fileURLToPath(import.meta.url))
 const REPO = join(HERE, "..")
@@ -210,9 +210,9 @@ async function write({
 }
 
 /**
- * Stories published as excerpts (no key yet, or the quota ran out), or
- * before tags existed, get a real summary once there's room: newest first,
- * keeping their id so links stay.
+ * Stories published as excerpts (no key yet, or the quota ran out) get a real
+ * summary once there's room: newest first, keeping their id so links stay.
+ * (Stories that only lack tags are left to retagStories.)
  */
 export async function upgradeExcerpts({
   state,
@@ -227,11 +227,7 @@ export async function upgradeExcerpts({
 }) {
   if (!runner || room <= 0) return 0
   const excerpts = state.stories
-    .filter(
-      (s) =>
-        (s.article.license.startsWith("Excerpt") || !s.item.tags?.length) &&
-        !s.upgradeTried
-    )
+    .filter((s) => s.article.license.startsWith("Excerpt") && !s.upgradeTried)
     .sort((a, b) => b.item.publishedAt.localeCompare(a.item.publishedAt))
     .slice(0, room)
   let upgraded = 0
@@ -283,6 +279,60 @@ export async function upgradeExcerpts({
     log(`  ↑ ${item.id}`)
   }
   return upgraded
+}
+
+/** Tries per story at tagging before giving up on it */
+export const MAX_TAG_TRIES = 3
+
+/**
+ * Stories without tags (published before tags, or whose summary came back
+ * without them) get tags from a short prompt on their title and summary:
+ * newest first, a few tries each over later runs. Cheap: no page is fetched
+ * and the summary is kept. Their picture search words come from the new tags.
+ */
+export async function retagStories({
+  state,
+  limit,
+  runner,
+  model,
+  config = {},
+  log = () => {}
+}) {
+  if (!runner || limit <= 0) return 0
+  const untagged = state.stories
+    .filter((s) => !s.item.tags?.length && (s.tagTries ?? 0) < MAX_TAG_TRIES)
+    .sort((a, b) => b.item.publishedAt.localeCompare(a.item.publishedAt))
+    .slice(0, limit)
+  let tagged = 0
+  for (const entry of untagged) {
+    entry.tagTries = (entry.tagTries ?? 0) + 1
+    const prompt = retagPrompt({
+      title: entry.item.title,
+      summary: entry.item.summary || entry.article.body?.slice(0, 1200) || "",
+      topics: entry.item.topics,
+      source: entry.item.source
+    })
+    let tags = {}
+    try {
+      const reply = parseReply(
+        await runner(prompt, { command: config.claudeCommand, model })
+      )
+      tags = normaliseTags(reply?.tags)
+    } catch (error) {
+      log(`  tags failed: ${entry.item.id} (${error.message})`)
+      if (error.message.startsWith("rate limited")) break
+      continue
+    }
+    if (!Object.keys(tags).length) {
+      log(`  no tags: ${entry.item.id}`)
+      continue
+    }
+    entry.item.tags = tagList(tags)
+    if (tags.visual && !entry.imageQuery) entry.imageQuery = tags.visual
+    tagged++
+    log(`  # ${entry.item.id}`)
+  }
+  return tagged
 }
 
 /**
@@ -452,6 +502,15 @@ export async function main(argv = process.argv.slice(2)) {
     })
     if (upgraded) log(`${upgraded} excerpts replaced with summaries`)
     state.writes[day] = doneToday + made.length + upgraded
+    const tagged = await retagStories({
+      state,
+      limit: config.retagPerRun,
+      runner,
+      model: runner === runGemini ? config.geminiModel : config.model,
+      config,
+      log
+    })
+    if (tagged) log(`${tagged} older stories got tags`)
     const pictured = await backfillImages({
       state,
       limit: config.imageBackfillPerRun,

@@ -74,7 +74,7 @@ With the Claude API instead (at most 120 summaries a day, roughly 4,000 tokens i
 
 Every summary comes with up to 10 tags, one per facet (`src/tags.mjs`): `field`, `entity`, `region`, `audience`, `tone`, `timeliness`, `depth`, `impact`, `visual` (a concrete thing to picture) and `style` (the look a picture should have). Facets with a fixed list reject anything else, and a bad tag is dropped, never the story.
 
-The feed carries them as `"facet:value"` strings in each item's `tags`, for the extension's ranking and filters. Story pages show the field, organisation, region and audience. Stories made before tags existed are re-summarised when the day's quota has room.
+The feed carries them as `"facet:value"` strings in each item's `tags`, for the extension's ranking and filters. Story pages show the field, organisation, region and audience. Stories without tags (made before tags existed, or whose summary came back without them) get them from a short tags-only prompt on their title and summary: up to `retagPerRun` (10) per run, newest first, three tries each. The summary is kept and no page is fetched again, so this also works for sites that can't be re-read. The new `visual` tag then drives the picture search for stories still without a picture.
 
 ## Pictures
 

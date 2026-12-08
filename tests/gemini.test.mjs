@@ -197,6 +197,115 @@ describe("excerpt upgrades", () => {
   })
 })
 
+describe("retagging", () => {
+  const story = (id, publishedAt, extra = {}) => ({
+    item: {
+      id,
+      title: `Title ${id}`,
+      summary: `Summary ${id}`,
+      source: "Site",
+      publishedAt,
+      topics: ["ai"],
+      ...extra
+    },
+    article: { sourceUrl: `https://site.example/${id}`, license: "Summary" }
+  })
+  const reply = JSON.stringify({
+    tags: {
+      field: "Robotics",
+      audience: "developers",
+      tone: "made-up",
+      visual: "industrial robot arm"
+    }
+  })
+
+  it("tags untagged stories newest first from title and summary, keeping the summary", async () => {
+    const { retagStories } = await import("../src/run.mjs")
+    const prompts = []
+    const state = {
+      stories: [
+        story("old", "2026-12-05T00:00:00Z"),
+        story("new", "2026-12-07T00:00:00Z"),
+        story("tagged", "2026-12-08T00:00:00Z", { tags: ["field:space"] })
+      ]
+    }
+    const n = await retagStories({
+      state,
+      limit: 1,
+      runner: async (prompt) => {
+        prompts.push(prompt)
+        return reply
+      },
+      model: "m"
+    })
+    expect(n).toBe(1)
+    const [old, fresh, tagged] = state.stories
+    expect(fresh.item.tags).toEqual([
+      "field:robotics",
+      "audience:developers",
+      "visual:industrial robot arm"
+    ])
+    expect(fresh.item.summary).toBe("Summary new")
+    expect(fresh.imageQuery).toBe("industrial robot arm")
+    expect(old.item.tags).toBeUndefined()
+    expect(tagged.item.tags).toEqual(["field:space"])
+    expect(prompts[0]).toContain("Title new")
+    expect(prompts[0]).toContain("Summary new")
+  })
+
+  it("gives up on a story after a few empty replies, and stops on a rate limit", async () => {
+    const { retagStories, MAX_TAG_TRIES } = await import("../src/run.mjs")
+    const state = { stories: [story("a", "2026-12-07T00:00:00Z")] }
+    let calls = 0
+    const empty = async () => {
+      calls++
+      return "{}"
+    }
+    for (let i = 0; i < MAX_TAG_TRIES + 2; i++) {
+      await retagStories({ state, limit: 5, runner: empty })
+    }
+    expect(calls).toBe(MAX_TAG_TRIES)
+    const two = {
+      stories: [
+        story("x", "2026-12-07T00:00:00Z"),
+        story("y", "2026-12-06T00:00:00Z")
+      ]
+    }
+    let tries = 0
+    const limited = async () => {
+      tries++
+      throw new Error("rate limited: the free daily quota is used up")
+    }
+    expect(await retagStories({ state: two, limit: 5, runner: limited })).toBe(
+      0
+    )
+    expect(tries).toBe(1)
+    expect(await retagStories({ state: two, limit: 5, runner: null })).toBe(0)
+  })
+
+  it("leaves summaries that only lack tags to retagging, not re-summarising", async () => {
+    const { upgradeExcerpts } = await import("../src/run.mjs")
+    const state = { stories: [story("s", "2026-12-07T00:00:00Z")] }
+    let fetched = 0
+    const fetcher = {
+      get: async () => {
+        fetched++
+        return { status: 404, body: "" }
+      }
+    }
+    expect(
+      await upgradeExcerpts({
+        state,
+        room: 5,
+        runner: async () => "{}",
+        fetcher,
+        log() {}
+      })
+    ).toBe(0)
+    expect(fetched).toBe(0)
+  })
+})
+
 describe("research pages", () => {
   it("reads the abstract from citation_abstract, not the page's boilerplate", async () => {
     const { extractArticle } = await import("../src/parse.mjs")

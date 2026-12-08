@@ -50,6 +50,8 @@ export const DEFAULT_CONFIG = {
   aiImagesPerRun: 3,
   /** Older stories without a picture that get one try per run */
   imageBackfillPerRun: 10,
+  /** Older stories without tags given tags per run (a short, cheap prompt each) */
+  retagPerRun: 10,
   maxWritesPerRun: 15,
   maxWritesPerDay: 120,
   perSource: 3,
