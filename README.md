@@ -89,9 +89,13 @@ The engine can use:
 5. **Pexels**, only when the `PEXELS_API_KEY` secret is set.
 6. An **AI illustration** from Pollinations, saved into the site as `images/<id>.jpg`, only when the `POLLINATIONS_API_KEY` secret is set (without it, Pollinations adds a watermark). At most `aiImagesPerRun` per run. It's drawn in the story's `style`, from its `visual` or `field` tag, never from the title.
 
-Stories tagged abstract, futuristic, data or playful go to the AI illustration first; the rest try the photo libraries first, searching with the `visual` tag. If nothing fits, the story keeps the drawn cover. Library pictures stay on their own CDN with a credit line naming the author and licence. Each run also gives up to `imageBackfillPerRun` older stories without a picture another try (3 tries each).
+Stories tagged abstract, futuristic, data or playful go to the AI illustration first; the rest try the photo libraries first, searching with the `visual` tag. If nothing fits, the story keeps the drawn cover. Each run also gives up to `imageBackfillPerRun` older stories without a picture another try (3 tries each).
 
-AI pictures add to the size of the `gh-pages` history over time. Pictures of stories that have left the feed are deleted from the site, but stay in git history.
+**Relevance.** A library photo is used only if at least half the words of the `visual` tag appear in its title, description or tags, and it isn't a cartoon, logo, icon, map, chart, screenshot, poster or a picture about Wikipedia itself.
+
+**Saved copies.** Library photos are downloaded (up to 1.5 MB) and served from the feed site as `images/<id>.<ext>?v=<hash>`, with the credit line naming the author and licence. Browsers block or throttle pictures linked straight from Wikimedia, so the extension never loads them from there. Photos linked before this change are checked each run (20 at a time): those that fit are saved on the site, and those that don't are dropped so the story looks again.
+
+Saved pictures add to the size of the `gh-pages` history over time. Pictures of stories that have left the feed are deleted from the site, but stay in git history.
 
 ## Layout lab
 

@@ -21,7 +21,7 @@ import { fileURLToPath } from "node:url"
 
 import { runApi } from "./api.mjs"
 import { runGemini } from "./gemini.mjs"
-import { findImage } from "./images.mjs"
+import { findImage, fitsStory, saveCopy } from "./images.mjs"
 import { normaliseTags, retagPrompt, tagList, tagsFromList } from "./tags.mjs"
 import { canonicalUrl, dedupe, ignoreReason, rank, storyId } from "./filter.mjs"
 import { createFetcher, mapLimit } from "./http.mjs"
@@ -201,6 +201,7 @@ async function write({
       score: c.score,
       ...(story.imageQuery ? { imageQuery: story.imageQuery } : {}),
       ...(found?.imageSource === "ai" ? { aiKeyedV4: true } : {}),
+      ...(found?.imageOrigin ? { imageOrigin: found.imageOrigin } : {}),
       ...(found ? {} : { pictureTries: 1 })
     })
     log(`  + ${id}`)
@@ -273,6 +274,7 @@ export async function upgradeExcerpts({
       toFeedEntry(item.id, candidate, out.story, page, found ?? undefined),
       out.story.imageQuery ? { imageQuery: out.story.imageQuery } : {},
       found?.imageSource === "ai" ? { aiKeyedV4: true } : {},
+      found?.imageOrigin ? { imageOrigin: found.imageOrigin } : {},
       found ? {} : { pictureTries: (entry.pictureTries ?? 0) + 1 }
     )
     upgraded++
@@ -339,6 +341,61 @@ export async function retagStories({
  * Stories with no picture yet (published before pictures, or when every
  * source failed) get a few tries over later runs, newest first.
  */
+/** Clears a story's picture so later runs look for another */
+function dropPicture(entry) {
+  Object.assign(entry.item, { image: "", imageAlt: "" })
+  delete entry.item.imageCredit
+  Object.assign(entry.article, { image: "", imageAlt: "" })
+  delete entry.imageOrigin
+  entry.pictureTries = 0
+}
+
+/**
+ * Library photos still linked from the library's own site (made before copies
+ * were saved): a photo that fits the story is saved on the site; one that
+ * doesn't (a cartoon, a logo, or nothing to do with the visual tag) is dropped
+ * so the story looks again. `save(url, id)` returns the site address.
+ */
+export async function localiseImages({
+  state,
+  siteUrl,
+  save,
+  limit = 20,
+  log = () => {}
+}) {
+  let done = 0
+  for (const entry of state.stories) {
+    if (done >= limit) break
+    const { item } = entry
+    const linked =
+      item.image &&
+      !item.image.startsWith(`${siteUrl}/`) &&
+      /^(Photo|Image): /.test(item.imageCredit ?? "")
+    if (!linked) continue
+    done++
+    const visual = tagsFromList(item.tags).visual ?? entry.imageQuery ?? ""
+    if (!fitsStory(visual, item.imageAlt)) {
+      log(`  picture didn't fit, looking again: ${item.id}`)
+      dropPicture(entry)
+      continue
+    }
+    try {
+      const origin = item.image
+      const image = await save(origin, item.id)
+      Object.assign(item, { image })
+      Object.assign(entry.article, { image })
+      entry.imageOrigin = origin
+      log(`  picture saved on the site: ${item.id}`)
+    } catch (error) {
+      log(
+        `  couldn't save picture, looking again: ${item.id} (${error.message})`
+      )
+      dropPicture(entry)
+    }
+  }
+  return done
+}
+
 export async function backfillImages({
   state,
   limit,
@@ -359,13 +416,14 @@ export async function backfillImages({
     entry.pictureTries = 0
   }
   // the same library picture on two stories: the older story looks again
+  // (saved copies differ by name, so compare the library's own address)
   const seen = new Set()
   const newestFirst = [...state.stories].sort((a, b) =>
     b.item.publishedAt.localeCompare(a.item.publishedAt)
   )
   for (const entry of newestFirst) {
-    const { image } = entry.item
-    if (!image) continue
+    const image = entry.imageOrigin ?? entry.item.image
+    if (!entry.item.image) continue
     if (seen.has(image)) {
       Object.assign(entry.item, { image: "", imageAlt: "" })
       delete entry.item.imageCredit
@@ -399,6 +457,7 @@ export async function backfillImages({
       imageCredit: found.imageCredit
     }
     if (found.imageSource === "ai") entry.aiKeyedV4 = true
+    if (found.imageOrigin) entry.imageOrigin = found.imageOrigin
     Object.assign(item, fields)
     Object.assign(article, { image: found.image, imageAlt: found.imageAlt })
     added++
@@ -466,7 +525,7 @@ export async function main(argv = process.argv.slice(2)) {
     const budget = { ai: config.aiImagesPerRun }
     // one picture per story: skip those already on another story
     const avoid = new Set(
-      state.stories.map((s) => s.item.image).filter(Boolean)
+      state.stories.map((s) => s.imageOrigin ?? s.item.image).filter(Boolean)
     )
     const picture = (story, candidate, page, id) =>
       findImage(story, candidate, page, {
@@ -511,6 +570,20 @@ export async function main(argv = process.argv.slice(2)) {
       log
     })
     if (tagged) log(`${tagged} older stories got tags`)
+    if (opts.publish && config.feedRepoDir) {
+      await localiseImages({
+        state,
+        siteUrl: config.siteUrl,
+        log,
+        save: (url, id) =>
+          saveCopy(url, {
+            id,
+            repoDir: config.feedRepoDir,
+            siteUrl: config.siteUrl,
+            userAgent: `NewTabFeedBot/1.0 (+${config.siteUrl}/about.html)`
+          })
+      })
+    }
     const pictured = await backfillImages({
       state,
       limit: config.imageBackfillPerRun,

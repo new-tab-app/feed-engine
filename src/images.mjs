@@ -11,12 +11,19 @@
  * A source is tried when its "goodFor" topics or styles match the story's
  * topic or style tag (or when it lists none). Abstract, futuristic, data and
  * playful stories go to the AI illustration first; the rest try the photo
- * libraries first. Library searches use the story's visual tag. When nothing
- * fits, the story keeps its drawn cover. Library pictures are linked from
- * their own CDN with a credit line; AI pictures are saved into the site
- * (images/<id>.jpg) and credited as AI-made.
+ * libraries first. Library searches use the story's visual tag, and a photo is
+ * only taken when its own title, description or tags name what the story
+ * should show and it isn't a cartoon, logo, screenshot or the like
+ * (fitsStory); otherwise the next source is tried. When nothing fits, the
+ * story keeps its drawn cover.
+ *
+ * Every picture is served from the site: library photos are downloaded once
+ * and saved (images/<id>.<ext>, saveCopy) with their credit line, because
+ * Wikimedia rate-limits pictures linked from other sites; AI pictures are
+ * saved the same way (images/<id>.jpg) and credited as AI-made.
  */
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs"
+import { createHash } from "node:crypto"
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs"
 import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
 
@@ -79,6 +86,90 @@ export function sourcesFor(story, allowed = DEFAULT_IMAGE_SOURCES) {
 const FREE_LICENCE =
   /^(cc0|cc[- ]by(-sa)?( \d(\.\d)?)?|public domain|pd\b|pdm|attribution)/i
 const MAX_AI_BYTES = 600_000
+/** Library photos saved on the site: 1200 px wide copies are well under this */
+const MAX_PHOTO_BYTES = 1_500_000
+const PHOTO_EXT = {
+  "image/jpeg": "jpg",
+  "image/png": "png",
+  "image/webp": "webp"
+}
+/** Sources whose photos are saved on the site rather than linked */
+export const PHOTO_SOURCES = new Set([
+  "commons",
+  "openverse",
+  "nasa-library",
+  "pexels"
+])
+
+// ---------------------------------------------------------------------------
+// Does a library photo fit the story?
+// ---------------------------------------------------------------------------
+
+const STOP_WORDS = new Set(
+  "the a an and or of in on at to for with from by into over under near its their this that these those".split(
+    " "
+  )
+)
+
+/** Pictures that are rarely right for a news card, whatever their title says */
+export const UNFIT_PICTURE =
+  /\b(anime|manga|cartoons?|comics?|clip ?art|logos?|icons?|emblems?|coat of arms|flags? of|screenshots?|screen ?shots?|diagrams?|charts?|graphs?|maps? of|infographics?|memes?|mascots?|stamps?|signatures?|posters?|banners?|wordmarks?|editing wikipedia|wikipedia|wikimedia|portrait of|headshot)\b/i
+
+const words = (text) =>
+  String(text ?? "")
+    .toLowerCase()
+    .replace(/[_-]+/g, " ")
+    .match(/[a-z][a-z0-9]{2,}/g) ?? []
+
+const stem = (word) => word.replace(/(ies|es|s)$/, "")
+
+/**
+ * True when a photo's own words (title, description, tags) name at least half
+ * of what the story's picture should show (at least one word), and it isn't a
+ * cartoon, logo, screenshot or the like.
+ */
+export function fitsStory(query, text) {
+  if (UNFIT_PICTURE.test(String(text ?? "").replace(/[_-]+/g, " "))) {
+    return false
+  }
+  const wanted = [...new Set(words(query).filter((w) => !STOP_WORDS.has(w)))]
+  if (!wanted.length) return true
+  const have = new Set(words(text).map(stem))
+  const hits = wanted.filter((w) => have.has(stem(w))).length
+  return hits >= Math.max(1, Math.ceil(wanted.length / 2))
+}
+
+/**
+ * Downloads a library photo once and saves it into the site, so readers'
+ * browsers never ask the library for it (Wikimedia rate-limits linked
+ * pictures). Returns the site address, with a short version so a new picture
+ * under the same name isn't served from a stale cache.
+ */
+export async function saveCopy(
+  url,
+  { fetchImpl = fetch, id, repoDir, siteUrl, userAgent = "NewTabFeedBot/1.0" }
+) {
+  const res = await fetchImpl(url, {
+    headers: { "user-agent": userAgent },
+    signal: AbortSignal.timeout(30_000)
+  })
+  if (!res.ok) throw new Error(`${new URL(url).host} returned ${res.status}`)
+  const type = (res.headers.get("content-type") ?? "").split(";")[0].trim()
+  const ext = PHOTO_EXT[type]
+  if (!ext) throw new Error(`not a picture (${type || "no type"})`)
+  const bytes = Buffer.from(await res.arrayBuffer())
+  if (bytes.length > MAX_PHOTO_BYTES || bytes.length < 2_000) {
+    throw new Error(`photo of ${bytes.length} bytes`)
+  }
+  const dir = join(repoDir, "images")
+  mkdirSync(dir, { recursive: true })
+  for (const other of Object.values(PHOTO_EXT)) {
+    if (other !== ext) rmSync(join(dir, `${id}.${other}`), { force: true })
+  }
+  writeFileSync(join(dir, `${id}.${ext}`), bytes)
+  const version = createHash("sha1").update(bytes).digest("hex").slice(0, 8)
+  return `${siteUrl}/images/${id}.${ext}?v=${version}`
+}
 /** Pollinations' free tier allows one picture every 45 seconds */
 const AI_GAP_MS = 46_000
 let lastAi = 0
@@ -113,13 +204,14 @@ export async function fromCommons(
   query,
   { fetchImpl, userAgent, avoid = new Set() }
 ) {
+  // more results to choose from, since the ones that don't fit are skipped
   const params = new URLSearchParams({
     action: "query",
     format: "json",
     generator: "search",
     gsrnamespace: "6",
     gsrsearch: `${query} filetype:bitmap`,
-    gsrlimit: "8",
+    gsrlimit: "15",
     prop: "imageinfo",
     iiprop: "url|size|extmetadata",
     iiurlwidth: "1200",
@@ -145,6 +237,13 @@ export async function fromCommons(
     )
       continue
     if (info.width < 800 || info.width < info.height * 1.2) continue
+    const own = [
+      page.title.replace(/^File:|\.\w+$/g, ""),
+      plain(meta.ImageDescription?.value),
+      plain(meta.ObjectName?.value),
+      plain(meta.Categories?.value).replace(/\|/g, " ")
+    ].join(" ")
+    if (!fitsStory(query, own)) continue
     const artist = short(plain(meta.Artist?.value) || "Unknown author", 60)
     return {
       image: info.thumburl,
@@ -170,7 +269,7 @@ export async function fromOpenverse(
     aspect_ratio: "wide",
     size: "large",
     mature: "false",
-    page_size: "5"
+    page_size: "10"
   })
   const data = await getJson(
     fetchImpl,
@@ -178,7 +277,14 @@ export async function fromOpenverse(
     { "user-agent": userAgent }
   )
   const hit = (data?.results ?? []).find(
-    (r) => r.url && r.license && !avoid.has(r.url)
+    (r) =>
+      r.url &&
+      r.license &&
+      !avoid.has(r.url) &&
+      fitsStory(
+        query,
+        `${r.title ?? ""} ${(r.tags ?? []).map((t) => t.name).join(" ")}`
+      )
   )
   if (!hit) return null
   const licence =
@@ -198,7 +304,7 @@ export async function fromNasaLibrary(
   const params = new URLSearchParams({
     q: query,
     media_type: "image",
-    page_size: "5"
+    page_size: "10"
   })
   const data = await getJson(
     fetchImpl,
@@ -213,6 +319,7 @@ export async function fromNasaLibrary(
       links.find((h) => /~medium\.jpe?g$/i.test(h)) ??
       links.find((h) => /~small\.jpe?g$/i.test(h))
     if (!info || !href || avoid.has(href)) continue
+    if (!fitsStory(query, `${info.title} ${plain(info.description)}`)) continue
     const credit = info.secondary_creator || info.center || "NASA"
     return {
       image: href,
@@ -236,7 +343,10 @@ export async function fromPexels(query, { fetchImpl, env, avoid = new Set() }) {
     `https://api.pexels.com/v1/search?${params}`,
     { authorization: env.PEXELS_API_KEY }
   )
-  const hit = data?.photos?.find((p) => !avoid.has(p.src?.large2x))
+  // Pexels' own search is curated; its alt text is checked when there is one
+  const hit = data?.photos?.find(
+    (p) => !avoid.has(p.src?.large2x) && (!p.alt || fitsStory(query, p.alt))
+  )
   if (!hit?.src?.large2x) return null
   return {
     image: hit.src.large2x,
@@ -371,8 +481,17 @@ export async function findImage(
         }[source]
         found = finder ? await finder(query, ctx) : null
       }
+      if (found && PHOTO_SOURCES.has(source) && repoDir) {
+        // keep the library's address to spot the same photo on two stories
+        const origin = found.image
+        found = {
+          ...found,
+          image: await saveCopy(origin, ctx),
+          imageOrigin: origin
+        }
+      }
       if (found) {
-        avoid.add(found.image)
+        avoid.add(found.imageOrigin ?? found.image)
         return { ...found, imageSource: source }
       }
     } catch (error) {
