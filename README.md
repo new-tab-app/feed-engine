@@ -45,23 +45,24 @@ With the Claude API instead (at most 120 summaries a day, roughly 4,000 tokens i
 
 ## Settings (`config/cloud.json`)
 
-| Setting                              | Default                      | What it does                                                                                                                                                                                                                                               |
-| ------------------------------------ | ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `summariser`                         | `"auto"`                     | `"auto"`: Gemini if `GEMINI_API_KEY` is set, else the Claude API if `ANTHROPIC_API_KEY` is set, else excerpts. `"gemini"`, `"api"`: only that one. `"claude"`: the Claude CLI (running at home). `"none"`: the sites' own descriptions, marked as excerpts |
-| `geminiModel`                        | `"gemini-flash-lite-latest"` | Overridden by the `FEED_GEMINI_MODEL` variable                                                                                                                                                                                                             |
-| `model`                              | `"claude-haiku-5-5"`         | The Claude model. Overridden by the `FEED_MODEL` variable                                                                                                                                                                                                  |
-| `maxWritesPerRun`, `maxWritesPerDay` | `15`, `120`                  | Summaries per run and per day                                                                                                                                                                                                                              |
-| `perSource`                          | `3`                          | At most this many picks from one site per run                                                                                                                                                                                                              |
-| `retagPerRun`, `gradePerRun`         | `10`, `15`                   | Older stories tagged and graded per run                                                                                                                                                                                                                    |
-| `longReadsPerRun`, `longReadsPerDay` | `2`, `12`                    | Long reads per run and per day (see below)                                                                                                                                                                                                                 |
-| `longReadModel`                      | `"gemini-flash-latest"`      | Gemini model for long reads; stronger and slower than the everyday one                                                                                                                                                                                     |
-| `feedRepoDir`                        | `"site"`                     | Where the gh-pages checkout is                                                                                                                                                                                                                             |
-| `push`                               | `true`                       | `false` commits but doesn't push                                                                                                                                                                                                                           |
-| `socialTopDaily`, `socialTopWeekly`  | `5`, `10`                    | Size of the social drafts                                                                                                                                                                                                                                  |
+| Setting                              | Default                          | What it does                                                                                                                                                                                                                                               |
+| ------------------------------------ | -------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `summariser`                         | `"auto"`                         | `"auto"`: Gemini if `GEMINI_API_KEY` is set, else the Claude API if `ANTHROPIC_API_KEY` is set, else excerpts. `"gemini"`, `"api"`: only that one. `"claude"`: the Claude CLI (running at home). `"none"`: the sites' own descriptions, marked as excerpts |
+| `geminiModel`                        | `"gemini-flash-lite-latest"`     | Overridden by the `FEED_GEMINI_MODEL` variable                                                                                                                                                                                                             |
+| `model`                              | `"claude-haiku-5-5"`             | The Claude model. Overridden by the `FEED_MODEL` variable                                                                                                                                                                                                  |
+| `maxWritesPerRun`, `maxWritesPerDay` | `15`, `120`                      | Summaries per run and per day                                                                                                                                                                                                                              |
+| `perSource`                          | `3`                              | At most this many picks from one site per run                                                                                                                                                                                                              |
+| `retagPerRun`, `gradePerRun`         | `10`, `15`                       | Older stories tagged and graded per run                                                                                                                                                                                                                    |
+| `longReadsPerRun`, `longReadsPerDay` | `2`, `12`                        | Long reads per run and per day (see below)                                                                                                                                                                                                                 |
+| `longReadModel`                      | `"gemini-flash-latest"`          | Gemini model for long reads; stronger and slower than the everyday one                                                                                                                                                                                     |
+| `feedRepoDir`                        | `"site"`                         | Where the gh-pages checkout is                                                                                                                                                                                                                             |
+| `push`                               | `true`                           | `false` commits but doesn't push                                                                                                                                                                                                                           |
+| `socialTopDaily`, `socialTopWeekly`  | `5`, `10`                        | Size of the social drafts                                                                                                                                                                                                                                  |
+| `requireApproval`                    | `false` (`true` in `cloud.json`) | New stories wait for your approval before they go on the site or into a carousel. See "Approving stories"                                                                                                                                                  |
 
 ## What it fetches, skips and keeps
 
-- **Sources:** `src/sources.json` lists 81 story feeds, each with a tier (A–C), a schedule (hourly, daily or weekly) and topics. Hacker News is used only as a signal: stories it ranks highly score higher. 21 broad news feeds (BBC, The Guardian, NPR, CNBC, Engadget and others, `"role": "coverage"`) are read hourly but never become stories: they are second sources for long reads.
+- **Sources:** `src/sources.json` lists 103 story feeds, each with a tier (A–C), a schedule (hourly, daily or weekly) and topics. Hacker News is used only as a signal: stories it ranks highly score higher. 21 broad news feeds (BBC, The Guardian, NPR, CNBC, Engadget and others, `"role": "coverage"`) are read hourly but never become stories: they are second sources for long reads.
 - **Politeness:** it identifies itself as `NewTabFeedBot`, follows robots.txt, and waits 2 seconds between requests to the same site. It uses ETag and Last-Modified, caps pages at 2 MB, and backs off from failing sites. robots.txt rules are read with `*` and `$` wildcards (RFC 9309). Each source's last error is kept in `state.json` (`sources.<id>.lastError`). Sites that refuse the engine outright are replaced rather than worked around: Pitchfork, GamesIndustry.biz and Eurogamer answer 403 to it, so Stereogum, Kotaku and PC Gamer take their place.
 - **Skipped:** deals, sponsored posts, job ads, webinars, podcasts, round-ups, press releases, anything older than 3 days, and paywalled pages with too little text.
 - **One story per event**, checked three times:
@@ -70,10 +71,12 @@ With the Claude API instead (at most 120 summaries a day, roughly 4,000 tokens i
   3. After the summary, and again before every publish, stories are compared by headline, summary opening and named organisation. Rare words (names, products, places) count far more than common ones (`likeness` in `src/filter.mjs`). Two stories within 72 hours count as the same event at a weighted likeness of 0.5, or 0.35 when most of the shorter story's rare words recur. The better one stays: a higher grade, a real summary, a stronger source, then the newer.
 - **Quality bar** (`src/quality.mjs`): the model grades every story from 1 to 5 for a general but curious reader. News needs 3, and research papers need 4. Gossip, rumours, routine price changes and small app updates get 2 and aren't published. The story body must be at least 100 words. Stories published before grading are graded 15 a run (`gradePerRun`), and weak ones are removed. Excerpts (when the summary quota runs out) are kept back until they have a real summary, unless there's no summariser at all.
 - **Ranked:** by source tier, freshness, coverage, Hacker News points and substance.
+- **Balanced by channel:** each run takes its picks in turns across the channels in `config/channels.json` (Tech, Science, Space, Environment, Startups, Finance, Art, Movies & TV, Music, Games, India), so one busy channel can't take every slot. A channel takes stories by topic, or by region (India: the story's `region` tag, or its source's `region`).
 - **Summaries:**
   - The article text is untrusted, so the model gets no tools, and the text is fenced off in the prompt.
   - The reply must be JSON of the right shape with known topics.
   - **Every number in it must appear in the article**, or the story is dropped.
+  - **Headlines** are written to make people curious, but must stay true to the article. A headline with bait phrases ("you won't believe", "shocking"), an exclamation mark, emoji or shouting is replaced by the original one (`isBaitTitle`).
 - **Pictures:** only NASA's, credited, and only when they come with a description. Everything else gets a cover the extension draws.
 - **Kept:** 7 days of stories, and 4 days of every report's title, address and opening line (`state.reports`, for long reads). Article text is never stored.
 
@@ -126,6 +129,35 @@ Every run also publishes `lab.html`, which shows the live feed in six layouts (m
 ## Social drafts
 
 On gh-pages, `state/social/<date>-daily-top-5.md` is written once a day, once there are enough stories. `…-weekly-top-10.md` is written once a week. Each holds an opening post listing the stories, then one post per story sized for X, Bluesky and LinkedIn, each linking to its page on the site. Read them before posting.
+
+## Instagram and Facebook carousels
+
+Twice a day (`.github/workflows/social.yml`, 02:47 and 12:47 UTC) the engine makes a ready-to-post carousel for every channel in `config/channels.json` that has enough new stories. Nothing is posted for you: open **`<site>/social/`**, download the slides in order, copy the caption and post.
+
+- **Which stories:** at least 5 and at most 8 approved stories from the channel's last 2 days that it hasn't used before, best first. At most 2 research papers, placed after the news. No 5, no carousel.
+- **Design ("One Word"):** 1080×1350 JPEGs (Instagram's 4:5 portrait), drawn by a headless Chromium. The cover reads "today, in N words." with the list of words. Each story slide is a full photo with one giant italic word, a short line under it and "Story in bio. →"; the closing slide sends people to the link in the bio. Emoji are used in the captions only, never on the slides.
+- **Words:** the summariser writes each story's `social.word` (one lowercase, curious word) and `social.line` (at most 60 characters). Both go through the clickbait check, and any number in the line must appear in the article. Older stories without them use their topic and shortened title.
+- **Photos:**
+  - The summariser names the best-known public figure or famous place in the story (`social.photo`), never a private person, and nothing for films, shows, products and companies.
+  - `src/slidephoto.mjs` looks that name up on Wikimedia Commons. It takes only CC0, public-domain, CC BY and CC BY-SA photos, at least 700 px on the long side, with every word of the name in the file's title (or filed under a Commons category that is exactly the name). It skips photos with a watermark: files Commons files under "Images with watermarks", any whose title or description mentions one, and sources that usually add a logo (Bollywood Hungama). Portraits, bigger and newer photos score higher.
+  - The photo is downloaded once and drawn into the slide. Each slide carries a credit line ("Photo: author / Wikimedia Commons, licence, cropped"). The carousel's page lists every credit with its licence link; slides that use a CC BY-SA photo are shared under the same licence.
+  - Without a Commons photo, the story's own picture is used only when it is an AI illustration, NASA's, public domain or CC0. Otherwise the slide has no photo: the channel's bright colour, with the word as large as the width allows.
+  - Photos are never taken from social media or news sites.
+- **Captions:** `caption-instagram.txt` opens with the channel's emoji and "today in <channel>, in N words", lists each word with its headline, points to the link in the bio (Instagram doesn't make caption links clickable) and links the credits page. `caption-facebook.txt` links to the carousel's own page. Both end with up to 8 hashtags.
+- **Link in bio:** put `<site>/social/links.html` in the Instagram bio. It always lists the stories of each channel's newest carousel.
+- **Kept:** carousels for 14 days. `state.social.posted` remembers which stories each channel used.
+
+`npm run social` runs it at home, with the same settings as the feed.
+
+## Approving stories
+
+With `requireApproval` on, every new story is saved as waiting. Until you approve it, it is left out of the site's pages, `index.html`, `rss.xml` and the carousels. The New Tab extension's `feed.json` carries no ads and still gets every story.
+
+1. Open **`<site>/review.html`** (not indexed by search engines). It lists the waiting stories, newest first, with their summary, source, channels, a link to the original and the slide's word and line.
+2. Tick the good ones (or **Tick all**) and copy the ids from the box at the bottom.
+3. On GitHub: **Actions → Approve stories → Run workflow**. Paste the ids into **Approve** (or type `all`), and any you want dropped for good into **Reject**.
+
+The workflow (`.github/workflows/approve.yml`, `node src/review.mjs`) saves your decisions and publishes the site again. Carousels are made at 02:47 and 12:47 UTC (08:17 and 18:17 in India), so approve before then, or run **Social posts** by hand afterwards.
 
 ## Developing
 

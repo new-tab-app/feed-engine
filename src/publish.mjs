@@ -141,9 +141,18 @@ function replaceDir(dir) {
   mkdirSync(dir, { recursive: true })
 }
 
-/** Writes everything into the clone; old story files are removed */
-/** @param {string} repoDir @param {{ index: any, articles: any }} feed @param {{ siteUrl: string, repoUrl?: string }} opts */
-export function writeSite(repoDir, { index, articles }, { siteUrl, repoUrl }) {
+/**
+ * Writes everything into the clone; old story files are removed. Stories in
+ * `hidden` (waiting for approval, or rejected) stay in the extension's feed
+ * but get no page, and are left off the front page and the RSS feed.
+ */
+/** @param {string} repoDir @param {{ index: any, articles: any }} feed @param {{ siteUrl: string, repoUrl?: string, hidden?: Set<string> }} opts */
+export function writeSite(
+  repoDir,
+  { index, articles },
+  { siteUrl, repoUrl, hidden = new Set() }
+) {
+  const onSite = index.items.filter((item) => !hidden.has(item.id))
   replaceDir(join(repoDir, "articles"))
   replaceDir(join(repoDir, "stories"))
   writeFileSync(join(repoDir, "feed.json"), JSON.stringify(index))
@@ -153,7 +162,7 @@ export function writeSite(repoDir, { index, articles }, { siteUrl, repoUrl }) {
       JSON.stringify(article)
     )
   }
-  for (const item of index.items) {
+  for (const item of onSite) {
     const article = articles[item.id]
     if (article) {
       writeFileSync(
@@ -162,10 +171,7 @@ export function writeSite(repoDir, { index, articles }, { siteUrl, repoUrl }) {
       )
     }
   }
-  writeFileSync(
-    join(repoDir, "index.html"),
-    renderIndex(index.items, { siteUrl })
-  )
+  writeFileSync(join(repoDir, "index.html"), renderIndex(onSite, { siteUrl }))
   writeFileSync(join(repoDir, "about.html"), renderAbout({ siteUrl, repoUrl }))
   for (const slug of LEGAL_PAGES) {
     const md = readFileSync(join(LEGAL_DIR, `${slug}.md`), "utf8")
@@ -175,7 +181,7 @@ export function writeSite(repoDir, { index, articles }, { siteUrl, repoUrl }) {
     )
   }
   writeFileSync(join(repoDir, "lab.html"), renderLab())
-  writeFileSync(join(repoDir, "rss.xml"), renderRss(index.items, { siteUrl }))
+  writeFileSync(join(repoDir, "rss.xml"), renderRss(onSite, { siteUrl }))
   // Pictures are saved here (<id>.<ext>); drop those whose story has left the
   // feed or no longer uses that file
   const imageDir = join(repoDir, "images")

@@ -73,7 +73,7 @@ Reply with ONE JSON object and nothing else:
   "keep": true|false,            // false if it is an advert, a job post, an event listing, a thin teaser, gossip, a rumour or not news
   "reason": "why, in a few words",
   "quality": 1-5,                // see the grading scale below
-  "title": "plain, specific headline, max 90 characters, no clickbait",
+  "title": "a headline that makes people curious to read on, max 90 characters (rules below)",
   "summary": "one or two sentences, max 260 characters",
   "body": "a one-paragraph hook, then 2–3 short paragraphs; 150–300 words; plain Markdown, no headings",
   "whyItMatters": "one sentence on who this affects and how",
@@ -82,7 +82,12 @@ Reply with ONE JSON object and nothing else:
   "topics": 1 or 2 of ${JSON.stringify(topics)},
   "chart": optional {"title": "...", "bars": [{"label": "...", "value": number}]} only when the article gives 2–6 comparable numbers,
   "tags": ${tagsPrompt()},
-  "cover": {"motif": one of ${JSON.stringify(MOTIFS)}, "word": "ONE word, max 16 letters, that names the subject"}
+  "cover": {"motif": one of ${JSON.stringify(MOTIFS)}, "word": "ONE word, max 16 letters, that names the subject"},
+  "social": {
+    "word": "ONE lowercase word, max 16 letters, that makes people curious and is true to the story, e.g. outshines, finally, sold",
+    "line": "max 60 characters: who and what, plain, e.g. Shraddha, ahead of Salman",
+    "photo": "the full name of the best-known public figure in the story (actor, singer, athlete, leader, founder) or a famous public place, to search a photo for; null for films, shows, products and companies; never a private person"
+  }
 }
 
 ${QUALITY_RUBRIC}
@@ -92,6 +97,13 @@ Rules:
 - Write in your own words; never copy more than 8 words in a row.
 - British spelling, short sentences, no hype words (revolutionary, game-changing, etc.).
 
+Headline rules:
+- Make the reader want to know more: lead with the most surprising, human or vivid detail, use a strong verb, and leave one thing for the story to answer.
+- Name the subject, so it is clear what the story is about.
+- It must be true to the article: never promise something the story does not deliver, and never exaggerate.
+- No "you won't believe", "shocking", "this one trick", no ALL CAPS, no emoji, no exclamation marks, and no question the article answers with "no".
+- Don't copy the original title.
+
 ARTICLE
 Source: ${article.source}
 Title: ${article.title}
@@ -99,6 +111,43 @@ Published: ${article.publishedAt}
 <<<
 ${article.text || article.description}
 >>>`
+}
+
+/** Phrases that make a headline bait instead of a hook */
+const BAIT =
+  /you won'?t believe|shocking|mind[- ]?blowing|this one (simple )?trick|will blow your mind|what happens next|jaw[- ]?dropping|!|\p{Extended_Pictographic}/iu
+
+/**
+ * Whether a headline breaks the rules in the prompt: bait phrases, an
+ * exclamation mark, emoji, or shouting (three or more all-caps words).
+ */
+export function isBaitTitle(title) {
+  const text = String(title)
+  if (BAIT.test(text)) return true
+  const shouted = text.match(/\b[A-Z]{4,}\b/g) ?? []
+  return shouted.length >= 3
+}
+
+const SOCIAL_WORD = /^[\p{Ll}\p{N}'’-]{2,16}$/u
+
+/**
+ * The words for the social slides, cleaned: a single lowercase word, a short
+ * line and what to search a photo for. Bad parts are dropped, never the story.
+ */
+export function normaliseSocial(raw) {
+  const out = {}
+  if (!raw || typeof raw !== "object") return out
+  const word =
+    typeof raw.word === "string"
+      ? raw.word.trim().toLowerCase().replace(/\.$/, "")
+      : ""
+  if (SOCIAL_WORD.test(word) && !isBaitTitle(word)) out.word = word
+  const line = typeof raw.line === "string" ? raw.line.trim() : ""
+  if (line && line.length <= 70 && !isBaitTitle(line)) out.line = line
+  const photo = typeof raw.photo === "string" ? raw.photo.trim() : ""
+  if (photo && photo.toLowerCase() !== "null" && photo.length <= 60)
+    out.photo = photo
+  return out
 }
 
 /** Numbers in a text, normalised: "1,200" → "1200", "3.5" stays */
@@ -116,6 +165,7 @@ export function inventedNumbers(story, sourceText) {
     story.summary,
     story.body,
     story.whyItMatters,
+    story.social?.line,
     ...(story.keyFacts ?? []),
     ...(story.chart?.bars ?? []).map((b) => String(b.value))
   ].join(" ")
@@ -144,6 +194,7 @@ export function checkStory(story, topics) {
   // tags are optional: bad ones are dropped, not an error. The visual tag is
   // also the picture search words.
   story.tags = normaliseTags(story.tags)
+  story.social = normaliseSocial(story.social)
   if (story.tags.visual) story.imageQuery = story.tags.visual
   else delete story.imageQuery
   // a near-miss kind ("research", "tutorial") isn't worth losing the story over
@@ -273,6 +324,10 @@ export async function summarise(
   }
   const weak = qualityProblem(story)
   if (weak) return { story: null, skipped: weak }
+  // a headline that turned into bait falls back to the original one
+  if (isBaitTitle(story.title)) {
+    story.title = article.title
+  }
   const invented = inventedNumbers(
     story,
     `${article.title} ${article.description} ${article.text}`

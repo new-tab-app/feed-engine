@@ -13,11 +13,13 @@
     "build:hand-written": "node src/feed-build.mjs feed build/feed",
     "test": "vitest run",
     "format": "prettier --write \"src/**/*.{mjs,json}\" \"tests/**/*.mjs\" \"*.{json,md}\"",
-    "format:check": "prettier --check \"src/**/*.{mjs,json}\" \"tests/**/*.mjs\""
+    "format:check": "prettier --check \"src/**/*.{mjs,json}\" \"tests/**/*.mjs\"",
+    "social": "node src/social-run.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "1.17.0",
-    "marked": "15.0.12"
+    "marked": "15.0.12",
+    "playwright": "1.63.0"
   },
   "devDependencies": {
     "prettier": "3.2.4",

@@ -1,0 +1,57 @@
+# Approve (or reject) stories waiting on review.html. Approved stories go on
+# the site and into the social posts; rejected ones are dropped for good.
+name: Approve stories
+
+on:
+  workflow_dispatch:
+    inputs:
+      approve:
+        description: "Ids to approve, from review.html (or: all)"
+        required: false
+        default: ""
+      reject:
+        description: "Ids to reject"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+# the same group as the feed and social runs, so they never write the site at once
+concurrency:
+  group: feed
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check out the published site
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: site
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci --omit=dev --no-audit --no-fund
+
+      - name: Apply the decisions and republish
+        env:
+          # passed as variables, never pasted into the script
+          APPROVE: ${{ inputs.approve }}
+          REJECT: ${{ inputs.reject }}
+          FEED_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          FEED_REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+          NEWTAB_FEED_CONFIG: config/cloud.json
+          NEWTAB_FEED_HOME: ${{ github.workspace }}/site/state
+        run: |
+          git -C site config user.name "github-actions[bot]"
+          git -C site config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          node src/review.mjs

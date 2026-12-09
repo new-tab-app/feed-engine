@@ -730,6 +730,210 @@
     "role": "signal"
   },
   {
+    "id": "nprmusic",
+    "name": "NPR Music",
+    "url": "https://feeds.npr.org/1039/rss.xml",
+    "topics": ["music"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "ign",
+    "name": "IGN",
+    "url": "https://feeds.feedburner.com/ign/all",
+    "topics": ["games", "film"],
+    "tier": "B",
+    "cadence": "hourly",
+    "kind": "news"
+  },
+  {
+    "id": "mongabay",
+    "name": "Mongabay",
+    "url": "https://news.mongabay.com/feed/",
+    "topics": ["environment"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "insideclimate",
+    "name": "Inside Climate News",
+    "url": "https://insideclimatenews.org/feed/",
+    "topics": ["climate", "environment"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "e360",
+    "name": "Yale Environment 360",
+    "url": "https://e360.yale.edu/feed.xml",
+    "topics": ["environment", "climate"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "mag"
+  },
+  {
+    "id": "universetoday",
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/rss.xml",
+    "topics": ["space"],
+    "tier": "B",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "nasaspaceflight",
+    "name": "NASASpaceFlight",
+    "url": "https://www.nasaspaceflight.com/feed/",
+    "topics": ["space"],
+    "tier": "B",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "sifted",
+    "name": "Sifted",
+    "url": "https://sifted.eu/feed",
+    "topics": ["startups"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "inc42",
+    "name": "Inc42",
+    "url": "https://inc42.com/feed/",
+    "topics": ["startups"],
+    "tier": "B",
+    "cadence": "hourly",
+    "kind": "news",
+    "region": "india"
+  },
+  {
+    "id": "yourstory",
+    "name": "YourStory",
+    "url": "https://yourstory.com/feed",
+    "topics": ["startups"],
+    "tier": "B",
+    "cadence": "hourly",
+    "kind": "news",
+    "region": "india"
+  },
+  {
+    "id": "cnbc",
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
+    "topics": ["finance"],
+    "tier": "A",
+    "cadence": "hourly",
+    "kind": "news"
+  },
+  {
+    "id": "marketwatch",
+    "name": "MarketWatch",
+    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+    "topics": ["finance"],
+    "tier": "A",
+    "cadence": "hourly",
+    "kind": "news"
+  },
+  {
+    "id": "investing",
+    "name": "Investing.com",
+    "url": "https://www.investing.com/rss/news.rss",
+    "topics": ["finance"],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news"
+  },
+  {
+    "id": "artnet",
+    "name": "Artnet News",
+    "url": "https://news.artnet.com/feed",
+    "topics": ["art"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "colossal",
+    "name": "Colossal",
+    "url": "https://www.thisiscolossal.com/feed/",
+    "topics": ["art", "design"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "mag"
+  },
+  {
+    "id": "artnewspaper",
+    "name": "The Art Newspaper",
+    "url": "https://www.theartnewspaper.com/rss.xml",
+    "topics": ["art"],
+    "tier": "A",
+    "cadence": "daily",
+    "kind": "news"
+  },
+  {
+    "id": "creativeboom",
+    "name": "Creative Boom",
+    "url": "https://www.creativeboom.com/feed/",
+    "topics": ["art", "design"],
+    "tier": "B",
+    "cadence": "daily",
+    "kind": "mag"
+  },
+  {
+    "id": "designboom",
+    "name": "designboom",
+    "url": "https://www.designboom.com/feed/",
+    "topics": ["design", "art"],
+    "tier": "B",
+    "cadence": "daily",
+    "kind": "mag"
+  },
+  {
+    "id": "pinkvilla",
+    "name": "Pinkvilla",
+    "url": "https://www.pinkvilla.com/rss.xml",
+    "topics": ["film"],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "region": "india"
+  },
+  {
+    "id": "koimoi",
+    "name": "Koimoi",
+    "url": "https://www.koimoi.com/feed/",
+    "topics": ["film"],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "region": "india"
+  },
+  {
+    "id": "ndtv",
+    "name": "NDTV",
+    "url": "https://feeds.feedburner.com/ndtvnews-india-news",
+    "topics": ["policy"],
+    "tier": "B",
+    "cadence": "hourly",
+    "kind": "news",
+    "region": "india"
+  },
+  {
+    "id": "betterindia",
+    "name": "The Better India",
+    "url": "https://thebetterindia.com/rss",
+    "topics": ["environment", "startups"],
+    "tier": "B",
+    "cadence": "daily",
+    "kind": "news",
+    "region": "india"
+  },
+  {
     "id": "cov-bbc-tech",
     "name": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",

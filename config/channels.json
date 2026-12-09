@@ -1,0 +1,13 @@
+[
+  { "id": "tech", "name": "Tech", "topics": ["ai", "engineering", "web", "security", "hardware", "productivity"] },
+  { "id": "science", "name": "Science", "topics": ["science", "research", "health"] },
+  { "id": "space", "name": "Space", "topics": ["space"] },
+  { "id": "environment", "name": "Environment", "topics": ["environment", "climate"] },
+  { "id": "startups", "name": "Startups", "topics": ["startups"] },
+  { "id": "finance", "name": "Finance", "topics": ["finance", "business"] },
+  { "id": "art", "name": "Art", "topics": ["art", "design"] },
+  { "id": "movies", "name": "Movies & TV", "topics": ["film"] },
+  { "id": "music", "name": "Music", "topics": ["music"] },
+  { "id": "games", "name": "Games", "topics": ["games"] },
+  { "id": "india", "name": "India", "region": "india" }
+]
