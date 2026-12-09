@@ -666,11 +666,11 @@
     "kind": "news"
   },
   {
-    "id": "pitchfork",
-    "name": "Pitchfork",
-    "url": "https://pitchfork.com/feed/feed-news/rss",
+    "id": "stereogum",
+    "name": "Stereogum",
+    "url": "https://www.stereogum.com/feed/",
     "topics": ["music"],
-    "tier": "A",
+    "tier": "B",
     "cadence": "daily",
     "kind": "mag"
   },
@@ -693,18 +693,18 @@
     "kind": "news"
   },
   {
-    "id": "gamesindustry",
-    "name": "GamesIndustry.biz",
-    "url": "https://www.gamesindustry.biz/feed",
-    "topics": ["games", "business"],
-    "tier": "A",
+    "id": "kotaku",
+    "name": "Kotaku",
+    "url": "https://kotaku.com/rss",
+    "topics": ["games"],
+    "tier": "B",
     "cadence": "daily",
     "kind": "news"
   },
   {
-    "id": "eurogamer",
-    "name": "Eurogamer",
-    "url": "https://www.eurogamer.net/feed",
+    "id": "pcgamer",
+    "name": "PC Gamer",
+    "url": "https://www.pcgamer.com/rss/",
     "topics": ["games"],
     "tier": "B",
     "cadence": "daily",
@@ -730,15 +730,6 @@
     "role": "signal"
   },
   {
-    "id": "stereogum",
-    "name": "Stereogum",
-    "url": "https://stereogum.com/feed",
-    "topics": ["music"],
-    "tier": "B",
-    "cadence": "daily",
-    "kind": "mag"
-  },
-  {
     "id": "nprmusic",
     "name": "NPR Music",
     "url": "https://feeds.npr.org/1039/rss.xml",
@@ -754,15 +745,6 @@
     "topics": ["games", "film"],
     "tier": "B",
     "cadence": "hourly",
-    "kind": "news"
-  },
-  {
-    "id": "kotaku",
-    "name": "Kotaku",
-    "url": "https://kotaku.com/feed",
-    "topics": ["games"],
-    "tier": "B",
-    "cadence": "daily",
     "kind": "news"
   },
   {
@@ -950,5 +932,215 @@
     "cadence": "daily",
     "kind": "news",
     "region": "india"
+  },
+  {
+    "id": "cov-bbc-tech",
+    "name": "BBC News",
+    "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-bbc-uk",
+    "name": "BBC News",
+    "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-bbc-world",
+    "name": "BBC News",
+    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-bbc-business",
+    "name": "BBC News",
+    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-bbc-science",
+    "name": "BBC News",
+    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-guardian-tech",
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/uk/technology/rss",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-guardian-world",
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/world/rss",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-guardian-science",
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/science/rss",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-npr-tech",
+    "name": "NPR",
+    "url": "https://feeds.npr.org/1019/rss.xml",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-cnbc-tech",
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-engadget",
+    "name": "Engadget",
+    "url": "https://www.engadget.com/rss.xml",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-geekwire",
+    "name": "GeekWire",
+    "url": "https://www.geekwire.com/feed/",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-siliconangle",
+    "name": "SiliconANGLE",
+    "url": "https://siliconangle.com/feed/",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-securityweek",
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/feed/",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-tomshardware",
+    "name": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/feeds/all",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-space",
+    "name": "Space.com",
+    "url": "https://www.space.com/feeds/all",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-physorg",
+    "name": "Phys.org",
+    "url": "https://phys.org/rss-feed/",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-9to5google",
+    "name": "9to5Google",
+    "url": "https://9to5google.com/feed/",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-wired",
+    "name": "Wired",
+    "url": "https://www.wired.com/feed/rss",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-zdnet",
+    "name": "ZDNET",
+    "url": "https://www.zdnet.com/news/rss.xml",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
+  },
+  {
+    "id": "cov-newscientist",
+    "name": "New Scientist",
+    "url": "https://www.newscientist.com/feed/home/",
+    "topics": [],
+    "tier": "C",
+    "cadence": "hourly",
+    "kind": "news",
+    "role": "coverage"
   }
 ]

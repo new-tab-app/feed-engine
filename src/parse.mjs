@@ -130,7 +130,9 @@ export function parseFeed(xml) {
       author: htmlToText(tag(block, ["dc:creator", "author"]))
         .replace(/\s*\S+@\S+\s*/g, " ")
         .trim(),
-      categories: allTags(block, "category")
+      categories: allTags(block, "category"),
+      // the licence, where the feed gives one (arXiv: a Creative Commons address)
+      rights: htmlToText(tag(block, ["dc:rights"]))
     }))
     .filter((e) => e.title && /^https?:\/\//.test(e.url))
 }

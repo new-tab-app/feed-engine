@@ -34,7 +34,7 @@ import {
   toFeedEntry,
   writeSite
 } from "../src/publish.mjs"
-import { parseArgs } from "../src/run.mjs"
+import { parseArgs, resetOldFailures } from "../src/run.mjs"
 import { esc, markdownToHtml, renderRss, renderStory } from "../src/site.mjs"
 import { digest, postsFor, topStories, writeDrafts } from "../src/social.mjs"
 import {
@@ -72,7 +72,7 @@ const STORY = {
   keep: true,
   title: "Webb sees ice on a distant world",
   summary: "The telescope found ice 40 light years away.",
-  body: "Hook paragraph.\n\nMore detail about the 40 light years.",
+  body: `Hook paragraph.\n\nMore detail about the 40 light years. ${"Plain words. ".repeat(60)}`,
   whyItMatters: "It helps find habitable planets.",
   keyFacts: ["40 light years away"],
   kind: "news",
@@ -601,5 +601,44 @@ describe("run", () => {
       limit: 3,
       sources: ["a", "b"]
     })
+  })
+})
+
+describe("robots.txt wildcards", () => {
+  it("reads * and $ as patterns, not as the end of the rule", () => {
+    const rules = parseRobots(
+      [
+        "User-agent: *",
+        "Disallow: /wp-admin/",
+        "Allow: /wp-admin/admin-ajax.php",
+        "Disallow: /*?customize_changeset_uuid=*",
+        "Disallow: *s=",
+        "Disallow: */1000$",
+        "User-agent: anthropic-ai",
+        "Disallow: /"
+      ].join("\n")
+    )
+    expect(robotsAllows(rules, "/feed/")).toBe(true)
+    expect(robotsAllows(rules, "/?s=robots")).toBe(false)
+    expect(robotsAllows(rules, "/a?customize_changeset_uuid=1")).toBe(false)
+    expect(robotsAllows(rules, "/a/1000")).toBe(false)
+    expect(robotsAllows(rules, "/a/1000/next")).toBe(true)
+    expect(robotsAllows(rules, "/wp-admin/x")).toBe(false)
+    expect(robotsAllows(rules, "/wp-admin/admin-ajax.php")).toBe(true)
+  })
+
+  it("clears failure counts left by the old reader, once", () => {
+    const state = {
+      sources: {
+        a: { failures: 4, lastChecked: "2026-12-08T00:00:00Z" },
+        b: { lastChecked: "2026-12-08T00:00:00Z" }
+      }
+    }
+    resetOldFailures(state)
+    expect(state.sources.a).toEqual({})
+    expect(state.sources.b.lastChecked).toBe("2026-12-08T00:00:00Z")
+    state.sources.a.failures = 2
+    resetOldFailures(state)
+    expect(state.sources.a.failures).toBe(2)
   })
 })

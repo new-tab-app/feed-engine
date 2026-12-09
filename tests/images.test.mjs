@@ -11,9 +11,11 @@ import {
   findImage,
   fromCommons,
   fromOpenverse,
-  fromPexels
+  fitsStory,
+  fromPexels,
+  saveCopy
 } from "../src/images.mjs"
-import { backfillImages } from "../src/run.mjs"
+import { backfillImages, localiseImages } from "../src/run.mjs"
 
 const json = (body) => ({ ok: true, status: 200, json: async () => body })
 const commonsPage = (title, licence, w = 1600, h = 900, index = 1) => ({
@@ -380,5 +382,156 @@ describe("one picture per story", () => {
     })
     expect(state.stories[1].item.image).toBe("https://u/A")
     expect(state.stories[0].item.image).toBe("")
+  })
+})
+
+const photo = (type = "image/jpeg", size = 5000) => ({
+  ok: true,
+  status: 200,
+  headers: { get: (h) => (h.toLowerCase() === "content-type" ? type : null) },
+  arrayBuffer: async () => new Uint8Array(size).fill(7).buffer
+})
+
+describe("pictures that fit the story", () => {
+  it("rejects cartoons, logos and Wikipedia pictures, and off-topic photos", () => {
+    expect(fitsStory("people editing", "An anime girl editing Wikipedia")).toBe(
+      false
+    )
+    expect(fitsStory("company", "Acme logo on white")).toBe(false)
+    expect(fitsStory("server racks", "Rack of servers in a data centre")).toBe(
+      true
+    )
+    expect(fitsStory("solar panels on a roof", "Solar panel array")).toBe(true)
+    expect(fitsStory("robot arm", "A disco ball in a club")).toBe(false)
+  })
+
+  it("skips Commons files that don't fit and takes the next one", async () => {
+    const off = commonsPage("File:Anime.jpg", "CC0", 1600, 900, 1)
+    off.imageinfo[0].extmetadata.ImageDescription.value =
+      "An anime girl editing Wikipedia"
+    const fetchImpl = async () =>
+      json({
+        query: {
+          pages: {
+            1: off,
+            2: commonsPage("File:Arm.jpg", "CC BY 4.0", 1600, 900, 2)
+          }
+        }
+      })
+    const found = await fromCommons("robot arm", { fetchImpl, userAgent: "B" })
+    expect(found.image).toContain("File:Arm.jpg")
+  })
+})
+
+describe("saved copies of library photos", () => {
+  it("saves the photo on the site with a versioned address", async () => {
+    const repoDir = mkdtempSync(join(tmpdir(), "feed-"))
+    const seen = []
+    const url = await saveCopy("https://upload.wikimedia.org/a.png", {
+      fetchImpl: async (u, init) => {
+        seen.push(init)
+        return photo("image/png")
+      },
+      id: "story-1",
+      repoDir,
+      siteUrl: "https://site.test",
+      userAgent: "Bot/1"
+    })
+    expect(url).toMatch(/^https:\/\/site\.test\/images\/story-1\.png\?v=\w{8}$/)
+    expect(existsSync(join(repoDir, "images", "story-1.png"))).toBe(true)
+    expect(seen[0].headers["user-agent"]).toBe("Bot/1")
+  })
+
+  it("refuses files that aren't pictures or are too big", async () => {
+    const ctx = {
+      id: "s",
+      repoDir: mkdtempSync(join(tmpdir(), "feed-")),
+      siteUrl: "https://site.test"
+    }
+    await expect(
+      saveCopy("https://x/a", {
+        ...ctx,
+        fetchImpl: async () => photo("text/html")
+      })
+    ).rejects.toThrow()
+    await expect(
+      saveCopy("https://x/a", {
+        ...ctx,
+        fetchImpl: async () => photo("image/jpeg", 3_000_000)
+      })
+    ).rejects.toThrow()
+  })
+
+  it("findImage serves the copy and remembers the library's address", async () => {
+    const repoDir = mkdtempSync(join(tmpdir(), "feed-"))
+    const avoid = new Set()
+    const fetchImpl = async (url) =>
+      String(url).includes("api.php")
+        ? json({
+            query: {
+              pages: { 1: commonsPage("File:Arm.jpg", "CC BY 4.0", 1600, 900) }
+            }
+          })
+        : photo()
+    const found = await findImage(
+      { title: "Robots", topics: ["science"], tags: { visual: "robot arm" } },
+      {},
+      null,
+      {
+        id: "robots",
+        fetchImpl,
+        sources: ["commons"],
+        repoDir,
+        siteUrl: "https://site.test",
+        avoid
+      }
+    )
+    expect(found.image).toMatch(/^https:\/\/site\.test\/images\/robots\.jpg/)
+    expect(found.imageOrigin).toContain("File:Arm.jpg")
+    expect(avoid.has(found.imageOrigin)).toBe(true)
+  })
+
+  it("moves linked photos onto the site and drops ones that don't fit", async () => {
+    const entry = (id, alt, visual) => ({
+      item: {
+        id,
+        image: `https://upload.wikimedia.org/${id}.jpg`,
+        imageAlt: alt,
+        imageCredit: "Photo: Ann / Wikimedia Commons, CC BY 4.0",
+        tags: [`visual:${visual}`]
+      },
+      article: { image: `https://upload.wikimedia.org/${id}.jpg` }
+    })
+    const state = {
+      stories: [
+        entry("fits", "Rack of servers", "server racks"),
+        entry("off", "An anime girl editing Wikipedia", "people editing"),
+        {
+          item: {
+            id: "ai",
+            image: "https://site.test/images/ai.jpg",
+            imageCredit: "AI-generated illustration"
+          },
+          article: {}
+        }
+      ]
+    }
+    const saved = []
+    const done = await localiseImages({
+      state,
+      siteUrl: "https://site.test",
+      save: async (url, id) => {
+        saved.push(url)
+        return `https://site.test/images/${id}.jpg?v=abcd1234`
+      }
+    })
+    expect(done).toBe(2)
+    expect(saved).toEqual(["https://upload.wikimedia.org/fits.jpg"])
+    const [fits, off] = state.stories
+    expect(fits.item.image).toBe("https://site.test/images/fits.jpg?v=abcd1234")
+    expect(fits.article.image).toBe(fits.item.image)
+    expect(fits.imageOrigin).toBe("https://upload.wikimedia.org/fits.jpg")
+    expect(off.item.image).toBe("")
+    expect(off.pictureTries).toBe(0)
   })
 })

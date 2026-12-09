@@ -2,6 +2,7 @@
 title: What a web address is made of
 summary: Scheme, host, path, query, fragment — reading a URL tells you where you're going before you click.
 topics: [web]
+tags: ["field:web basics", "audience:students", "tone:neutral", "timeliness:evergreen", "depth:quick", "visual:street signpost", "style:urban"]
 source: New Tab Notes
 author: New Tab
 publishedAt: 2026-12-02

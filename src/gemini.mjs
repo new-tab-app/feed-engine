@@ -50,7 +50,9 @@ export async function runGemini(
     model = GEMINI_DEFAULT_MODEL,
     apiKey = process.env.GEMINI_API_KEY,
     fetchImpl = fetch,
-    gapMs = GAP_MS
+    gapMs = GAP_MS,
+    maxOutputTokens = 4000,
+    timeoutMs = 120_000
   } = {}
 ) {
   const wait = lastCall + gapMs - Date.now()
@@ -69,11 +71,11 @@ export async function runGemini(
         contents: [{ role: "user", parts: [{ text: prompt }] }],
         generationConfig: {
           temperature: 0.3,
-          maxOutputTokens: 4000,
+          maxOutputTokens,
           responseMimeType: "application/json"
         }
       }),
-      signal: AbortSignal.timeout(120_000)
+      signal: AbortSignal.timeout(timeoutMs)
     }
   )
   if (res.status === 429) {

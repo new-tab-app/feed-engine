@@ -2,6 +2,7 @@
 title: Focus blocks that actually survive the week
 summary: Calendar blocks fail when they're vague or too long. Make them specific, shorter and protected.
 topics: [productivity]
+tags: ["field:time management", "audience:general", "tone:positive", "timeliness:evergreen", "depth:quick", "visual:hourglass on a desk", "style:human"]
 source: New Tab Notes
 author: New Tab
 publishedAt: 2026-12-01

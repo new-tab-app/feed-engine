@@ -2,6 +2,7 @@
 title: Why the sky is blue (and sunsets are red)
 summary: Sunlight contains every colour. Air scatters blue light far more than red — which explains both.
 topics: [science]
+tags: ["field:optics", "audience:general", "tone:positive", "timeliness:evergreen", "depth:quick", "visual:sunset sky over hills", "style:natural"]
 source: New Tab Notes
 author: New Tab
 publishedAt: 2026-11-29

@@ -182,10 +182,21 @@ export function writeSite(
   }
   writeFileSync(join(repoDir, "lab.html"), renderLab())
   writeFileSync(join(repoDir, "rss.xml"), renderRss(onSite, { siteUrl }))
-  // AI pictures are saved here; drop those whose story has left the feed
+  // Pictures are saved here (<id>.<ext>); drop those whose story has left the
+  // feed or no longer uses that file
   const imageDir = join(repoDir, "images")
   if (existsSync(imageDir)) {
-    const live = new Set(index.items.map((i) => `${i.id}.jpg`))
+    // a story's own picture, and the paper figures of its long read
+    const live = new Set(
+      [
+        ...index.items.map((i) => i.image),
+        ...Object.values(articles).flatMap((a) =>
+          (a.figures ?? []).map((f) => f.image)
+        )
+      ]
+        .map((url) => /\/images\/([^/?#]+)/.exec(url ?? "")?.[1])
+        .filter(Boolean)
+    )
     for (const file of readdirSync(imageDir)) {
       if (!live.has(file)) rmSync(join(imageDir, file))
     }

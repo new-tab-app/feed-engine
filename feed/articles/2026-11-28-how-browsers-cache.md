@@ -2,6 +2,7 @@
 title: How your browser decides what to download again
 summary: Caching is why sites feel faster the second time. What Cache-Control actually tells the browser.
 topics: [web]
+tags: ["field:web performance", "audience:developers", "tone:neutral", "timeliness:evergreen", "depth:standard", "visual:server rack", "style:industrial"]
 source: New Tab Notes
 author: New Tab
 publishedAt: 2026-11-28

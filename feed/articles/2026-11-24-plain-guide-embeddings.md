@@ -2,6 +2,7 @@
 title: A plain guide to embeddings
 summary: The idea behind recommendations and semantic search, explained with a map of words instead of maths.
 topics: [ai]
+tags: ["field:embeddings", "audience:general", "tone:neutral", "timeliness:evergreen", "depth:standard", "visual:map of glowing dots", "style:data"]
 source: New Tab Notes
 author: New Tab
 publishedAt: 2026-11-24

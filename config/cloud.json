@@ -10,5 +10,8 @@
   "socialTopDaily": 5,
   "socialTopWeekly": 10,
   "aiImagesPerRun": 6,
+  "longReadsPerRun": 2,
+  "longReadsPerDay": 12,
+  "longReadModel": "gemini-flash-latest",
   "requireApproval": true
 }

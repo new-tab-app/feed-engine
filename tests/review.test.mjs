@@ -147,7 +147,7 @@ describe("social words from the model", () => {
     const story = {
       title: "T",
       summary: "S",
-      body: "B",
+      body: "word ".repeat(120).trim(),
       kind: "news",
       topics: ["film"],
       cover: { motif: "arc" },
