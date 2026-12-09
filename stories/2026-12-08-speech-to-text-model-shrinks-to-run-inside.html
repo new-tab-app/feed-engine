@@ -45,6 +45,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
 <p>Developer Robert Wittams addressed this limitation by utilizing Opus 5.5 to port a transcription model to the ONNX format. By quantizing the model down to four bits, the overall file size dropped significantly to approximately 290 megabytes.</p>
 <p>This reduction enables the model to load and execute successfully within a web browser. A demonstration hosted on Hugging Face Spaces successfully performed real-time audio transcription directly inside Mobile Safari on an iPhone without sending data to external servers.</p>
 <p>Keeping transcription entirely on-device improves user privacy by eliminating the need to transmit audio recordings to cloud services. It also opens up new possibilities for lightweight, offline-capable web applications that rely on real-time voice input.</p>
+
 <div class="why"><strong>Why it matters.</strong> This allows web developers to run privacy-friendly speech recognition directly on user devices without cloud dependencies.</div>
 <h2>Key facts</h2><ul><li>The model was ported to ONNX and quantized to 4 bits.</li><li>File size was reduced to approximately 290 megabytes.</li><li>Real-time transcription was successfully tested in Mobile Safari on an iPhone.</li></ul>
 <p class="tags"><span>machine learning</span><span>hugging face</span><span>global</span><span>developers</span></p>

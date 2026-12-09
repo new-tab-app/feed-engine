@@ -45,6 +45,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
 <p>Kueue v0.21 addresses this gap with a new alpha feature called the CapacityBuffer admission check. Through the CapacityBuffer API supported by Karpenter, Kueue now requests capacity and waits to admit workloads until the autoscaler confirms that room is available.</p>
 <p>This mirrors the ProvisioningRequest feature previously available only for the standard Cluster Autoscaler. By holding admission until nodes are ready, distributed training jobs avoid wasting valuable accelerator time while waiting for lagging worker nodes to join the cluster.</p>
 <p>Using the new feature requires Kueue v0.21 or later with the CapacityBufferACC feature gate enabled, alongside Karpenter v1.14 or later with its own CapacityBuffer feature gate. Administrators configure a CapacityBufferConfig to specify target resources and timeout limits, linking it via an AdmissionCheck and a ClusterQueue.</p>
+
 <div class="why"><strong>Why it matters.</strong> This update helps platform engineers running AI and batch workloads on Kubernetes avoid wasted resources and idle accelerators during cluster scaling.</div>
 <h2>Key facts</h2><ul><li>Kueue v0.21 adds the CapacityBuffer admission check for Karpenter.</li><li>The feature prevents jobs from starting before nodes are ready.</li><li>It requires Kueue v0.21 and Karpenter v1.14 with alpha feature gates enabled.</li></ul>
 <p class="tags"><span>cloud native</span><span>kubernetes</span><span>global</span><span>developers</span></p>
