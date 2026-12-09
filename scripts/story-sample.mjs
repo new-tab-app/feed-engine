@@ -14,7 +14,7 @@ import { writeLongStory } from "../src/story.mjs"
 
 const [, , input, output] = process.argv
 const sample = JSON.parse(readFileSync(input, "utf8"))
-const model = process.env.STORY_MODEL || "gemini-flash-latest"
+const model = process.env.STORY_MODEL || "gemini-pro-latest"
 
 async function load(source) {
   const res = await fetch(source.url, {
@@ -34,8 +34,29 @@ const sources = (await Promise.all(sample.sources.map(load))).filter(
 const background = (
   await Promise.all((sample.background ?? []).map(load))
 ).filter((s) => s.text.length > 200)
-const run = (prompt) =>
-  runGemini(prompt, { model, maxOutputTokens: 16000, timeoutMs: 420_000 })
+const models = [model, "gemini-flash-latest", "gemini-flash-lite-latest"]
+const used = new Set()
+/** Overloaded (503) or slow replies are common on the free tier: wait, retry, then fall back */
+async function run(prompt) {
+  for (const name of [...new Set(models)]) {
+    for (let attempt = 1; attempt <= 3; attempt++) {
+      try {
+        const text = await runGemini(prompt, {
+          model: name,
+          maxOutputTokens: 16000,
+          timeoutMs: 420_000
+        })
+        used.add(name)
+        return text
+      } catch (error) {
+        console.log(`${name} attempt ${attempt}: ${error.message}`)
+        await new Promise((resolve) => setTimeout(resolve, attempt * 20_000))
+      }
+    }
+  }
+  throw new Error("every model failed")
+}
+runGemini(prompt, { model, maxOutputTokens: 16000, timeoutMs: 420_000 })
 const result = await writeLongStory({
   sources,
   background,
