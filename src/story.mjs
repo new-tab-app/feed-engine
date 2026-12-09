@@ -86,6 +86,9 @@ Rules:
 - Quotes must be copied exactly from a source; otherwise paraphrase without quote marks.
 - Write in your own words; never copy more than 12 words in a row except in quotes.
 - British spelling, plain words, no hype (revolutionary, game-changing, etc.).
+- Neutral verbs. No loaded or war words (escalation, offensive, salvo, crackdown,
+  sweeping, slams) unless quoted; no "severely", "entirely", "aggressive".
+- When sources give different figures, give both and who said each.
 
 SOURCES
 ${blocks}`
@@ -186,6 +189,21 @@ SOURCES
 ${sources.map(sourceBlock).join("\n\n")}`
 }
 
+/** Rewrites only the claims the fact check flagged; everything else stays */
+export function buildRepairPrompt(story, unsupported) {
+  return `Below is a STORY as JSON and a list of CLAIMS a fact checker could not
+support from the sources. Rewrite only the sentences with those claims so they
+say no more than the sources do (use the "why" notes), or remove them. Keep
+every other word, the structure and the JSON shape. Reply with the whole JSON
+object and nothing else.
+
+CLAIMS
+${JSON.stringify(unsupported, null, 2)}
+
+STORY
+${JSON.stringify(story, null, 2)}`
+}
+
 /** Writes the story, checks it, fact-checks it; one retry with the problems named */
 export async function writeLongStory({ sources, background = [], today, run }) {
   const all = [...sources, ...background]
@@ -206,5 +224,14 @@ Your last draft had these problems; fix them: ${problems.join("; ")}`
   const unsupported = Array.isArray(verdict?.unsupported)
     ? verdict.unsupported
     : []
-  return { story, problems: [], unsupported }
+  if (!unsupported.length) return { story, problems: [], unsupported }
+  const repaired = parseReply(await run(buildRepairPrompt(story, unsupported)))
+  const fixed = repaired && !checkLongStory(repaired, all).length
+  return {
+    story: fixed ? repaired : story,
+    problems: [],
+    unsupported,
+    repaired: fixed,
+    draft: fixed ? story : undefined
+  }
 }

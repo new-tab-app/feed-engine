@@ -77,4 +77,19 @@ describe("long story checks", () => {
     expect(prompts[1]).toContain("Your last draft had these problems")
     expect(prompts[2]).toContain("You are a fact checker")
   })
+  it("repairs only when the fact check flags a claim", async () => {
+    const flagged = '{"unsupported": [{"claim": "x", "why": "y"}]}'
+    const replies = [
+      JSON.stringify(good),
+      flagged,
+      JSON.stringify({ ...good, short: "Fixed." })
+    ]
+    const prompts = []
+    const run = async (p) => (prompts.push(p), replies.shift())
+    const out = await writeLongStory({ sources, today: "today", run })
+    expect(prompts[2]).toContain("CLAIMS")
+    expect(out.repaired).toBe(true)
+    expect(out.story.short).toBe("Fixed.")
+    expect(out.draft.short).toBe(good.short)
+  })
 })
