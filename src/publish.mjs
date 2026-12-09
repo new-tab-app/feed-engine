@@ -180,9 +180,15 @@ export function writeSite(repoDir, { index, articles }, { siteUrl, repoUrl }) {
   // feed or no longer uses that file
   const imageDir = join(repoDir, "images")
   if (existsSync(imageDir)) {
+    // a story's own picture, and the paper figures of its long read
     const live = new Set(
-      index.items
-        .map((i) => /\/images\/([^/?#]+)/.exec(i.image ?? "")?.[1])
+      [
+        ...index.items.map((i) => i.image),
+        ...Object.values(articles).flatMap((a) =>
+          (a.figures ?? []).map((f) => f.image)
+        )
+      ]
+        .map((url) => /\/images\/([^/?#]+)/.exec(url ?? "")?.[1])
         .filter(Boolean)
     )
     for (const file of readdirSync(imageDir)) {

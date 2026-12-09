@@ -158,9 +158,17 @@ export function renderStory(item, article, { siteUrl }) {
   const facts = article.keyFacts?.length
     ? `<h2>Key facts</h2><ul>${article.keyFacts.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>`
     : ""
-  const also = item.alsoCoveredBy?.length
-    ? `<p class="meta">Also covered by ${item.alsoCoveredBy.map(esc).join(", ")}</p>`
-    : ""
+  const also = article.sources?.length
+    ? `<p class="meta">Written from ${article.sources.map((s) => `<a href="${esc(s.url)}" rel="noopener">${esc(s.label)}</a>`).join(", ")}</p>`
+    : item.alsoCoveredBy?.length
+      ? `<p class="meta">Also covered by ${item.alsoCoveredBy.map(esc).join(", ")}</p>`
+      : ""
+  const figures = (article.figures ?? [])
+    .map(
+      (f) =>
+        `<figure><img src="${esc(f.image)}" alt="${esc(f.caption)}" loading="lazy"><figcaption>${esc(f.caption)} <span class="meta">${esc(f.credit)}</span></figcaption></figure>`
+    )
+    .join("")
   return page({
     title: `${item.title} · New Tab News`,
     description: item.summary,
@@ -174,6 +182,7 @@ export function renderStory(item, article, { siteUrl }) {
 ${item.image ? `<figure class="hero"><img src="${esc(item.image)}" alt="${esc(item.imageAlt)}">${item.imageCredit ? `<figcaption class="meta">${esc(item.imageCredit)}</figcaption>` : ""}</figure>` : ""}
 <p class="lede">${esc(lede ?? "")}</p>
 ${markdownToHtml(rest.join("\n\n"))}
+${figures}
 ${article.whyItMatters ? `<div class="why"><strong>Why it matters.</strong> ${esc(article.whyItMatters)}</div>` : ""}
 ${facts}
 ${tagChips(item.tags)}

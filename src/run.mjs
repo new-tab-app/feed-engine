@@ -22,6 +22,7 @@ import { fileURLToPath } from "node:url"
 import { runApi } from "./api.mjs"
 import { runGemini } from "./gemini.mjs"
 import { findImage, fitsStory, saveCopy } from "./images.mjs"
+import { addCoverage, longReads, withRetry } from "./longread.mjs"
 import { normaliseTags, retagPrompt, tagList, tagsFromList } from "./tags.mjs"
 import {
   canonicalUrl,
@@ -139,7 +140,8 @@ async function collect({ sources, state, fetcher, log, now }) {
       sourceId: e.source.id,
       tier: e.source.tier,
       topics: e.source.topics,
-      hnPoints: signal.get(url) ?? 0
+      hnPoints: signal.get(url) ?? 0,
+      ...(e.rights ? { rights: e.rights } : {})
     })
   }
   return fresh
@@ -161,6 +163,28 @@ function fallbackStory(candidate, topics) {
 
 /** The CLI on your computer, the API in the cloud, or none (excerpts only) */
 /** @param {{ summariser: string }} config @param {Record<string, string | undefined>} [env] */
+/**
+ * The model for long reads: Gemini's stronger free model (it is slower and
+ * often busy, so it gets more time and retries), else the summariser itself
+ */
+export function longReadRunner(runner, config) {
+  if (!runner) return null
+  if (runner === runGemini) {
+    return withRetry((prompt) =>
+      runGemini(prompt, {
+        model: config.longReadModel,
+        maxOutputTokens: 16000,
+        timeoutMs: 300_000
+      })
+    )
+  }
+  return withRetry(
+    (prompt) =>
+      runner(prompt, { command: config.claudeCommand, model: config.model }),
+    { tries: 2 }
+  )
+}
+
 export function pickRunner(config, env = process.env) {
   const { summariser } = config
   if (summariser === "claude") return runClaude
@@ -233,6 +257,12 @@ async function write({
     )
     if (twin) {
       log(`  same story as ${twin.id}: ${story.title}`)
+      const entry = state.stories.find((s) => s.item.id === twin.id)
+      if (entry)
+        addCoverage(entry, [
+          { source: c.source, url: c.url },
+          ...(c.coverage ?? [])
+        ])
       continue
     }
     const id = storyId(story.title, c.publishedAt)
@@ -244,7 +274,9 @@ async function write({
       ...(found?.imageSource === "ai" ? { aiKeyedV4: true } : {}),
       ...(found?.imageOrigin ? { imageOrigin: found.imageOrigin } : {}),
       ...(story.quality ? { quality: story.quality } : {}),
-      ...(found ? {} : { pictureTries: 1 })
+      ...(found ? {} : { pictureTries: 1 }),
+      ...(c.rights ? { rights: c.rights } : {}),
+      ...(c.coverage?.length ? { coverage: c.coverage.slice(0, 10) } : {})
     })
     log(`  + ${id}`)
   }
@@ -454,6 +486,10 @@ export function tidyFeed(state, { showExcerpts = false, log = () => {} } = {}) {
   const twins = dropTwins(strong)
   for (const { story, twin } of twins) {
     log(`  removed (same story as ${twin.item.id}): ${story.item.id}`)
+    addCoverage(twin, [
+      { source: story.item.source, url: story.article?.sourceUrl },
+      ...(story.coverage ?? [])
+    ])
   }
   const gone = new Set([...weak, ...twins.map((t) => t.story)])
   state.stories = state.stories.filter((s) => !gone.has(s))
@@ -645,7 +681,16 @@ export async function main(argv = process.argv.slice(2)) {
     })
       .filter((c) => {
         const twin = findTwin(c, known)
-        if (twin) log(`  already covered: ${c.title} (${twin.id})`)
+        if (twin) {
+          log(`  already covered: ${c.title} (${twin.id})`)
+          // a later report of a story we have: the long read can use it
+          const entry = state.stories.find((s) => s.item.id === twin.id)
+          if (entry)
+            addCoverage(entry, [
+              { source: c.source, url: c.url },
+              ...(c.coverage ?? [])
+            ])
+        }
         return !twin
       })
       .slice(0, room)
@@ -712,6 +757,35 @@ export async function main(argv = process.argv.slice(2)) {
       log
     })
     if (graded) log(`${graded} older stories graded`)
+    const longDone = state.longReads?.[day] ?? 0
+    const longRoom = Math.min(
+      config.longReadsPerRun,
+      config.longReadsPerDay - longDone
+    )
+    const userAgent = `NewTabFeedBot/1.0 (+${config.siteUrl}/about.html)`
+    const long = await longReads({
+      state,
+      limit: longRoom,
+      run: longReadRunner(runner, config),
+      fetcher,
+      userAgent,
+      now,
+      log,
+      saveFigure:
+        opts.publish && config.feedRepoDir
+          ? (url, id) =>
+              saveCopy(url, {
+                id,
+                repoDir: config.feedRepoDir,
+                siteUrl: config.siteUrl,
+                userAgent
+              })
+          : null
+    })
+    if (long) {
+      state.longReads = { [day]: longDone + long }
+      log(`${long} long reads written`)
+    }
     if (opts.publish && config.feedRepoDir) {
       await localiseImages({
         state,
