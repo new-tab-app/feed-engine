@@ -67,7 +67,7 @@ writeFileSync(
   output,
   JSON.stringify(
     {
-      model,
+      models: [...used],
       sources: [...sources, ...background].map(({ text, ...s }) => s),
       ...result
     },
