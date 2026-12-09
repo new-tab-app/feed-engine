@@ -88,7 +88,8 @@ const SAME_STORY_HOURS = 48
 
 /**
  * Merges the same story from several sources: the better source keeps it and
- * the others go in alsoCoveredBy. `candidates` need { url, title, source, tier, publishedAt }.
+ * the others go in alsoCoveredBy, and their addresses in coverage (the long
+ * read uses them). `candidates` need { url, title, source, tier, publishedAt }.
  */
 export function dedupe(candidates) {
   const tierRank = { S: 0, A: 1, B: 2, C: 3 }
@@ -113,12 +114,16 @@ export function dedupe(candidates) {
       if (c.source !== twin.source && !twin.alsoCoveredBy.includes(c.source)) {
         twin.alsoCoveredBy.push(c.source)
       }
+      if (c.source !== twin.source) {
+        twin.coverage.push({ source: c.source, url: key })
+      }
       continue
     }
     const entry = {
       ...c,
       url: key,
-      alsoCoveredBy: [...(c.alsoCoveredBy ?? [])]
+      alsoCoveredBy: [...(c.alsoCoveredBy ?? [])],
+      coverage: [...(c.coverage ?? [])]
     }
     kept.push(entry)
     byUrl.set(key, entry)

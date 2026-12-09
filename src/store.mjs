@@ -53,6 +53,11 @@ export const DEFAULT_CONFIG = {
   /** Older stories without tags given tags per run (a short, cheap prompt each) */
   retagPerRun: 10,
   gradePerRun: 15,
+  /** The day's strongest stories rewritten from several sources (longread.mjs) */
+  longReadsPerRun: 2,
+  longReadsPerDay: 12,
+  /** Gemini model for long reads: stronger than the everyday one */
+  longReadModel: "gemini-flash-latest",
   maxWritesPerRun: 15,
   maxWritesPerDay: 120,
   perSource: 3,
