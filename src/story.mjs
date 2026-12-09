@@ -42,7 +42,12 @@ ${text}
 }
 
 /** The instructions; the sources follow between markers */
-export function buildStoryPrompt({ sources, background = [], today }) {
+export function buildStoryPrompt({
+  sources,
+  background = [],
+  today,
+  figures = []
+}) {
   const blocks = [...sources, ...background].map(sourceBlock).join("\n\n")
   return `You are a senior editor at New Tab, a calm daily news edition of five stories.
 Today is ${today}. Write ONE story from the SOURCES below: several reports of the
@@ -67,7 +72,7 @@ Reply with ONE JSON object and nothing else:
   "timeline": [{"when": "date or period, max 24 characters", "text": "what happened, max 120 characters"}] (3–5 steps, oldest first, only dates the sources give),
   "pullQuote": {"text": "a quote copied WORD FOR WORD from a source", "who": "who said it, with their role"},
   "remember": "one sentence the reader should still know tomorrow",
-  "sourcesUsed": [numbers of the SOURCES you drew on]
+  "sourcesUsed": [numbers of the SOURCES you drew on]${figuresField(figures)}
 }
 
 How to write it:
@@ -91,7 +96,29 @@ Rules:
 - When sources give different figures, give both and who said each.
 
 SOURCES
-${blocks}`
+${blocks}${figuresBlock(figures)}`
+}
+
+/** The output field for figures, only when the paper has some we may show */
+function figuresField(figures) {
+  if (!figures.length) return ""
+  return `,
+  "figures": [{"number": a figure number from FIGURES, "after": index of the section it belongs after (0 = the opening), "caption": "what the reader sees and why it matters, in plain words, max 200 characters"}]
+    (0 to 2 figures: only ones that help a non-specialist understand the story, such as an overview of the method or the main result; none if none helps)`
+}
+
+/** The paper's figure captions, for the writer to choose from */
+function figuresBlock(figures) {
+  if (!figures.length) return ""
+  const list = figures
+    .map((f) => `Figure ${f.number}: ${f.caption.slice(0, 400)}`)
+    .join("\n")
+  return `
+
+FIGURES (from the paper; you see only the captions)
+<<<
+${list}
+>>>`
 }
 
 /** The text a reader sees, joined, for counting and checking */
@@ -205,16 +232,22 @@ ${JSON.stringify(story, null, 2)}`
 }
 
 /** Writes the story, checks it, fact-checks it; one retry with the problems named */
-export async function writeLongStory({ sources, background = [], today, run }) {
+export async function writeLongStory({
+  sources,
+  background = [],
+  today,
+  figures = [],
+  run
+}) {
   const all = [...sources, ...background]
-  let prompt = buildStoryPrompt({ sources, background, today })
+  let prompt = buildStoryPrompt({ sources, background, today, figures })
   let story = null
   let problems = ["no reply"]
   for (let attempt = 0; attempt < 2 && problems.length; attempt++) {
     story = parseReply(await run(prompt))
     problems = checkLongStory(story, all)
     if (problems.length) {
-      prompt = `${buildStoryPrompt({ sources, background, today })}
+      prompt = `${buildStoryPrompt({ sources, background, today, figures })}
 
 Your last draft had these problems; fix them: ${problems.join("; ")}`
     }
