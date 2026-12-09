@@ -34,7 +34,8 @@ const sources = (await Promise.all(sample.sources.map(load))).filter(
 const background = (
   await Promise.all((sample.background ?? []).map(load))
 ).filter((s) => s.text.length > 200)
-const run = (prompt) => runGemini(prompt, { model, maxOutputTokens: 16000 })
+const run = (prompt) =>
+  runGemini(prompt, { model, maxOutputTokens: 16000, timeoutMs: 420_000 })
 const result = await writeLongStory({
   sources,
   background,
