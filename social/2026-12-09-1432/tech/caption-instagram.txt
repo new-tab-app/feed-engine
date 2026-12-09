@@ -1,0 +1,16 @@
+💡 today in tech, in 8 words
+
+1. medgemma — Google brings MedGemma 2 health AI models to edge devices
+2. security — Securing machine-to-machine access for Gemini Enterprise agents
+3. transcription — Speech-to-text model shrinks to run inside mobile browsers
+4. transcribe — Web app brings live transcription to Cohere Transcribe 2
+5. attention — Optimizing Splash Attention with JAX and XLA on TPU v7x
+6. kueue — Kueue v0.21 Adds Capacity-Aware Admission for Karpenter
+7. agents — Major tech firms unite to connect AI agents across platforms
+8. fitbit — Fitbit Edge update adds auto bedtime mode and workout controls
+
+👉 Every story is one tap away: link in bio
+
+📷 Photo credits and licences: https://new-tab-app.github.io/feed-engine/social/2026-12-09-1432/tech/
+
+#NewTabNews #Tech #HealthAi #CloudSecurity #MachineLearning #SpeechRecognition #CloudNative #ArtificialIntelligence
