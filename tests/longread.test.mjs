@@ -6,7 +6,9 @@ import {
   applyLongRead,
   entityOf,
   gdeltCoverage,
+  indexReports,
   longReadCandidates,
+  matchingReports,
   longReads,
   storyMarkdown,
   withRetry
@@ -122,6 +124,90 @@ describe("coverage", () => {
       `<rss><channel><item><title>P</title><link>https://arxiv.org/abs/2612.1</link><dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights></item></channel></rss>`
     )
     expect(e.rights).toBe("http://creativecommons.org/licenses/by/4.0/")
+  })
+})
+
+describe("the report index", () => {
+  it("keeps four days of reports, once per address, newest first", () => {
+    const state = {
+      reports: [
+        {
+          url: "https://old.example/1",
+          title: "Old",
+          publishedAt: hoursAgo(120)
+        }
+      ]
+    }
+    indexReports(
+      state,
+      [
+        {
+          url: "https://a.example/1",
+          title: "A",
+          source: "A",
+          publishedAt: hoursAgo(5),
+          description: "x".repeat(500)
+        },
+        {
+          url: "https://a.example/1",
+          title: "A again",
+          source: "A",
+          publishedAt: hoursAgo(5)
+        },
+        {
+          url: "https://b.example/2",
+          title: "B",
+          source: "B",
+          publishedAt: hoursAgo(1)
+        },
+        { url: "", title: "No address", publishedAt: hoursAgo(1) }
+      ],
+      NOW
+    )
+    expect(state.reports.map((r) => r.title)).toEqual(["B", "A"])
+    expect(state.reports[1].description).toHaveLength(300)
+  })
+
+  it("finds other sites' reports of the same event, not the story's own site", () => {
+    const e = entry("a", {
+      item: {
+        title: "UK sets May 2027 date for under-16 social media ban",
+        summary:
+          "Ofcom will enforce the ban on TikTok, Instagram and Snapchat.",
+        source: "The Record"
+      },
+      article: { sourceUrl: "https://therecord.media/uk-ban" }
+    })
+    const reports = [
+      {
+        url: "https://bbc.example/uk-ban",
+        source: "BBC News",
+        title: "Under-16 social media ban to start in May 2027, UK says",
+        description: "Ofcom will enforce it.",
+        publishedAt: hoursAgo(3)
+      },
+      {
+        url: "https://therecord.media/other",
+        source: "The Record",
+        title: "UK sets May 2027 date for under-16 social media ban",
+        publishedAt: hoursAgo(2)
+      },
+      {
+        url: "https://news.example/football",
+        source: "News",
+        title: "Arsenal win the cup final",
+        publishedAt: hoursAgo(2)
+      },
+      {
+        url: "https://old.example/uk-ban",
+        source: "Old",
+        title: "UK sets May 2027 date for under-16 social media ban",
+        publishedAt: hoursAgo(100)
+      }
+    ]
+    expect(matchingReports(e, reports).map((r) => r.source)).toEqual([
+      "BBC News"
+    ])
   })
 })
 

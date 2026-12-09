@@ -22,7 +22,7 @@ import { fileURLToPath } from "node:url"
 import { runApi } from "./api.mjs"
 import { runGemini } from "./gemini.mjs"
 import { findImage, fitsStory, saveCopy } from "./images.mjs"
-import { addCoverage, longReads, withRetry } from "./longread.mjs"
+import { addCoverage, indexReports, longReads, withRetry } from "./longread.mjs"
 import { normaliseTags, retagPrompt, tagList, tagsFromList } from "./tags.mjs"
 import {
   canonicalUrl,
@@ -124,9 +124,18 @@ async function collect({ sources, state, fetcher, log, now }) {
   })
   const entries = results.flatMap((r) => (Array.isArray(r) ? r : []))
   const signal = hnSignal(entries.filter((e) => e.source.role === "signal"))
+  // every report (from story and coverage-only feeds) can be a second source
+  // for a long read; coverage-only feeds never become stories themselves
+  indexReports(
+    state,
+    entries
+      .filter((e) => e.source.role !== "signal")
+      .map((e) => ({ ...e, url: canonicalUrl(e.url), source: e.source.name })),
+    now
+  )
   const fresh = []
   for (const e of entries) {
-    if (e.source.role === "signal") continue
+    if (e.source.role === "signal" || e.source.role === "coverage") continue
     const url = canonicalUrl(e.url)
     const age = now - (Date.parse(e.publishedAt) || now)
     if (!url || state.seen[url] || age > MAX_AGE_MS || ignoreReason(e)) continue
@@ -170,12 +179,14 @@ function fallbackStory(candidate, topics) {
 export function longReadRunner(runner, config) {
   if (!runner) return null
   if (runner === runGemini) {
-    return withRetry((prompt) =>
-      runGemini(prompt, {
-        model: config.longReadModel,
-        maxOutputTokens: 16000,
-        timeoutMs: 300_000
-      })
+    return withRetry(
+      (prompt) =>
+        runGemini(prompt, {
+          model: config.longReadModel,
+          maxOutputTokens: 16000,
+          timeoutMs: 300_000
+        }),
+      { tries: 4, waitMs: 30_000 }
     )
   }
   return withRetry(

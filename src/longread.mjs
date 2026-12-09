@@ -4,10 +4,12 @@
  *
  * Each run takes the best-scored stories of the last day and a half that have
  * no long read yet, and for each one:
- * 1. gathers other reports of the same event: first the ones our own sources
- *    published (kept as `coverage` when the engine merged twins), then, if
- *    that is not enough, one GDELT search (free for any use; its terms ask
- *    for at most one request every five seconds);
+ * 1. gathers other reports of the same event: the ones kept as `coverage`
+ *    when the engine merged twins, then matches in the three-day index of
+ *    everything our feeds published (`state.reports`, which also takes the
+ *    coverage-only feeds in sources.json: broad news sites that are read but
+ *    never become stories), then, if still short, one GDELT search (free for
+ *    any use; its terms ask for at most one request every five seconds);
  * 2. reads them through the engine's fetcher, so robots.txt is respected;
  * 3. adds a short Wikipedia background for the story's main organisation;
  * 4. for a paper under CC BY, CC BY-SA or CC0, offers its figures (figures.mjs);
@@ -18,7 +20,7 @@
  * short summary; it is tried again in a later run, at most twice.
  */
 import { extractArticle } from "./parse.mjs"
-import { similarity, titleWords } from "./filter.mjs"
+import { likeness, sameEvent, similarity, titleWords } from "./filter.mjs"
 import {
   arxivId,
   candidateFigures,
@@ -61,6 +63,56 @@ export function addCoverage(entry, reports) {
   }
   if (list.length) entry.coverage = list
   return entry
+}
+
+/** Reports kept in the index: four days, at most this many */
+const REPORT_DAYS = 4
+const MAX_REPORTS = 4000
+
+/**
+ * Adds what the feeds published this run to the index of recent reports
+ * (title, address, source, date and the start of the description), once per
+ * address, dropping those older than four days.
+ */
+export function indexReports(state, entries, now = Date.now()) {
+  const since = now - REPORT_DAYS * 86_400_000
+  const byUrl = new Map(
+    (state.reports ?? [])
+      .filter((r) => Date.parse(r.publishedAt) >= since)
+      .map((r) => [r.url, r])
+  )
+  for (const e of entries) {
+    const at = Date.parse(e.publishedAt) || now
+    if (!e.url || !e.title || at < since || byUrl.has(e.url)) continue
+    byUrl.set(e.url, {
+      url: e.url,
+      title: e.title,
+      source: e.source,
+      publishedAt: new Date(at).toISOString(),
+      description: String(e.description ?? "").slice(0, 300)
+    })
+  }
+  state.reports = [...byUrl.values()]
+    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
+    .slice(0, MAX_REPORTS)
+  return state.reports.length
+}
+
+/** Reports in the index about the same event as the story, from other sites */
+export function matchingReports(entry, reports = []) {
+  const story = {
+    title: entry.item.title,
+    summary: entry.item.summary,
+    tags: entry.item.tags,
+    publishedAt: entry.item.publishedAt
+  }
+  const own = hostOf(entry.article?.sourceUrl)
+  const pool = reports.filter((r) => r.url && hostOf(r.url) !== own)
+  if (!pool.length) return []
+  const like = likeness([story, ...pool])
+  return pool
+    .filter((r) => sameEvent(story, r, like))
+    .map((r) => ({ source: r.source, url: r.url, publishedAt: r.publishedAt }))
 }
 
 /** The stories worth a long read now: recent, real summaries, best first */
@@ -307,7 +359,8 @@ export async function makeLongRead(
     today,
     saveFigure = null,
     userAgent = "NewTabFeedBot/1.0",
-    gdeltGapMs
+    gdeltGapMs,
+    index = []
   }
 ) {
   entry.longReadTries = (entry.longReadTries ?? 0) + 1
@@ -325,7 +378,7 @@ export async function makeLongRead(
       },
       { fetcher, kind: paper ? "the research paper" : "report" }
     ))
-  let reports = entry.coverage ?? []
+  let reports = [...(entry.coverage ?? []), ...matchingReports(entry, index)]
   const others = []
   const want = lead ? MAX_OTHER_SOURCES : MAX_OTHER_SOURCES + 1
   const readSome = async (list) => {
@@ -419,6 +472,17 @@ export async function longReads({
     year: "numeric",
     timeZone: "UTC"
   })
+  // the feed's other stories can be second sources too
+  const index = [
+    ...(state.reports ?? []),
+    ...state.stories.map((s) => ({
+      url: s.article?.sourceUrl,
+      title: s.item.title,
+      description: s.item.summary,
+      source: s.item.source,
+      publishedAt: s.item.publishedAt
+    }))
+  ]
   let made = 0
   // stories that cannot get sources cost no model call, so look further down
   for (const entry of longReadCandidates(state.stories, {
@@ -434,12 +498,15 @@ export async function longReads({
         today,
         saveFigure,
         userAgent,
-        gdeltGapMs
+        gdeltGapMs,
+        index
       })
       if (entry.longRead) made++
       log(`  ${line}`)
     } catch (error) {
       log(`  long read failed: ${entry.item.id} (${error.message})`)
+      // the model was busy, not the story's fault: it may try again
+      entry.longReadTries = Math.max(0, (entry.longReadTries ?? 1) - 1)
       if (error.name === "RateLimitError") break
     }
   }
