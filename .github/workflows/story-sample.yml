@@ -1,0 +1,31 @@
+# Temporary: writes one long, multi-source sample story on this branch only,
+# so the owner can judge the long read before it joins the hourly run.
+name: Story sample
+
+on:
+  push:
+    branches: [claude/modest-edison-kabq5i]
+    paths: [scripts/story-sample.*, src/story.mjs, .github/workflows/story-sample.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --omit=dev --no-audit --no-fund
+      - name: Write the sample
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/story-sample.mjs scripts/story-sample.json story-sample.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: story-sample
+          path: story-sample.json
