@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kueue v0.21 Adds Capacity-Aware Admission for Karpenter · New Tab News</title>
+<meta name="description" content="Kueue v0.21 introduces a CapacityBuffer admission check, allowing batch and AI workloads to wait until Karpenter provisions the necessary node capacity before starting.">
+<link rel="canonical" href="https://new-tab-app.github.io/feed-engine/stories/2026-12-08-kueue-v0-21-adds-capacity-aware-admission-for.html">
+<link rel="alternate" type="application/rss+xml" title="New Tab News" href="https://new-tab-app.github.io/feed-engine/rss.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kueue v0.21 Adds Capacity-Aware Admission for Karpenter · New Tab News">
+<meta property="og:description" content="Kueue v0.21 introduces a CapacityBuffer admission check, allowing batch and AI workloads to wait until Karpenter provisions the necessary node capacity before starting.">
+<meta property="og:url" content="https://new-tab-app.github.io/feed-engine/stories/2026-12-08-kueue-v0-21-adds-capacity-aware-admission-for.html">
+<meta property="og:image" content="https://new-tab-app.github.io/feed-engine/images/2026-12-08-kueue-v0-21-adds-capacity-aware-admission-for.jpg?v=8d22393e">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#f7f7f5;--fg:#16181d;--muted:#5d6370;--card:#fff;--line:#e3e4e8;--accent:#0f766e}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1115;--fg:#eceef2;--muted:#9aa1ad;--card:#171a21;--line:#2a2e38;--accent:#2dd4bf}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--accent)}header,main,footer{max-width:1100px;margin:0 auto;padding:16px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header a.brand{font-weight:800;font-size:20px;color:var(--fg);text-decoration:none}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card a{color:inherit;text-decoration:none}.card .cover{aspect-ratio:2/1;display:grid;place-items:center;font-weight:800;letter-spacing:.04em;color:#fff;font-size:28px;text-transform:uppercase}
+img.cover{width:100%;object-fit:cover;display:block}.hero{margin:0 0 16px}.hero img{width:100%;border-radius:16px;display:block}.hero figcaption{margin-top:6px}
+.card .in{padding:14px 16px}.meta{color:var(--muted);font-size:13px}.card h2{font-size:18px;line-height:1.3;margin:6px 0}
+.card p{margin:0;color:var(--muted);font-size:15px}
+article{max-width:720px;margin:0 auto}article h1{font-size:32px;line-height:1.2;margin:8px 0 16px}
+.lede{font-size:19px;font-weight:500}.why{border-left:4px solid var(--accent);padding:12px 16px;background:var(--card);border-radius:12px}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 18px;border-radius:999px;font-weight:600;text-decoration:none}
+.legal table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}.legal th,.legal td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+.tags span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;color:var(--muted)}
+footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:32px}
+</style>
+</head>
+<body>
+<header><a class="brand" href="https://new-tab-app.github.io/feed-engine/">New Tab News</a><nav><a href="https://new-tab-app.github.io/feed-engine/about.html">About</a> · <a href="https://new-tab-app.github.io/feed-engine/rss.xml">RSS</a></nav></header>
+<main>
+<article>
+<div class="meta">Kubernetes Blog · 2026-12-08</div>
+<h1>Kueue v0.21 Adds Capacity-Aware Admission for Karpenter</h1>
+<figure class="hero"><img src="https://new-tab-app.github.io/feed-engine/images/2026-12-08-kueue-v0-21-adds-capacity-aware-admission-for.jpg?v=8d22393e" alt="Real Estate"><figcaption class="meta">Photo: Carl Lender from Sunrise, USA / Wikimedia Commons, CC BY 2.0</figcaption></figure>
+<p class="lede">Many teams run batch and machine learning workloads on Kubernetes clusters that scale dynamically with demand. Kueue manages when these jobs start, while an autoscaler such as Karpenter provisions the underlying nodes. Previously, Kueue could admit a job before nodes actually existed, leaving pending pods holding valuable resource quotas and expensive accelerators sitting idle.</p>
+<p>Kueue v0.21 addresses this gap with a new alpha feature called the CapacityBuffer admission check. Through the CapacityBuffer API supported by Karpenter, Kueue now requests capacity and waits to admit workloads until the autoscaler confirms that room is available.</p>
+<p>This mirrors the ProvisioningRequest feature previously available only for the standard Cluster Autoscaler. By holding admission until nodes are ready, distributed training jobs avoid wasting valuable accelerator time while waiting for lagging worker nodes to join the cluster.</p>
+<p>Using the new feature requires Kueue v0.21 or later with the CapacityBufferACC feature gate enabled, alongside Karpenter v1.14 or later with its own CapacityBuffer feature gate. Administrators configure a CapacityBufferConfig to specify target resources and timeout limits, linking it via an AdmissionCheck and a ClusterQueue.</p>
+<div class="why"><strong>Why it matters.</strong> This update helps platform engineers running AI and batch workloads on Kubernetes avoid wasted resources and idle accelerators during cluster scaling.</div>
+<h2>Key facts</h2><ul><li>Kueue v0.21 adds the CapacityBuffer admission check for Karpenter.</li><li>The feature prevents jobs from starting before nodes are ready.</li><li>It requires Kueue v0.21 and Karpenter v1.14 with alpha feature gates enabled.</li></ul>
+<p class="tags"><span>cloud native</span><span>kubernetes</span><span>global</span><span>developers</span></p>
+
+<p class="meta">Summary © New Tab. Original: Kubernetes Blog.</p>
+<p><a class="btn" href="https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers" rel="noopener">Read the full story on Kubernetes Blog</a></p>
+</article>
+</main>
+<footer>Short summaries of what's new in tech, science and culture, linking to the original reporting. Made by New Tab. <a href="https://new-tab-app.github.io/feed-engine/about.html">How it works</a> · <a href="https://new-tab-app.github.io/feed-engine/privacy.html">Privacy</a> · <a href="https://new-tab-app.github.io/feed-engine/terms.html">Terms</a>.</footer>
+</body>
+</html>
