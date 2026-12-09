@@ -56,7 +56,6 @@ async function run(prompt) {
   }
   throw new Error("every model failed")
 }
-runGemini(prompt, { model, maxOutputTokens: 16000, timeoutMs: 420_000 })
 const result = await writeLongStory({
   sources,
   background,
