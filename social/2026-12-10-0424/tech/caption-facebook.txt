@@ -1,0 +1,14 @@
+💡 today in tech, in 8 words
+
+1. control — Microsoft warns humanity has lost control of artificial intelligence
+2. extreme — Mophie launches Juice Pack Extreme for iPhone 18 Pro with kickstand and MagSafe
+3. smuggling — US DOJ connects Megaspeed to alleged Nvidia chip smuggling operation
+4. encryption — Anthropic blocks Claude from breaking cryptography research
+5. homeview — Apple plans robotic HomeView smart display for 2027
+6. apt — Debian APT to drop legacy repository formats in 2027
+7. nemesiis — Critical NemesIIS flaw exposes Microsoft servers to unauthenticated attacks
+8. earnote — Nothing introduces Ear Note headphones with built-in meeting recorder
+
+👉 Read every story: https://new-tab-app.github.io/feed-engine/social/2026-12-10-0424/tech/
+
+#NewTabNews #Tech #ArtificialIntelligence #MobileAccessories #ExportControls #Cybersecurity #ConsumerHardware #PackageManagement
