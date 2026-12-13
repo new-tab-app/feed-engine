@@ -31,8 +31,10 @@ import {
   findTwin,
   ignoreReason,
   rank,
+  relatedStories,
   storyId
 } from "./filter.mjs"
+import { fitsHeadline, retitlePrompt } from "./headline.mjs"
 import { gradeOf, gradePrompt, qualityProblem } from "./quality.mjs"
 import { createFetcher, mapLimit } from "./http.mjs"
 import { extractArticle, limitWords, parseFeed } from "./parse.mjs"
@@ -50,7 +52,13 @@ import {
   saveState,
   takeLock
 } from "./store.mjs"
-import { parseReply, runClaude, summarise } from "./summarise.mjs"
+import {
+  inventedNumbers,
+  isBaitTitle,
+  parseReply,
+  runClaude,
+  summarise
+} from "./summarise.mjs"
 
 const HERE = dirname(fileURLToPath(import.meta.url))
 const REPO = join(HERE, "..")
@@ -243,10 +251,21 @@ async function write({
     }
     let story = null
     if (opts.summarise && runner && !limited) {
+      const related = relatedStories(
+        {
+          title: c.title,
+          description: article.description,
+          publishedAt: c.publishedAt
+        },
+        [...state.stories, ...made]
+          .filter((s) => !s.article?.license?.startsWith("Excerpt"))
+          .map((s) => s.item)
+      )
       const out = await summarise(article, {
         topics,
         run: runner,
-        config: { command: config.claudeCommand, model }
+        config: { command: config.claudeCommand, model },
+        related
       })
       if (out.skipped) log(`  not kept: ${c.title} (${out.skipped})`)
       if (out.error) log(`  summary failed: ${c.title} (${out.error})`)
@@ -284,6 +303,9 @@ async function write({
     made.push({
       ...toFeedEntry(id, c, story, page, found ?? undefined),
       score: c.score,
+      // the site's own headline, kept in the state only: the last resort when
+      // a short headline can't be written
+      ...(story.title !== c.title ? { originalTitle: c.title } : {}),
       // new stories wait for your approval before the site and posts show them
       ...(config.requireApproval ? { approved: false } : {}),
       ...(story.social && Object.keys(story.social).length
@@ -433,6 +455,78 @@ export async function retagStories({
     log(`  # ${entry.item.id}`)
   }
   return tagged
+}
+
+/** Tries per story at a shorter headline before keeping the original */
+export const MAX_RETITLE_TRIES = 3
+
+/**
+ * Headlines over ten words get a shorter one: up to `limit` stories, newest
+ * first, in ONE prompt. A new headline must fit, must not be bait, and may use
+ * no number the story doesn't. After three failed tries the site's original
+ * headline is used if it fits. The id stays, so links keep working.
+ */
+export async function retitleStories({
+  state,
+  limit,
+  runner,
+  model,
+  config = {},
+  log = () => {}
+}) {
+  if (!runner || limit <= 0) return 0
+  const long = state.stories
+    .filter((s) => !fitsHeadline(s.item.title))
+    .sort((a, b) => b.item.publishedAt.localeCompare(a.item.publishedAt))
+  const retired = long.filter((s) => (s.retitleTries ?? 0) >= MAX_RETITLE_TRIES)
+  for (const entry of retired) {
+    const original = entry.originalTitle
+    if (original && fitsHeadline(original) && !isBaitTitle(original)) {
+      entry.item.title = original
+      if (entry.article) entry.article.title = original
+    }
+  }
+  const due = long
+    .filter((s) => (s.retitleTries ?? 0) < MAX_RETITLE_TRIES)
+    .slice(0, limit)
+  if (!due.length) return 0
+  for (const entry of due) entry.retitleTries = (entry.retitleTries ?? 0) + 1
+  let reply
+  try {
+    reply = parseReply(
+      await runner(
+        retitlePrompt(
+          due.map((s) => ({
+            title: s.item.title,
+            summary: s.item.summary || s.article?.short || ""
+          }))
+        ),
+        { command: config.claudeCommand, model }
+      )
+    )
+  } catch (error) {
+    log(`  headlines failed (${error.message})`)
+    return 0
+  }
+  let fixed = 0
+  for (const t of Array.isArray(reply?.titles) ? reply.titles : []) {
+    const entry = due[Number(t?.n) - 1]
+    const title = typeof t?.title === "string" ? t.title.trim() : ""
+    if (!entry || !fitsHeadline(title) || isBaitTitle(title)) continue
+    const known = [
+      entry.item.title,
+      entry.item.summary,
+      entry.article?.body,
+      entry.article?.short
+    ].join(" ")
+    if (inventedNumbers({ title }, known).length) continue
+    entry.item.title = title
+    if (entry.article) entry.article.title = title
+    delete entry.retitleTries
+    fixed++
+    log(`  ✂ ${entry.item.id}: ${title}`)
+  }
+  return fixed
 }
 
 /** Tries per story at grading before giving up on it */
@@ -834,6 +928,15 @@ export async function main(argv = process.argv.slice(2)) {
       state.longReads = { [day]: longDone + long }
       log(`${long} long reads written`)
     }
+    const retitled = await retitleStories({
+      state,
+      limit: config.retitlePerRun,
+      runner,
+      model: runner === runGemini ? config.geminiModel : config.model,
+      config,
+      log
+    })
+    if (retitled) log(`${retitled} headlines shortened`)
     if (opts.publish && config.feedRepoDir) {
       await localiseImages({
         state,

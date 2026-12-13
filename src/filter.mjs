@@ -262,6 +262,35 @@ export function findTwin(story, others) {
   return others.find((o) => o !== story && sameEvent(story, o, like)) ?? null
 }
 
+/** Likeness (0–1) from which an earlier story counts as part of the same thread */
+export const RELATED_SCORE = 0.2
+/** How far back a related story may be */
+export const RELATED_WINDOW_DAYS = 14
+
+/**
+ * Earlier stories that are part of the same thread as `story` (the same
+ * company, ruling, film or place) but not the same event: the best `limit`
+ * by weighted likeness. The summary may connect to them in a sentence.
+ */
+export function relatedStories(story, others, { limit = 3 } = {}) {
+  const since =
+    (Date.parse(story.publishedAt) || Date.now()) -
+    RELATED_WINDOW_DAYS * 86_400_000
+  const pool = others.filter(
+    (o) => o !== story && (Date.parse(o.publishedAt) || 0) >= since
+  )
+  if (!pool.length) return []
+  const like = likeness([...pool, story])
+  return pool
+    .map((o) => ({ o, cosine: like(story, o).cosine }))
+    .filter(
+      ({ o, cosine }) => cosine >= RELATED_SCORE && !sameEvent(story, o, like)
+    )
+    .sort((a, b) => b.cosine - a.cosine)
+    .slice(0, limit)
+    .map(({ o }) => o)
+}
+
 /**
  * Keeps one story per event. `stories` are state entries ({ item, quality,
  * score, article }); the better one stays (higher grade, a real summary, a

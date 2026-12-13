@@ -53,6 +53,8 @@ export const DEFAULT_CONFIG = {
   /** Older stories without tags given tags per run (a short, cheap prompt each) */
   retagPerRun: 10,
   gradePerRun: 15,
+  /** Headlines over ten words shortened per run, in one batched prompt */
+  retitlePerRun: 20,
   /** The day's strongest stories rewritten from several sources (longread.mjs) */
   longReadsPerRun: 2,
   longReadsPerDay: 12,

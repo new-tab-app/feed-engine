@@ -313,10 +313,26 @@ describe("summarise", () => {
     checkStory(odd, TOPICS)
     expect(odd.kind).toBe("news")
   })
-  it("asks for a curious headline that stays true to the article", () => {
+  it("asks for a short headline that stays true to the article", () => {
     const p = buildPrompt(article, TOPICS)
-    expect(p).toContain("makes people curious to read on")
-    expect(p).toContain("never promise something the story does not deliver")
+    expect(p).toContain("At most 10 words")
+    expect(p).toContain("never promise what it doesn't deliver")
+  })
+  it("asks to explain the story, not retell it", () => {
+    const p = buildPrompt(article, TOPICS)
+    expect(p).toContain("Retelling the article adds nothing")
+    expect(p).not.toContain("EARLIER STORIES (")
+    const withThread = buildPrompt(article, TOPICS, {
+      related: [
+        {
+          title: "Webb spots water on a cold world",
+          summary: "The first sighting.",
+          publishedAt: "2026-11-30T10:00:00Z"
+        }
+      ]
+    })
+    expect(withThread).toContain("EARLIER STORIES (")
+    expect(withThread).toContain("2026-11-30: Webb spots water on a cold world")
   })
   it("spots bait headlines", () => {
     expect(
