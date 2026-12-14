@@ -1,30 +1,33 @@
 # Sources, last 7 days
 
-Updated 2026-12-14 11:09 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-14 12:59 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.AI | preprint | 350 | 2 | 0 | 3 | 4.0 |
-| YourStory | news | 11 | 1 | 0 | 7 | 3.1 |
-| MarketWatch | news | 4 | 1 | 0 | 2 | 3.5 |
+| YourStory | news | 16 | 1 | 0 | 7 | 3.1 |
+| Inc42 | news | 12 | 1 | 0 | 14 | 3.9 |
+| MarketWatch | news | 9 | 1 | 0 | 2 | 3.5 |
+| BleepingComputer | news | 3 | 1 | 0 | 25 | 3.9 |
 | NASA | gov | 3 | 1 | 0 | 7 | 3.4 |
+| IGN | news | 3 | 1 | 15 | 14 | 3.5 |
 | The Record | news | 1 | 1 | 0 | 10 | 3.7 |
-| IGN | news | 1 | 1 | 11 | 18 | 3.5 |
-| NDTV | news | 34 | 0 | 0 | 5 | 3.2 |
+| Ars Technica | news | 1 | 1 | 0 | 11 | 4.2 |
+| NDTV | news | 44 | 0 | 0 | 5 | 3.2 |
 | PC Gamer | news | 12 | 0 | 1 | 1 | 3.0 |
-| Inc42 | news | 9 | 0 | 0 | 13 | 3.9 |
-| Deadline | news | 5 | 0 | 0 | 2 | 3.0 |
+| Deadline | news | 7 | 0 | 0 | 2 | 3.0 |
+| Variety | news | 5 | 0 | 7 | 15 | 3.1 |
+| The Hollywood Reporter | news | 5 | 0 | 1 | 17 | 3.2 |
+| Koimoi | news | 5 | 0 | 0 | 1 | – |
 | Stereogum | mag | 4 | 0 | 1 | 1 | 3.0 |
 | Kotaku | news | 4 | 0 | 0 | 2 | 3.5 |
 | Spaceflight Now | news | 3 | 0 | 0 | 1 | 3.0 |
-| The Hollywood Reporter | news | 3 | 0 | 1 | 17 | 3.2 |
-| Koimoi | news | 3 | 0 | 0 | 1 | – |
 | Simon Willison | nl | 2 | 0 | 0 | 3 | 3.3 |
-| BleepingComputer | news | 2 | 0 | 0 | 24 | 3.9 |
+| The Verge | news | 2 | 0 | 1 | 49 | 3.7 |
 | Dezeen | mag | 2 | 0 | 0 | 4 | 3.0 |
+| Pinkvilla | news | 2 | 0 | 0 | 1 | 3.0 |
 | LWN.net | news | 1 | 0 | 0 | 3 | 3.7 |
-| The Verge | news | 1 | 0 | 0 | 50 | 3.7 |
-| Pinkvilla | news | 1 | 0 | 0 | 1 | 3.0 |
+| Billboard | news | 1 | 0 | 6 | 28 | 3.3 |
 | Netflix TechBlog | eng | 0 | 0 | 0 | 2 | 3.5 |
 | Meta Engineering | eng | 0 | 0 | 0 | 2 | 3.0 |
 | Google Developers Blog | eng | 0 | 0 | 0 | 5 | 4.0 |
@@ -33,7 +36,6 @@ Updated 2026-12-14 11:09 UTC. Seen: new articles in the source's feed. Written: 
 | OpenAI | lab | 0 | 0 | 0 | 1 | 5.0 |
 | Schneier on Security | nl | 0 | 0 | 0 | 1 | 4.0 |
 | IEEE Spectrum | mag | 0 | 0 | 0 | 1 | 5.0 |
-| Ars Technica | news | 0 | 0 | 0 | 10 | 4.1 |
 | TechCrunch | news | 0 | 0 | 0 | 38 | 3.8 |
 | MIT Technology Review | mag | 0 | 0 | 0 | 3 | 4.0 |
 | Nature | journal | 0 | 0 | 0 | 1 | 4.0 |
@@ -41,8 +43,6 @@ Updated 2026-12-14 11:09 UTC. Seen: new articles in the source's feed. Written: 
 | Foreign Affairs | mag | 0 | 0 | 0 | 1 | 4.0 |
 | EFF | nl | 0 | 0 | 0 | 5 | 3.8 |
 | Nielsen Norman Group | mag | 0 | 0 | 0 | 1 | 4.0 |
-| Variety | news | 0 | 0 | 5 | 17 | 3.1 |
-| Billboard | news | 0 | 0 | 4 | 30 | 3.2 |
 | Game Developer | news | 0 | 0 | 0 | 3 | 4.0 |
 | Mongabay | news | 0 | 0 | 0 | 3 | 4.0 |
 | Universe Today | news | 0 | 0 | 0 | 8 | 3.9 |
@@ -59,9 +59,9 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 248 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 53 | 0 | 0 | 0 | – |
-| Investing.com | news | 18 | 0 | 0 | 0 | – |
+| Investing.com | news | 27 | 0 | 0 | 0 | – |
+| STAT | news | 5 | 0 | 0 | 0 | – |
 | InfoQ | news | 2 | 0 | 0 | 0 | – |
-| STAT | news | 2 | 0 | 0 | 0 | – |
 | ServeTheHome | news | 1 | 0 | 0 | 0 | – |
 | Carbon Brief | news | 1 | 0 | 0 | 0 | – |
 | AWS News Blog | eng | 0 | 0 | 0 | 0 | – |
