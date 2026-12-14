@@ -168,7 +168,7 @@ describe("quality bar", () => {
       topics: ["film"],
       run: async () => JSON.stringify(story)
     })
-    expect(out).toEqual({ story: null, skipped: "quality 2 (needs 3)" })
+    expect(out).toEqual({ story: null, skipped: "quality 2 (needs 4)" })
   })
 
   it("refuses a story body that's only a teaser", async () => {
@@ -257,5 +257,41 @@ describe("before publishing", () => {
       }
     })
     expect(calls).toBe(1)
+  })
+
+  it("film, music, games and art need a 4, and older grades there are checked again first", async () => {
+    const film = (id, extra) =>
+      entry({ ...FEED[0], id, topics: ["film"] }, extra)
+    expect(qualityProblem({ quality: 3, kind: "news", topics: ["film"] })).toBe(
+      "quality 3 (needs 4)"
+    )
+    // a creative story that also counts as tech keeps the usual bar
+    expect(
+      qualityProblem({
+        quality: 3,
+        kind: "news",
+        topics: ["games", "hardware"]
+      })
+    ).toBe("")
+    const state = {
+      stories: [
+        film("old", { quality: 3 }),
+        film("new", { quality: 3, rubric: 2 })
+      ]
+    }
+    expect(tidyFeed(state).map((s) => s.item.id)).toEqual(["old"])
+    const prompts = []
+    await gradeStories({
+      state,
+      limit: 5,
+      runner: async (prompt) => {
+        prompts.push(prompt)
+        return '{"quality": 4, "reason": "how it was made"}'
+      }
+    })
+    expect(prompts).toHaveLength(1)
+    expect(prompts[0]).toContain("trailers")
+    expect(state.stories[0]).toMatchObject({ quality: 4, rubric: 2 })
+    expect(tidyFeed(state).map((s) => s.item.id)).toEqual(["old"])
   })
 })

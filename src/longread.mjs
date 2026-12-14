@@ -21,6 +21,9 @@
  */
 import { extractArticle } from "./parse.mjs"
 import { likeness, sameEvent, similarity, titleWords } from "./filter.mjs"
+import { cleanGist } from "./gist.mjs"
+import { cleanShortTitle } from "./headline.mjs"
+import { isBaitTitle } from "./summarise.mjs"
 import {
   arxivId,
   candidateFigures,
@@ -309,19 +312,37 @@ export function storyMarkdown(story) {
 /** Puts the long read in place of the short summary; the id stays */
 export function applyLongRead(entry, story, { sources, figures = [] }) {
   const body = storyMarkdown(story)
+  const title = story.title
+  // the long read's short headline, or the one the story already had
+  const shortTitle =
+    cleanShortTitle(story.shortTitle, isBaitTitle) ?? entry.item.shortTitle
+  // the card's gist: the long read's; the short summary's would describe less
+  // than the story now says, so without one the story waits for gistStories
+  const gist = cleanGist(story.gist)
+  if (!gist) delete entry.item.gist
+  // the why-it-matters line: the long read's, or the one the short summary wrote
+  const why =
+    typeof story.whyItMatters === "string" &&
+    story.whyItMatters.trim() &&
+    story.whyItMatters.length <= 200
+      ? story.whyItMatters.trim()
+      : entry.item.whyItMatters ?? entry.article?.whyItMatters
   const readMinutes = Math.max(
     1,
     Math.round(words(storyText(story)) / WORDS_PER_MINUTE)
   )
   entry.item = {
     ...entry.item,
-    title: story.title,
+    title,
+    ...(shortTitle ? { shortTitle } : {}),
+    ...(why ? { whyItMatters: why } : {}),
+    ...(gist ? { gist } : {}),
     summary: story.short,
     readMinutes
   }
   entry.article = {
     ...entry.article,
-    title: story.title,
+    title,
     license: figures.length
       ? "Written by New Tab from the sources listed. Quotes belong to the people named; each figure is credited under it."
       : "Written by New Tab from the sources listed. Quotes belong to the people named.",

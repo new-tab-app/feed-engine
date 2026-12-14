@@ -12,6 +12,8 @@
  * appear in a source, every quote must appear word for word in a source, and
  * each section must be real prose, not a line or two.
  */
+import { GIST_FIELD } from "./gist.mjs"
+import { FULL_TITLE, HEADLINE_RULES, MAX_TITLE_WORDS } from "./headline.mjs"
 import { numbersIn, parseReply } from "./summarise.mjs"
 
 export const MIN_STORY_WORDS = 450
@@ -61,7 +63,8 @@ magazine news feature, not a list of facts.
 
 Reply with ONE JSON object and nothing else:
 {
-  "title": "plain, specific headline, max 90 characters, no clickbait",
+  "title": "${FULL_TITLE}",
+  "shortTitle": "the short headline for cards: at most ${MAX_TITLE_WORDS} words (rules below)",
   "short": "the standfirst: two sentences, max 260 characters, that make the reader want to read on",
   "sections": [
     {"heading": "", "body": "the opening: 2–3 paragraphs that put the reader in the story and say what happened"},
@@ -72,6 +75,8 @@ Reply with ONE JSON object and nothing else:
   "timeline": [{"when": "date or period, max 24 characters", "text": "what happened, max 120 characters"}] (3–5 steps, oldest first, only dates the sources give),
   "pullQuote": {"text": "a quote copied WORD FOR WORD from a source", "who": "who said it, with their role"},
   "remember": "one sentence the reader should still know tomorrow",
+  "gist": "${GIST_FIELD}",
+  "whyItMatters": "one sentence, max 160 characters, on who this affects and how",
   "sourcesUsed": [numbers of the SOURCES you drew on]${figuresField(figures)}
 }
 
@@ -94,6 +99,8 @@ Rules:
 - Neutral verbs. No loaded or war words (escalation, offensive, salvo, crackdown,
   sweeping, slams) unless quoted; no "severely", "entirely", "aggressive".
 - When sources give different figures, give both and who said each.
+
+${HEADLINE_RULES}
 
 SOURCES
 ${blocks}${figuresBlock(figures)}`
@@ -125,7 +132,10 @@ ${list}
 export function storyText(story) {
   return [
     story.title,
+    story.shortTitle,
     story.short,
+    story.whyItMatters,
+    story.gist,
     ...(story.sections ?? []).flatMap((s) => [s.heading, s.body]),
     story.stat ? `${story.stat.value} ${story.stat.label}` : "",
     ...(story.timeline ?? []).flatMap((t) => [t.when, t.text]),
