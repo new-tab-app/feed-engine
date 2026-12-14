@@ -1,35 +1,38 @@
 # Sources, last 7 days
 
-Updated 2026-12-14 08:43 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-14 11:09 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.AI | preprint | 350 | 2 | 0 | 3 | 4.0 |
+| YourStory | news | 11 | 1 | 0 | 7 | 3.1 |
+| MarketWatch | news | 4 | 1 | 0 | 2 | 3.5 |
 | NASA | gov | 3 | 1 | 0 | 7 | 3.4 |
-| IGN | news | 1 | 1 | 3 | 26 | 3.4 |
-| NDTV | news | 17 | 0 | 0 | 5 | 3.2 |
-| PC Gamer | news | 12 | 0 | 0 | 2 | 3.5 |
-| YourStory | news | 6 | 0 | 0 | 6 | 3.0 |
-| Inc42 | news | 5 | 0 | 0 | 13 | 3.9 |
-| Stereogum | mag | 4 | 0 | 0 | 2 | 3.0 |
+| The Record | news | 1 | 1 | 0 | 10 | 3.7 |
+| IGN | news | 1 | 1 | 11 | 18 | 3.5 |
+| NDTV | news | 34 | 0 | 0 | 5 | 3.2 |
+| PC Gamer | news | 12 | 0 | 1 | 1 | 3.0 |
+| Inc42 | news | 9 | 0 | 0 | 13 | 3.9 |
+| Deadline | news | 5 | 0 | 0 | 2 | 3.0 |
+| Stereogum | mag | 4 | 0 | 1 | 1 | 3.0 |
 | Kotaku | news | 4 | 0 | 0 | 2 | 3.5 |
 | Spaceflight Now | news | 3 | 0 | 0 | 1 | 3.0 |
-| Deadline | news | 3 | 0 | 0 | 2 | 3.0 |
+| The Hollywood Reporter | news | 3 | 0 | 1 | 17 | 3.2 |
+| Koimoi | news | 3 | 0 | 0 | 1 | – |
 | Simon Willison | nl | 2 | 0 | 0 | 3 | 3.3 |
+| BleepingComputer | news | 2 | 0 | 0 | 24 | 3.9 |
 | Dezeen | mag | 2 | 0 | 0 | 4 | 3.0 |
 | LWN.net | news | 1 | 0 | 0 | 3 | 3.7 |
-| Koimoi | news | 1 | 0 | 0 | 1 | – |
+| The Verge | news | 1 | 0 | 0 | 50 | 3.7 |
+| Pinkvilla | news | 1 | 0 | 0 | 1 | 3.0 |
 | Netflix TechBlog | eng | 0 | 0 | 0 | 2 | 3.5 |
 | Meta Engineering | eng | 0 | 0 | 0 | 2 | 3.0 |
 | Google Developers Blog | eng | 0 | 0 | 0 | 5 | 4.0 |
 | Cloudflare Blog | eng | 0 | 0 | 0 | 1 | 4.0 |
 | Kubernetes Blog | eng | 0 | 0 | 0 | 1 | 4.0 |
 | OpenAI | lab | 0 | 0 | 0 | 1 | 5.0 |
-| The Record | news | 0 | 0 | 0 | 9 | 3.7 |
-| BleepingComputer | news | 0 | 0 | 0 | 25 | 3.9 |
 | Schneier on Security | nl | 0 | 0 | 0 | 1 | 4.0 |
 | IEEE Spectrum | mag | 0 | 0 | 0 | 1 | 5.0 |
-| The Verge | news | 0 | 0 | 0 | 51 | 3.7 |
 | Ars Technica | news | 0 | 0 | 0 | 10 | 4.1 |
 | TechCrunch | news | 0 | 0 | 0 | 38 | 3.8 |
 | MIT Technology Review | mag | 0 | 0 | 0 | 3 | 4.0 |
@@ -38,16 +41,13 @@ Updated 2026-12-14 08:43 UTC. Seen: new articles in the source's feed. Written: 
 | Foreign Affairs | mag | 0 | 0 | 0 | 1 | 4.0 |
 | EFF | nl | 0 | 0 | 0 | 5 | 3.8 |
 | Nielsen Norman Group | mag | 0 | 0 | 0 | 1 | 4.0 |
-| Variety | news | 0 | 0 | 4 | 18 | 3.1 |
-| The Hollywood Reporter | news | 0 | 0 | 1 | 17 | 3.2 |
-| Billboard | news | 0 | 0 | 2 | 32 | 3.2 |
+| Variety | news | 0 | 0 | 5 | 17 | 3.1 |
+| Billboard | news | 0 | 0 | 4 | 30 | 3.2 |
 | Game Developer | news | 0 | 0 | 0 | 3 | 4.0 |
 | Mongabay | news | 0 | 0 | 0 | 3 | 4.0 |
 | Universe Today | news | 0 | 0 | 0 | 8 | 3.9 |
-| MarketWatch | news | 0 | 0 | 0 | 1 | 3.0 |
 | Artnet News | news | 0 | 0 | 0 | 1 | 3.0 |
 | designboom | mag | 0 | 0 | 0 | 1 | 3.0 |
-| Pinkvilla | news | 0 | 0 | 0 | 1 | 3.0 |
 | The Better India | news | 0 | 0 | 1 | 7 | 3.9 |
 | CNBC | news | 0 | 0 | 0 | 3 | 3.7 |
 
@@ -59,8 +59,9 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 248 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 53 | 0 | 0 | 0 | – |
-| Investing.com | news | 9 | 0 | 0 | 0 | – |
+| Investing.com | news | 18 | 0 | 0 | 0 | – |
 | InfoQ | news | 2 | 0 | 0 | 0 | – |
+| STAT | news | 2 | 0 | 0 | 0 | – |
 | ServeTheHome | news | 1 | 0 | 0 | 0 | – |
 | Carbon Brief | news | 1 | 0 | 0 | 0 | – |
 | AWS News Blog | eng | 0 | 0 | 0 | 0 | – |
@@ -97,7 +98,6 @@ Candidates to replace, or sources whose feed failed.
 | Science News | news | 0 | 0 | 0 | 0 | – |
 | Knowable Magazine | mag | 0 | 0 | 0 | 0 | – |
 | The Conversation | mag | 0 | 0 | 0 | 0 | – |
-| STAT | news | 0 | 0 | 0 | 0 | – |
 | In the Pipeline | nl | 0 | 0 | 0 | 0 | – |
 | World Health Organization | gov | 0 | 0 | 0 | 0 | – |
 | Canary Media | news | 0 | 0 | 0 | 0 | – |
