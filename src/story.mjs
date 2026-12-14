@@ -74,6 +74,7 @@ Reply with ONE JSON object and nothing else:
   "timeline": [{"when": "date or period, max 24 characters", "text": "what happened, max 120 characters"}] (3–5 steps, oldest first, only dates the sources give),
   "pullQuote": {"text": "a quote copied WORD FOR WORD from a source", "who": "who said it, with their role"},
   "remember": "one sentence the reader should still know tomorrow",
+  "whyItMatters": "one sentence, max 160 characters, on who this affects and how; shown under the headline on the card, so it must not repeat the headline",
   "sourcesUsed": [numbers of the SOURCES you drew on]${figuresField(figures)}
 }
 
@@ -129,7 +130,9 @@ ${list}
 export function storyText(story) {
   return [
     story.title,
+    story.shortTitle,
     story.short,
+    story.whyItMatters,
     ...(story.sections ?? []).flatMap((s) => [s.heading, s.body]),
     story.stat ? `${story.stat.value} ${story.stat.label}` : "",
     ...(story.timeline ?? []).flatMap((t) => [t.when, t.text]),

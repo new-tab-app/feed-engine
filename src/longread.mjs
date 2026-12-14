@@ -315,6 +315,13 @@ export function applyLongRead(entry, story, { sources, figures = [] }) {
   // the long read's short headline, or the one the story already had
   const shortTitle =
     cleanShortTitle(story.shortTitle, isBaitTitle) ?? entry.item.shortTitle
+  // the card's line: the long read's, or the one the short summary wrote
+  const why =
+    typeof story.whyItMatters === "string" &&
+    story.whyItMatters.trim() &&
+    story.whyItMatters.length <= 200
+      ? story.whyItMatters.trim()
+      : entry.item.whyItMatters ?? entry.article?.whyItMatters
   const readMinutes = Math.max(
     1,
     Math.round(words(storyText(story)) / WORDS_PER_MINUTE)
@@ -323,6 +330,7 @@ export function applyLongRead(entry, story, { sources, figures = [] }) {
     ...entry.item,
     title,
     ...(shortTitle ? { shortTitle } : {}),
+    ...(why ? { whyItMatters: why } : {}),
     summary: story.short,
     readMinutes
   }

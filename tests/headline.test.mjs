@@ -8,6 +8,7 @@ import {
   headlineWords,
   retitlePrompt
 } from "../src/headline.mjs"
+import { applyLongRead } from "../src/longread.mjs"
 import { assembleFeed, toFeedEntry } from "../src/publish.mjs"
 import { retitleStories } from "../src/run.mjs"
 import { cleanShortTitle } from "../src/headline.mjs"
@@ -199,6 +200,48 @@ describe("short headline and why it matters in the feed", () => {
     ).toBeUndefined()
     expect(cleanShortTitle("Shocking DNS news for Belgium", isBaitTitle)).toBe(
       undefined
+    )
+  })
+})
+
+describe("long reads keep the card's line and short headline", () => {
+  const long = {
+    title: "Cloudflare pulls its public DNS out of Belgium after a court order",
+    short: "Cloudflare is leaving.",
+    sections: [{ heading: "", body: "Text." }]
+  }
+  const entry = () => ({
+    item: {
+      id: "a",
+      title: "Old title",
+      shortTitle: "Belgium loses Cloudflare's free DNS",
+      summary: "s"
+    },
+    article: { whyItMatters: "Belgian devices may stop resolving sites." }
+  })
+
+  it("keeps the earlier ones when the long read sends none", () => {
+    const e = applyLongRead(entry(), long, { sources: [] })
+    expect(e.item.title).toBe(long.title)
+    expect(e.item.shortTitle).toBe("Belgium loses Cloudflare's free DNS")
+    expect(e.item.whyItMatters).toBe(
+      "Belgian devices may stop resolving sites."
+    )
+  })
+
+  it("uses the long read's own when they are good", () => {
+    const e = applyLongRead(
+      entry(),
+      {
+        ...long,
+        shortTitle: "Cloudflare quits Belgium's DNS",
+        whyItMatters: "Anyone in Belgium using 1.1.1.1 must switch."
+      },
+      { sources: [] }
+    )
+    expect(e.item.shortTitle).toBe("Cloudflare quits Belgium's DNS")
+    expect(e.item.whyItMatters).toBe(
+      "Anyone in Belgium using 1.1.1.1 must switch."
     )
   })
 })
