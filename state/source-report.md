@@ -1,25 +1,26 @@
 # Sources, last 7 days
 
-Updated 2026-12-14 18:37 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-14 20:37 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| TechCrunch | news | 7 | 3 | 0 | 41 | 3.8 |
+| TechCrunch | news | 12 | 4 | 0 | 42 | 3.8 |
+| The Verge | news | 11 | 3 | 2 | 44 | 3.6 |
 | arXiv cs.AI | preprint | 350 | 2 | 0 | 3 | 4.0 |
-| The Verge | news | 9 | 2 | 2 | 44 | 3.6 |
-| BleepingComputer | news | 7 | 2 | 0 | 26 | 4.0 |
-| Inc42 | news | 21 | 1 | 0 | 14 | 3.9 |
+| Ars Technica | news | 10 | 2 | 0 | 12 | 4.2 |
+| BleepingComputer | news | 8 | 2 | 0 | 26 | 4.0 |
+| IGN | news | 23 | 1 | 19 | 10 | 3.5 |
+| Inc42 | news | 23 | 1 | 0 | 14 | 3.9 |
+| MarketWatch | news | 20 | 1 | 0 | 2 | 3.5 |
 | YourStory | news | 19 | 1 | 0 | 7 | 3.1 |
-| IGN | news | 17 | 1 | 19 | 10 | 3.5 |
-| MarketWatch | news | 14 | 1 | 0 | 2 | 3.5 |
-| Ars Technica | news | 7 | 1 | 0 | 11 | 4.2 |
-| The Record | news | 6 | 1 | 0 | 7 | 4.0 |
-| NASA | gov | 3 | 1 | 0 | 6 | 3.5 |
-| NDTV | news | 57 | 0 | 0 | 5 | 3.2 |
-| Variety | news | 29 | 0 | 12 | 10 | 3.1 |
-| Deadline | news | 26 | 0 | 1 | 1 | 3.0 |
-| The Hollywood Reporter | news | 22 | 0 | 5 | 13 | 3.5 |
-| Billboard | news | 20 | 0 | 14 | 20 | 3.4 |
+| The Record | news | 7 | 1 | 0 | 7 | 4.0 |
+| OpenAI | lab | 3 | 1 | 0 | 2 | 4.5 |
+| NASA | gov | 3 | 1 | 0 | 5 | 3.6 |
+| NDTV | news | 67 | 0 | 0 | 5 | 3.2 |
+| Variety | news | 34 | 0 | 12 | 10 | 3.1 |
+| Deadline | news | 34 | 0 | 1 | 1 | 3.0 |
+| Billboard | news | 29 | 0 | 14 | 20 | 3.4 |
+| The Hollywood Reporter | news | 26 | 0 | 5 | 13 | 3.5 |
 | PC Gamer | news | 12 | 0 | 1 | 1 | 3.0 |
 | Koimoi | news | 9 | 0 | 0 | 1 | – |
 | Mongabay | news | 7 | 0 | 0 | 3 | 4.0 |
@@ -30,7 +31,6 @@ Updated 2026-12-14 18:37 UTC. Seen: new articles in the source's feed. Written: 
 | Kotaku | news | 4 | 0 | 1 | 1 | 4.0 |
 | Spaceflight Now | news | 3 | 0 | 0 | 1 | 3.0 |
 | Simon Willison | nl | 2 | 0 | 0 | 3 | 3.3 |
-| OpenAI | lab | 2 | 0 | 0 | 1 | 5.0 |
 | Dezeen | mag | 2 | 0 | 0 | 4 | 3.0 |
 | Universe Today | news | 2 | 0 | 0 | 8 | 3.9 |
 | LWN.net | news | 1 | 0 | 0 | 2 | 4.0 |
@@ -56,9 +56,9 @@ Candidates to replace, or sources whose feed failed.
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 248 | 0 | 0 | 0 | – |
+| Investing.com | news | 61 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 53 | 0 | 0 | 0 | – |
-| Investing.com | news | 53 | 0 | 0 | 0 | – |
-| STAT | news | 11 | 0 | 0 | 0 | – |
+| STAT | news | 12 | 0 | 0 | 0 | – |
 | Sifted | news | 5 | 0 | 0 | 0 | – |
 | Creative Boom | mag | 4 | 0 | 0 | 0 | – |
 | The Art Newspaper | news | 3 | 0 | 0 | 0 | – |
