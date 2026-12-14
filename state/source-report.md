@@ -1,47 +1,46 @@
 # Sources, last 7 days
 
-Updated 2026-12-14 16:53 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-14 18:37 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
+| TechCrunch | news | 7 | 3 | 0 | 41 | 3.8 |
 | arXiv cs.AI | preprint | 350 | 2 | 0 | 3 | 4.0 |
+| The Verge | news | 9 | 2 | 2 | 44 | 3.6 |
 | BleepingComputer | news | 7 | 2 | 0 | 26 | 4.0 |
-| TechCrunch | news | 3 | 2 | 0 | 40 | 3.8 |
-| Inc42 | news | 20 | 1 | 0 | 14 | 3.9 |
+| Inc42 | news | 21 | 1 | 0 | 14 | 3.9 |
 | YourStory | news | 19 | 1 | 0 | 7 | 3.1 |
+| IGN | news | 17 | 1 | 19 | 10 | 3.5 |
 | MarketWatch | news | 14 | 1 | 0 | 2 | 3.5 |
-| The Record | news | 5 | 1 | 0 | 7 | 4.0 |
-| Ars Technica | news | 3 | 1 | 0 | 11 | 4.2 |
-| NASA | gov | 3 | 1 | 0 | 7 | 3.4 |
-| IGN | news | 3 | 1 | 19 | 10 | 3.5 |
-| NDTV | news | 47 | 0 | 0 | 5 | 3.2 |
-| Variety | news | 19 | 0 | 12 | 10 | 3.1 |
-| Deadline | news | 16 | 0 | 1 | 1 | 3.0 |
-| The Hollywood Reporter | news | 14 | 0 | 5 | 13 | 3.5 |
-| Billboard | news | 13 | 0 | 14 | 20 | 3.4 |
+| Ars Technica | news | 7 | 1 | 0 | 11 | 4.2 |
+| The Record | news | 6 | 1 | 0 | 7 | 4.0 |
+| NASA | gov | 3 | 1 | 0 | 6 | 3.5 |
+| NDTV | news | 57 | 0 | 0 | 5 | 3.2 |
+| Variety | news | 29 | 0 | 12 | 10 | 3.1 |
+| Deadline | news | 26 | 0 | 1 | 1 | 3.0 |
+| The Hollywood Reporter | news | 22 | 0 | 5 | 13 | 3.5 |
+| Billboard | news | 20 | 0 | 14 | 20 | 3.4 |
 | PC Gamer | news | 12 | 0 | 1 | 1 | 3.0 |
-| Koimoi | news | 8 | 0 | 0 | 1 | – |
+| Koimoi | news | 9 | 0 | 0 | 1 | – |
 | Mongabay | news | 7 | 0 | 0 | 3 | 4.0 |
 | designboom | mag | 6 | 0 | 0 | 1 | 3.0 |
 | The Better India | news | 6 | 0 | 1 | 7 | 3.9 |
-| The Verge | news | 4 | 0 | 2 | 45 | 3.6 |
+| Pinkvilla | news | 5 | 0 | 0 | 1 | 3.0 |
 | Stereogum | mag | 4 | 0 | 1 | 1 | 3.0 |
 | Kotaku | news | 4 | 0 | 1 | 1 | 4.0 |
-| Pinkvilla | news | 4 | 0 | 0 | 1 | 3.0 |
 | Spaceflight Now | news | 3 | 0 | 0 | 1 | 3.0 |
 | Simon Willison | nl | 2 | 0 | 0 | 3 | 3.3 |
+| OpenAI | lab | 2 | 0 | 0 | 1 | 5.0 |
 | Dezeen | mag | 2 | 0 | 0 | 4 | 3.0 |
 | Universe Today | news | 2 | 0 | 0 | 8 | 3.9 |
-| LWN.net | news | 1 | 0 | 0 | 3 | 3.7 |
-| Netflix TechBlog | eng | 0 | 0 | 0 | 2 | 3.5 |
-| Meta Engineering | eng | 0 | 0 | 0 | 2 | 3.0 |
+| LWN.net | news | 1 | 0 | 0 | 2 | 4.0 |
+| Netflix TechBlog | eng | 0 | 0 | 0 | 1 | 4.0 |
 | Google Developers Blog | eng | 0 | 0 | 0 | 5 | 4.0 |
 | Cloudflare Blog | eng | 0 | 0 | 0 | 1 | 4.0 |
 | Kubernetes Blog | eng | 0 | 0 | 0 | 1 | 4.0 |
-| OpenAI | lab | 0 | 0 | 0 | 1 | 5.0 |
 | Schneier on Security | nl | 0 | 0 | 0 | 1 | 4.0 |
 | IEEE Spectrum | mag | 0 | 0 | 0 | 1 | 5.0 |
-| MIT Technology Review | mag | 0 | 0 | 0 | 3 | 4.0 |
+| MIT Technology Review | mag | 0 | 0 | 0 | 2 | 4.0 |
 | Nature | journal | 0 | 0 | 0 | 1 | 4.0 |
 | SpaceNews | news | 0 | 0 | 0 | 1 | 4.0 |
 | Foreign Affairs | mag | 0 | 0 | 0 | 1 | 4.0 |
@@ -50,7 +49,7 @@ Updated 2026-12-14 16:53 UTC. Seen: new articles in the source's feed. Written: 
 | Game Developer | news | 0 | 0 | 0 | 3 | 4.0 |
 | CNBC | news | 0 | 0 | 0 | 3 | 3.7 |
 
-## Nothing written (79)
+## Nothing written (80)
 
 Candidates to replace, or sources whose feed failed.
 
@@ -58,8 +57,8 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 248 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 53 | 0 | 0 | 0 | – |
-| Investing.com | news | 45 | 0 | 0 | 0 | – |
-| STAT | news | 9 | 0 | 0 | 0 | – |
+| Investing.com | news | 53 | 0 | 0 | 0 | – |
+| STAT | news | 11 | 0 | 0 | 0 | – |
 | Sifted | news | 5 | 0 | 0 | 0 | – |
 | Creative Boom | mag | 4 | 0 | 0 | 0 | – |
 | The Art Newspaper | news | 3 | 0 | 0 | 0 | – |
@@ -72,6 +71,7 @@ Candidates to replace, or sources whose feed failed.
 | Inside Climate News | news | 1 | 0 | 0 | 0 | – |
 | Yale Environment 360 | mag | 1 | 0 | 0 | 0 | – |
 | Colossal | mag | 1 | 0 | 0 | 0 | – |
+| Meta Engineering | eng | 0 | 0 | 0 | 0 | – |
 | AWS News Blog | eng | 0 | 0 | 0 | 0 | – |
 | GitHub Blog | eng | 0 | 0 | 0 | 0 | – |
 | Stripe Blog | eng | 0 | 0 | 0 | 0 | – |
