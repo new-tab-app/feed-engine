@@ -36,11 +36,25 @@ import {
 } from "./filter.mjs"
 import { cleanGist, gistPrompt } from "./gist.mjs"
 import { cleanShortTitle, fitsHeadline, retitlePrompt } from "./headline.mjs"
-import { gradeOf, gradePrompt, qualityProblem } from "./quality.mjs"
+import {
+  gradeOf,
+  gradePrompt,
+  needsGrade,
+  qualityProblem,
+  RUBRIC_VERSION
+} from "./quality.mjs"
 import { createFetcher, mapLimit } from "./http.mjs"
 import { extractArticle, limitWords, parseFeed } from "./parse.mjs"
 import { assembleFeed, gitPublish, toFeedEntry, writeSite } from "./publish.mjs"
 import { balancePicks } from "./channels.mjs"
+import { storySourceId } from "./origin.mjs"
+import {
+  countSource,
+  countWritten,
+  pruneDaily,
+  sourceReport,
+  withinDailyCaps
+} from "./daily.mjs"
 import { hiddenIds, isPending, renderReview } from "./review.mjs"
 import { writeDrafts } from "./social.mjs"
 import {
@@ -151,6 +165,12 @@ async function collect({ sources, state, fetcher, log, now }) {
     const age = now - (Date.parse(e.publishedAt) || now)
     if (!url || state.seen[url] || age > MAX_AGE_MS || ignoreReason(e)) continue
     state.seen[url] = new Date(now).toISOString()
+    countSource(
+      state,
+      new Date(now).toISOString().slice(0, 10),
+      e.source.id,
+      "seen"
+    )
     fresh.push({
       url,
       title: e.title,
@@ -158,6 +178,7 @@ async function collect({ sources, state, fetcher, log, now }) {
       publishedAt: e.publishedAt || new Date(now).toISOString(),
       source: e.source.name,
       sourceId: e.source.id,
+      sourceKind: e.source.kind,
       tier: e.source.tier,
       topics: e.source.topics,
       ...(e.source.region ? { region: e.source.region } : {}),
@@ -304,6 +325,7 @@ async function write({
     made.push({
       ...toFeedEntry(id, c, story, page, found ?? undefined),
       score: c.score,
+      sourceId: c.sourceId,
       // the site's own headline, kept in the state only: the last resort when
       // a short headline can't be written
       ...(story.title !== c.title ? { originalTitle: c.title } : {}),
@@ -316,7 +338,9 @@ async function write({
       ...(story.imageQuery ? { imageQuery: story.imageQuery } : {}),
       ...(found?.imageSource === "ai" ? { aiKeyedV4: true } : {}),
       ...(found?.imageOrigin ? { imageOrigin: found.imageOrigin } : {}),
-      ...(story.quality ? { quality: story.quality } : {}),
+      ...(story.quality
+        ? { quality: story.quality, rubric: RUBRIC_VERSION }
+        : {}),
       ...(found ? {} : { pictureTries: 1 }),
       ...(c.rights ? { rights: c.rights } : {}),
       ...(c.coverage?.length ? { coverage: c.coverage.slice(0, 10) } : {})
@@ -395,7 +419,9 @@ export async function upgradeExcerpts({
         : {},
       found?.imageSource === "ai" ? { aiKeyedV4: true } : {},
       found?.imageOrigin ? { imageOrigin: found.imageOrigin } : {},
-      out.story.quality ? { quality: out.story.quality } : {},
+      out.story.quality
+        ? { quality: out.story.quality, rubric: RUBRIC_VERSION }
+        : {},
       found ? {} : { pictureTries: (entry.pictureTries ?? 0) + 1 }
     )
     upgraded++
@@ -588,6 +614,13 @@ export async function gistStories({
 /** Tries per story at grading before giving up on it */
 export const MAX_GRADE_TRIES = 3
 
+/** No more tries: grading (or grading again) failed too often */
+function gaveUpGrading(s) {
+  return gradeOf(s.quality)
+    ? (s.regradeTries ?? 0) >= MAX_GRADE_TRIES
+    : (s.gradeTries ?? 0) >= MAX_GRADE_TRIES
+}
+
 /**
  * Stories published before grading (and upgraded excerpts without a grade)
  * get one from a short prompt, newest first. Weak ones are dropped by tidyFeed.
@@ -603,17 +636,14 @@ export async function gradeStories({
   if (!runner || limit <= 0) return 0
   const excerpt = (s) => s.article?.license?.startsWith("Excerpt")
   const ungraded = state.stories
-    .filter(
-      (s) =>
-        !gradeOf(s.quality) &&
-        !excerpt(s) &&
-        (s.gradeTries ?? 0) < MAX_GRADE_TRIES
-    )
+    .filter((s) => needsGrade(s) && !excerpt(s) && !gaveUpGrading(s))
     .sort((a, b) => b.item.publishedAt.localeCompare(a.item.publishedAt))
     .slice(0, limit)
   let graded = 0
   for (const entry of ungraded) {
-    entry.gradeTries = (entry.gradeTries ?? 0) + 1
+    const again = Boolean(gradeOf(entry.quality))
+    if (again) entry.regradeTries = (entry.regradeTries ?? 0) + 1
+    else entry.gradeTries = (entry.gradeTries ?? 0) + 1
     try {
       const reply = parseReply(
         await runner(
@@ -622,7 +652,8 @@ export async function gradeStories({
             summary: entry.item.summary,
             body: entry.article?.body,
             source: entry.item.source,
-            kind: entry.item.kind
+            kind: entry.item.kind,
+            topics: entry.item.topics
           }),
           { command: config.claudeCommand, model }
         )
@@ -630,8 +661,9 @@ export async function gradeStories({
       const grade = gradeOf(reply?.quality)
       if (!grade) continue
       entry.quality = grade
+      entry.rubric = RUBRIC_VERSION
       graded++
-      log(`  graded ${grade}: ${entry.item.id}`)
+      log(`  ${again ? "regraded" : "graded"} ${grade}: ${entry.item.id}`)
     } catch (error) {
       log(`  grading failed: ${entry.item.id} (${error.message})`)
       if (error.message.startsWith("rate limited")) break
@@ -646,13 +678,25 @@ export async function gradeStories({
  * state to be summarised later but are only shown when there's no summariser.
  * Returns the stories to publish.
  */
-export function tidyFeed(state, { showExcerpts = false, log = () => {} } = {}) {
-  const weak = state.stories.filter((s) =>
-    qualityProblem({ quality: s.quality, kind: s.item.kind })
+export function tidyFeed(
+  state,
+  { showExcerpts = false, log = () => {}, now = Date.now() } = {}
+) {
+  // a creative story graded before the creative bar waits to be graded again
+  const weak = state.stories.filter(
+    (s) =>
+      qualityProblem({ quality: s.quality, ...s.item }) &&
+      !(needsGrade(s) && !gaveUpGrading(s))
   )
   for (const s of weak) {
+    countSource(
+      state,
+      new Date(now).toISOString().slice(0, 10),
+      storySourceId(s),
+      "removed"
+    )
     log(
-      `  removed (${qualityProblem({ quality: s.quality, kind: s.item.kind })}): ${s.item.id}`
+      `  removed (${qualityProblem({ quality: s.quality, ...s.item })}): ${s.item.id}`
     )
   }
   const strong = state.stories.filter((s) => !weak.includes(s))
@@ -891,7 +935,12 @@ export async function main(argv = process.argv.slice(2)) {
       }
       return !twin
     })
-    const picks = balancePicks(unseen, room)
+    // no outlet takes over a day, and film, music, games and art get a few strong stories
+    const capped = withinDailyCaps(unseen, state, day, {
+      perSource: config.perSourcePerDay,
+      perCreative: config.creativePerChannelPerDay
+    })
+    const picks = balancePicks(capped, room)
     log(`${fresh.length} new articles, ${picks.length} picked`)
     if (opts.dryRun) {
       for (const p of picks)
@@ -937,6 +986,7 @@ export async function main(argv = process.argv.slice(2)) {
     })
     if (upgraded) log(`${upgraded} excerpts replaced with summaries`)
     state.writes[day] = doneToday + made.length + upgraded
+    countWritten(state, day, made)
     const tagged = await retagStories({
       state,
       limit: config.retagPerRun,
@@ -1023,7 +1073,9 @@ export async function main(argv = process.argv.slice(2)) {
       log
     })
     if (pictured) log(`${pictured} older stories got a picture`)
-    const shown = tidyFeed(state, { showExcerpts: !runner, log })
+    const shown = tidyFeed(state, { showExcerpts: !runner, log, now })
+    pruneDaily(state, now)
+    writeFileSync(join(home, "source-report.md"), sourceReport(state, all, now))
     for (const file of writeDrafts(home, shown, state.social, config)) {
       log(`Social drafts: ${file}`)
     }

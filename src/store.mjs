@@ -65,6 +65,10 @@ export const DEFAULT_CONFIG = {
   maxWritesPerRun: 15,
   maxWritesPerDay: 120,
   perSource: 3,
+  /** Stories a day from one source, so no outlet takes over the feed */
+  perSourcePerDay: 4,
+  /** Stories a day in each of Art, Movies & TV, Music and Games */
+  creativePerChannelPerDay: 4,
   /** Folder of your clone of the gh-pages branch */
   feedRepoDir: "",
   siteUrl: "https://new-tab-app.github.io/feed-engine",

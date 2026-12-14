@@ -4,6 +4,8 @@
  * merge the same story from several sites, and rank what's left.
  */
 
+import { ORIGIN_POINTS, originOf } from "./origin.mjs"
+
 const TRACKING = /^(utm_|fbclid$|gclid$|mc_|ref$|ref_src$|cmpid$|s_cid$)/i
 
 /** One spelling per link: https, no www, no tracking, no trailing slash or hash */
@@ -37,11 +39,34 @@ const IGNORE_TITLE = [
   /^\s*(the\s+)?best\s+.+\s+(to buy|for \d{4})\b/i
 ]
 
+/**
+ * Film, TV, music and games headlines that are noise however they're written
+ * up (the quality bar catches the rest, at the cost of a summary)
+ */
+const CREATIVE_NOISE = [
+  /\bbox[- ]office\b/i,
+  /\b(trailer|teaser|first look|poster|sneak peek)\b/i,
+  /\b(hot 100|billboard 200|global 200|chart (debut|recap)|tops? the charts?)\b/i,
+  /\bhospitali[sz]ed\b/i,
+  /\b(renewed|cancell?ed) (for|after) (a )?(season|second|third)/i,
+  /\bfans (choose|pick|vote)\b/i,
+  /\b(nominations|nominees)\b.*\b(list|full|announced)\b/i,
+  /\b(release date|premiere date|casting|cast as|joins (the )?cast)\b/i
+]
+const CREATIVE_SOURCE_TOPICS = ["film", "music", "games", "art"]
+
 /** Why an entry is skipped, or "" to keep it */
 export function ignoreReason(entry) {
   const title = entry.title ?? ""
   if (title.length < 12) {
     return "title too short"
+  }
+  const topics = entry.source?.topics ?? []
+  const creative =
+    topics.length > 0 && topics.every((t) => CREATIVE_SOURCE_TOPICS.includes(t))
+  const noise = creative && CREATIVE_NOISE.find((re) => re.test(title))
+  if (noise) {
+    return `noise in film, music or games (${noise.source.slice(2, 30)}…)`
   }
   const hit = IGNORE_TITLE.find((re) => re.test(title))
   if (hit) {
@@ -319,8 +344,9 @@ export function dropTwins(stories) {
 const TIER_POINTS = { S: 0, A: 30, B: 20, C: 10 }
 
 /**
- * Higher is better. Fresh, from a strong source, covered elsewhere, discussed
- * on Hacker News, and with real text to summarise.
+ * Higher is better. Fresh, from a strong source, from the people who did the
+ * work rather than a report on it, covered elsewhere, discussed on Hacker
+ * News, and with real text to summarise.
  */
 export function score(c, now = Date.now()) {
   const ageHours = Math.max(
@@ -332,7 +358,12 @@ export function score(c, now = Date.now()) {
   const hn = c.hnPoints ? Math.min(25, Math.log2(1 + c.hnPoints) * 3) : 0
   const substance = Math.min(15, (c.description?.length ?? 0) / 40)
   return Math.round(
-    (TIER_POINTS[c.tier] ?? 10) + freshness + coverage + hn + substance
+    (TIER_POINTS[c.tier] ?? 10) +
+      (ORIGIN_POINTS[originOf(c.sourceKind)] ?? 0) +
+      freshness +
+      coverage +
+      hn +
+      substance
   )
 }
 

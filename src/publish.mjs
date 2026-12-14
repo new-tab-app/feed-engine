@@ -21,6 +21,7 @@ import { fileURLToPath } from "node:url"
 
 import { buildFeed } from "./feed-build.mjs"
 import { renderLab } from "./lab.mjs"
+import { originOf, storyOrigin } from "./origin.mjs"
 import { tagList } from "./tags.mjs"
 import {
   renderAbout,
@@ -72,6 +73,9 @@ export function toFeedEntry(id, candidate, story, page, found) {
     readMinutes,
     pick: false,
     kind: story.kind,
+    ...(originOf(candidate.sourceKind)
+      ? { origin: originOf(candidate.sourceKind) }
+      : {}),
     cover,
     ...(story.tags && Object.keys(story.tags).length
       ? { tags: tagList(story.tags) }
@@ -117,7 +121,13 @@ export function assembleFeed(stories, feedDir, now = new Date()) {
       taken.add(s.item.id)
       // stories from before the card showed it carry the line in the article only
       const why = s.item.whyItMatters ?? s.article?.whyItMatters
-      items.push({ ...s.item, ...(why ? { whyItMatters: why } : {}) })
+      // stories from before origins were stored take their source's
+      const origin = storyOrigin(s)
+      items.push({
+        ...s.item,
+        ...(why ? { whyItMatters: why } : {}),
+        ...(origin ? { origin } : {})
+      })
       articles[s.item.id] = s.article
     }
   }
