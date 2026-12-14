@@ -20,6 +20,7 @@ import {
   qualityProblem
 } from "./quality.mjs"
 import { normaliseTags, tagsPrompt } from "./tags.mjs"
+import { GIST_FIELD, cleanGist } from "./gist.mjs"
 import {
   FULL_TITLE,
   HEADLINE_RULES,
@@ -105,7 +106,8 @@ Reply with ONE JSON object and nothing else:
   "shortTitle": "the short headline for cards: at most ${MAX_TITLE_WORDS} words (rules below)",
   "summary": "one or two sentences, max 260 characters: the point of the story, not the announcement",
   "body": "150–300 words, plain Markdown, no headings, in the order below",
-  "whyItMatters": "one sentence, max 160 characters, on who this affects and how; shown under the headline on the card, so it must not repeat the headline",
+  "gist": "${GIST_FIELD}",
+  "whyItMatters": "one sentence, max 160 characters, on who this affects and how",
   "keyFacts": ["2 to 4 short facts taken from the article"],
   "kind": one of ${JSON.stringify(KINDS)},
   "topics": 1 or 2 of ${JSON.stringify(topics)},
@@ -203,6 +205,7 @@ export function inventedNumbers(story, sourceText) {
     story.summary,
     story.body,
     story.whyItMatters,
+    story.gist,
     story.social?.line,
     ...(story.keyFacts ?? []),
     ...(story.chart?.bars ?? []).map((b) => String(b.value))
@@ -370,6 +373,9 @@ export async function summarise(
   // before the feed is published (retitleStories)
   story.shortTitle = cleanShortTitle(story.shortTitle, isBaitTitle)
   if (!story.shortTitle) delete story.shortTitle
+  // a gist of the wrong length is written later (gistStories)
+  story.gist = cleanGist(story.gist)
+  if (!story.gist) delete story.gist
   const invented = inventedNumbers(
     story,
     [

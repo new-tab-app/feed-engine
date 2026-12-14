@@ -63,6 +63,7 @@ export function toFeedEntry(id, candidate, story, page, found) {
     ...(story.shortTitle ? { shortTitle: story.shortTitle } : {}),
     summary: story.summary,
     ...(story.whyItMatters ? { whyItMatters: story.whyItMatters } : {}),
+    ...(story.gist ? { gist: story.gist } : {}),
     topics: story.topics,
     source: candidate.source,
     image: picture.image ?? "",

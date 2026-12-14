@@ -12,6 +12,7 @@
  * appear in a source, every quote must appear word for word in a source, and
  * each section must be real prose, not a line or two.
  */
+import { GIST_FIELD } from "./gist.mjs"
 import { FULL_TITLE, HEADLINE_RULES, MAX_TITLE_WORDS } from "./headline.mjs"
 import { numbersIn, parseReply } from "./summarise.mjs"
 
@@ -74,7 +75,8 @@ Reply with ONE JSON object and nothing else:
   "timeline": [{"when": "date or period, max 24 characters", "text": "what happened, max 120 characters"}] (3–5 steps, oldest first, only dates the sources give),
   "pullQuote": {"text": "a quote copied WORD FOR WORD from a source", "who": "who said it, with their role"},
   "remember": "one sentence the reader should still know tomorrow",
-  "whyItMatters": "one sentence, max 160 characters, on who this affects and how; shown under the headline on the card, so it must not repeat the headline",
+  "gist": "${GIST_FIELD}",
+  "whyItMatters": "one sentence, max 160 characters, on who this affects and how",
   "sourcesUsed": [numbers of the SOURCES you drew on]${figuresField(figures)}
 }
 
@@ -133,6 +135,7 @@ export function storyText(story) {
     story.shortTitle,
     story.short,
     story.whyItMatters,
+    story.gist,
     ...(story.sections ?? []).flatMap((s) => [s.heading, s.body]),
     story.stat ? `${story.stat.value} ${story.stat.label}` : "",
     ...(story.timeline ?? []).flatMap((t) => [t.when, t.text]),

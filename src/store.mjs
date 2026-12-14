@@ -55,6 +55,8 @@ export const DEFAULT_CONFIG = {
   gradePerRun: 15,
   /** Headlines over ten words shortened per run, in one batched prompt */
   retitlePerRun: 20,
+  /** Older stories given a card gist per run, in one batched prompt */
+  gistPerRun: 8,
   /** The day's strongest stories rewritten from several sources (longread.mjs) */
   longReadsPerRun: 2,
   longReadsPerDay: 12,

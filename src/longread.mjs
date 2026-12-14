@@ -21,6 +21,7 @@
  */
 import { extractArticle } from "./parse.mjs"
 import { likeness, sameEvent, similarity, titleWords } from "./filter.mjs"
+import { cleanGist } from "./gist.mjs"
 import { cleanShortTitle } from "./headline.mjs"
 import { isBaitTitle } from "./summarise.mjs"
 import {
@@ -315,7 +316,11 @@ export function applyLongRead(entry, story, { sources, figures = [] }) {
   // the long read's short headline, or the one the story already had
   const shortTitle =
     cleanShortTitle(story.shortTitle, isBaitTitle) ?? entry.item.shortTitle
-  // the card's line: the long read's, or the one the short summary wrote
+  // the card's gist: the long read's; the short summary's would describe less
+  // than the story now says, so without one the story waits for gistStories
+  const gist = cleanGist(story.gist)
+  if (!gist) delete entry.item.gist
+  // the why-it-matters line: the long read's, or the one the short summary wrote
   const why =
     typeof story.whyItMatters === "string" &&
     story.whyItMatters.trim() &&
@@ -331,6 +336,7 @@ export function applyLongRead(entry, story, { sources, figures = [] }) {
     title,
     ...(shortTitle ? { shortTitle } : {}),
     ...(why ? { whyItMatters: why } : {}),
+    ...(gist ? { gist } : {}),
     summary: story.short,
     readMinutes
   }

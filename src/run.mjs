@@ -34,6 +34,7 @@ import {
   relatedStories,
   storyId
 } from "./filter.mjs"
+import { cleanGist, gistPrompt } from "./gist.mjs"
 import { cleanShortTitle, fitsHeadline, retitlePrompt } from "./headline.mjs"
 import { gradeOf, gradePrompt, qualityProblem } from "./quality.mjs"
 import { createFetcher, mapLimit } from "./http.mjs"
@@ -527,6 +528,63 @@ export async function retitleStories({
   return fixed
 }
 
+/** Tries per story at a gist before giving up (the card shows the summary) */
+export const MAX_GIST_TRIES = 3
+
+/**
+ * Stories without a card gist (from before gists, long reads that sent none,
+ * or a reply of the wrong length) get one from our own text: up to `limit`
+ * stories, newest first, in ONE prompt. A gist must be 45–110 words and use
+ * no number the story doesn't. Excerpts are left until they have a summary.
+ */
+export async function gistStories({
+  state,
+  limit,
+  runner,
+  model,
+  config = {},
+  log = () => {}
+}) {
+  if (!runner || limit <= 0) return 0
+  const due = state.stories
+    .filter(
+      (s) =>
+        !s.item.gist &&
+        !s.article?.license?.startsWith("Excerpt") &&
+        (s.gistTries ?? 0) < MAX_GIST_TRIES
+    )
+    .sort((a, b) => b.item.publishedAt.localeCompare(a.item.publishedAt))
+    .slice(0, limit)
+  if (!due.length) return 0
+  for (const entry of due) entry.gistTries = (entry.gistTries ?? 0) + 1
+  const textOf = (s) =>
+    [s.item.summary, s.article?.body].filter(Boolean).join("\n\n")
+  let reply
+  try {
+    reply = parseReply(
+      await runner(
+        gistPrompt(due.map((s) => ({ title: s.item.title, text: textOf(s) }))),
+        { command: config.claudeCommand, model }
+      )
+    )
+  } catch (error) {
+    log(`  gists failed (${error.message})`)
+    return 0
+  }
+  let written = 0
+  for (const g of Array.isArray(reply?.gists) ? reply.gists : []) {
+    const entry = due[Number(g?.n) - 1]
+    const gist = cleanGist(g?.gist)
+    if (!entry || !gist) continue
+    const known = `${entry.item.title} ${textOf(entry)}`
+    if (inventedNumbers({ summary: gist }, known).length) continue
+    entry.item.gist = gist
+    delete entry.gistTries
+    written++
+  }
+  return written
+}
+
 /** Tries per story at grading before giving up on it */
 export const MAX_GRADE_TRIES = 3
 
@@ -935,6 +993,15 @@ export async function main(argv = process.argv.slice(2)) {
       log
     })
     if (retitled) log(`${retitled} short headlines written`)
+    const gisted = await gistStories({
+      state,
+      limit: config.gistPerRun,
+      runner,
+      model: runner === runGemini ? config.geminiModel : config.model,
+      config,
+      log
+    })
+    if (gisted) log(`${gisted} card gists written`)
     if (opts.publish && config.feedRepoDir) {
       await localiseImages({
         state,
