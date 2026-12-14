@@ -12,7 +12,7 @@
  * appear in a source, every quote must appear word for word in a source, and
  * each section must be real prose, not a line or two.
  */
-import { HEADLINE_RULES, MAX_TITLE_WORDS } from "./headline.mjs"
+import { FULL_TITLE, HEADLINE_RULES, MAX_TITLE_WORDS } from "./headline.mjs"
 import { numbersIn, parseReply } from "./summarise.mjs"
 
 export const MIN_STORY_WORDS = 450
@@ -62,7 +62,8 @@ magazine news feature, not a list of facts.
 
 Reply with ONE JSON object and nothing else:
 {
-  "title": "the headline: at most ${MAX_TITLE_WORDS} words (rules below)",
+  "title": "${FULL_TITLE}",
+  "shortTitle": "the short headline for cards: at most ${MAX_TITLE_WORDS} words (rules below)",
   "short": "the standfirst: two sentences, max 260 characters, that make the reader want to read on",
   "sections": [
     {"heading": "", "body": "the opening: 2–3 paragraphs that put the reader in the story and say what happened"},

@@ -34,7 +34,7 @@ import {
   relatedStories,
   storyId
 } from "./filter.mjs"
-import { fitsHeadline, retitlePrompt } from "./headline.mjs"
+import { cleanShortTitle, fitsHeadline, retitlePrompt } from "./headline.mjs"
 import { gradeOf, gradePrompt, qualityProblem } from "./quality.mjs"
 import { createFetcher, mapLimit } from "./http.mjs"
 import { extractArticle, limitWords, parseFeed } from "./parse.mjs"
@@ -457,14 +457,16 @@ export async function retagStories({
   return tagged
 }
 
-/** Tries per story at a shorter headline before keeping the original */
+/** Tries per story at a short headline before using the site's own */
 export const MAX_RETITLE_TRIES = 3
 
 /**
- * Headlines over ten words get a shorter one: up to `limit` stories, newest
- * first, in ONE prompt. A new headline must fit, must not be bait, and may use
- * no number the story doesn't. After three failed tries the site's original
- * headline is used if it fits. The id stays, so links keep working.
+ * Stories whose headline is over ten words and that have no short one (from
+ * before short headlines, or whose summary sent none that fits) get one: up
+ * to `limit` stories, newest first, in ONE prompt. A short headline must be
+ * 3–10 words, not bait, and use no number the story doesn't. After three
+ * failed tries the site's own headline is used if it fits. The full headline
+ * is kept for the story page.
  */
 export async function retitleStories({
   state,
@@ -476,15 +478,12 @@ export async function retitleStories({
 }) {
   if (!runner || limit <= 0) return 0
   const long = state.stories
-    .filter((s) => !fitsHeadline(s.item.title))
+    .filter((s) => !s.item.shortTitle && !fitsHeadline(s.item.title))
     .sort((a, b) => b.item.publishedAt.localeCompare(a.item.publishedAt))
-  const retired = long.filter((s) => (s.retitleTries ?? 0) >= MAX_RETITLE_TRIES)
-  for (const entry of retired) {
-    const original = entry.originalTitle
-    if (original && fitsHeadline(original) && !isBaitTitle(original)) {
-      entry.item.title = original
-      if (entry.article) entry.article.title = original
-    }
+  for (const entry of long) {
+    if ((entry.retitleTries ?? 0) < MAX_RETITLE_TRIES) continue
+    const original = cleanShortTitle(entry.originalTitle, isBaitTitle)
+    if (original) entry.item.shortTitle = original
   }
   const due = long
     .filter((s) => (s.retitleTries ?? 0) < MAX_RETITLE_TRIES)
@@ -505,26 +504,25 @@ export async function retitleStories({
       )
     )
   } catch (error) {
-    log(`  headlines failed (${error.message})`)
+    log(`  short headlines failed (${error.message})`)
     return 0
   }
   let fixed = 0
   for (const t of Array.isArray(reply?.titles) ? reply.titles : []) {
     const entry = due[Number(t?.n) - 1]
-    const title = typeof t?.title === "string" ? t.title.trim() : ""
-    if (!entry || !fitsHeadline(title) || isBaitTitle(title)) continue
+    const short = cleanShortTitle(t?.title, isBaitTitle)
+    if (!entry || !short) continue
     const known = [
       entry.item.title,
       entry.item.summary,
       entry.article?.body,
       entry.article?.short
     ].join(" ")
-    if (inventedNumbers({ title }, known).length) continue
-    entry.item.title = title
-    if (entry.article) entry.article.title = title
+    if (inventedNumbers({ title: short }, known).length) continue
+    entry.item.shortTitle = short
     delete entry.retitleTries
     fixed++
-    log(`  ✂ ${entry.item.id}: ${title}`)
+    log(`  ✂ ${entry.item.id}: ${short}`)
   }
   return fixed
 }
@@ -936,7 +934,7 @@ export async function main(argv = process.argv.slice(2)) {
       config,
       log
     })
-    if (retitled) log(`${retitled} headlines shortened`)
+    if (retitled) log(`${retitled} short headlines written`)
     if (opts.publish && config.feedRepoDir) {
       await localiseImages({
         state,

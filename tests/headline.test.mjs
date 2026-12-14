@@ -1,3 +1,4 @@
+import { join } from "node:path"
 import { describe, expect, it } from "vitest"
 
 import { relatedStories } from "../src/filter.mjs"
@@ -7,7 +8,10 @@ import {
   headlineWords,
   retitlePrompt
 } from "../src/headline.mjs"
+import { assembleFeed, toFeedEntry } from "../src/publish.mjs"
 import { retitleStories } from "../src/run.mjs"
+import { cleanShortTitle } from "../src/headline.mjs"
+import { isBaitTitle } from "../src/summarise.mjs"
 
 const entry = (id, title, extra = {}) => ({
   item: {
@@ -70,16 +74,18 @@ describe("headlines", () => {
     const fixed = await retitleStories({ state, limit: 10, runner })
     expect(calls).toBe(1)
     expect(fixed).toBe(1)
-    expect(state.stories[0].item.title).toBe(
+    expect(state.stories[0].item.shortTitle).toBe(
       "Belgium loses Cloudflare's free DNS"
     )
-    expect(state.stories[0].article.title).toBe(
-      "Belgium loses Cloudflare's free DNS"
-    )
+    // the full headline stays for the story page
+    expect(state.stories[0].item.title).toBe(long)
+    expect(state.stories[0].article.title).toBe(long)
     // bait and invented numbers are refused; the story is tried again later
     expect(state.stories[1].retitleTries).toBe(1)
     expect(state.stories[3].retitleTries).toBe(1)
+    // a headline that already fits needs no short one
     expect(state.stories[2].retitleTries).toBeUndefined()
+    expect(state.stories[2].item.shortTitle).toBeUndefined()
   })
 
   it("falls back to the site's headline after three failed tries", async () => {
@@ -98,7 +104,7 @@ describe("headlines", () => {
       limit: 10,
       runner: async () => "{}"
     })
-    expect(state.stories[0].item.title).toBe(
+    expect(state.stories[0].item.shortTitle).toBe(
       "Cloudflare quits Belgium's DNS market"
     )
   })
@@ -140,5 +146,59 @@ describe("related stories", () => {
     )
     const found = relatedStories(now, [earlier, unrelated, ...fillers])
     expect(found.map((s) => s.id)).toEqual(["e1"])
+  })
+})
+
+describe("short headline and why it matters in the feed", () => {
+  const story = {
+    title:
+      "Cloudflare pulls its 1.1.1.1 DNS from Belgium after a court's piracy order",
+    shortTitle: "Belgium loses Cloudflare's free DNS",
+    summary: "Cloudflare will shut its public DNS in Belgium.",
+    whyItMatters: "Belgian devices set to 1.1.1.1 may stop resolving sites.",
+    body: "Body text.",
+    topics: ["tech"],
+    kind: "news",
+    cover: { motif: "network" }
+  }
+  const candidate = {
+    url: "https://example.com/a",
+    source: "Example",
+    publishedAt: "2026-12-12T10:00:00Z"
+  }
+
+  it("puts both on the feed item", () => {
+    const { item } = toFeedEntry("a", candidate, story, null)
+    expect(item.title).toBe(story.title)
+    expect(item.shortTitle).toBe(story.shortTitle)
+    expect(item.whyItMatters).toBe(story.whyItMatters)
+  })
+
+  it("gives older stories their why-it-matters line from the article", () => {
+    const { item, article } = toFeedEntry("a", candidate, story, null)
+    delete item.whyItMatters
+    const { index } = assembleFeed(
+      [{ item, article }],
+      join(import.meta.dirname, "../feed"),
+      new Date("2026-12-12T12:00:00Z")
+    )
+    expect(index.items.find((i) => i.id === "a")?.whyItMatters).toBe(
+      story.whyItMatters
+    )
+  })
+
+  it("drops a short headline that is too long or bait", () => {
+    expect(cleanShortTitle("Belgium loses Cloudflare's DNS", isBaitTitle)).toBe(
+      "Belgium loses Cloudflare's DNS"
+    )
+    expect(
+      cleanShortTitle(
+        "Cloudflare pulls 1.1.1.1 DNS from Belgium over a piracy block order",
+        isBaitTitle
+      )
+    ).toBeUndefined()
+    expect(cleanShortTitle("Shocking DNS news for Belgium", isBaitTitle)).toBe(
+      undefined
+    )
   })
 })

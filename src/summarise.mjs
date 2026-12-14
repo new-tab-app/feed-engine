@@ -20,7 +20,12 @@ import {
   qualityProblem
 } from "./quality.mjs"
 import { normaliseTags, tagsPrompt } from "./tags.mjs"
-import { HEADLINE_RULES, MAX_TITLE_WORDS } from "./headline.mjs"
+import {
+  FULL_TITLE,
+  HEADLINE_RULES,
+  MAX_TITLE_WORDS,
+  cleanShortTitle
+} from "./headline.mjs"
 
 export const MOTIFS = [
   "orbits",
@@ -96,10 +101,11 @@ Reply with ONE JSON object and nothing else:
   "keep": true|false,            // false if it is an advert, a job post, an event listing, a thin teaser, gossip, a rumour or not news
   "reason": "why, in a few words",
   "quality": 1-5,                // see the grading scale below
-  "title": "the headline: at most ${MAX_TITLE_WORDS} words (rules below)",
+  "title": "${FULL_TITLE}",
+  "shortTitle": "the short headline for cards: at most ${MAX_TITLE_WORDS} words (rules below)",
   "summary": "one or two sentences, max 260 characters: the point of the story, not the announcement",
   "body": "150–300 words, plain Markdown, no headings, in the order below",
-  "whyItMatters": "one sentence on who this affects and how",
+  "whyItMatters": "one sentence, max 160 characters, on who this affects and how; shown under the headline on the card, so it must not repeat the headline",
   "keyFacts": ["2 to 4 short facts taken from the article"],
   "kind": one of ${JSON.stringify(KINDS)},
   "topics": 1 or 2 of ${JSON.stringify(topics)},
@@ -133,7 +139,7 @@ Rules:
 - British spelling, short sentences, no hype words (revolutionary, game-changing, etc.).
 
 ${HEADLINE_RULES}
-- Don't copy the original title.
+- Don't copy the original title, in either headline.
 
 ARTICLE
 Source: ${article.source}
@@ -193,6 +199,7 @@ export function inventedNumbers(story, sourceText) {
   const known = new Set(numbersIn(sourceText))
   const written = [
     story.title,
+    story.shortTitle,
     story.summary,
     story.body,
     story.whyItMatters,
@@ -359,8 +366,10 @@ export async function summarise(
   if (isBaitTitle(story.title)) {
     story.title = article.title
   }
-  // a headline over ten words stays for now: retitleStories shortens it later
-  // in the same run, before the feed is published
+  // a missing or unusable short headline is written later in the same run,
+  // before the feed is published (retitleStories)
+  story.shortTitle = cleanShortTitle(story.shortTitle, isBaitTitle)
+  if (!story.shortTitle) delete story.shortTitle
   const invented = inventedNumbers(
     story,
     [

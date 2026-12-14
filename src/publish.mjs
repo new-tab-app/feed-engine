@@ -60,7 +60,9 @@ export function toFeedEntry(id, candidate, story, page, found) {
   const item = {
     id,
     title: story.title,
+    ...(story.shortTitle ? { shortTitle: story.shortTitle } : {}),
     summary: story.summary,
+    ...(story.whyItMatters ? { whyItMatters: story.whyItMatters } : {}),
     topics: story.topics,
     source: candidate.source,
     image: picture.image ?? "",
@@ -112,7 +114,9 @@ export function assembleFeed(stories, feedDir, now = new Date()) {
   for (const s of stories) {
     if (!taken.has(s.item.id)) {
       taken.add(s.item.id)
-      items.push({ ...s.item })
+      // stories from before the card showed it carry the line in the article only
+      const why = s.item.whyItMatters ?? s.article?.whyItMatters
+      items.push({ ...s.item, ...(why ? { whyItMatters: why } : {}) })
       articles[s.item.id] = s.article
     }
   }

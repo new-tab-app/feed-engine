@@ -21,7 +21,8 @@
  */
 import { extractArticle } from "./parse.mjs"
 import { likeness, sameEvent, similarity, titleWords } from "./filter.mjs"
-import { fitsHeadline } from "./headline.mjs"
+import { cleanShortTitle } from "./headline.mjs"
+import { isBaitTitle } from "./summarise.mjs"
 import {
   arxivId,
   candidateFigures,
@@ -310,11 +311,10 @@ export function storyMarkdown(story) {
 /** Puts the long read in place of the short summary; the id stays */
 export function applyLongRead(entry, story, { sources, figures = [] }) {
   const body = storyMarkdown(story)
-  // a long read's headline over ten words keeps the short one already shown
-  const title =
-    fitsHeadline(story.title) || !fitsHeadline(entry.item.title)
-      ? story.title
-      : entry.item.title
+  const title = story.title
+  // the long read's short headline, or the one the story already had
+  const shortTitle =
+    cleanShortTitle(story.shortTitle, isBaitTitle) ?? entry.item.shortTitle
   const readMinutes = Math.max(
     1,
     Math.round(words(storyText(story)) / WORDS_PER_MINUTE)
@@ -322,6 +322,7 @@ export function applyLongRead(entry, story, { sources, figures = [] }) {
   entry.item = {
     ...entry.item,
     title,
+    ...(shortTitle ? { shortTitle } : {}),
     summary: story.short,
     readMinutes
   }
