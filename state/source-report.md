@@ -1,22 +1,22 @@
 # Sources, last 7 days
 
-Updated 2026-12-15 09:17 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-15 11:52 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| BleepingComputer | news | 13 | 7 | 0 | 27 | 3.9 |
-| TechCrunch | news | 16 | 6 | 0 | 44 | 3.8 |
-| The Verge | news | 14 | 5 | 2 | 43 | 3.7 |
-| Inc42 | news | 32 | 4 | 0 | 17 | 3.9 |
+| BleepingComputer | news | 15 | 8 | 0 | 27 | 3.9 |
+| TechCrunch | news | 17 | 7 | 0 | 45 | 3.8 |
+| The Verge | news | 15 | 6 | 2 | 44 | 3.7 |
+| Inc42 | news | 37 | 4 | 0 | 17 | 3.9 |
 | OpenAI | lab | 7 | 4 | 0 | 5 | 4.0 |
+| YourStory | news | 35 | 3 | 0 | 9 | 3.1 |
 | NASA | gov | 6 | 3 | 0 | 7 | 3.4 |
 | arXiv cs.AI | preprint | 350 | 2 | 0 | 3 | 4.0 |
-| YourStory | news | 29 | 2 | 0 | 8 | 3.1 |
 | Ars Technica | news | 14 | 2 | 0 | 12 | 4.2 |
-| Variety | news | 52 | 1 | 12 | 11 | 3.2 |
+| Variety | news | 57 | 1 | 12 | 11 | 3.2 |
 | Billboard | news | 46 | 1 | 14 | 21 | 3.4 |
 | IGN | news | 42 | 1 | 19 | 10 | 3.5 |
-| MarketWatch | news | 27 | 1 | 0 | 2 | 3.5 |
+| MarketWatch | news | 30 | 1 | 0 | 2 | 3.5 |
 | The Record | news | 7 | 1 | 0 | 6 | 4.0 |
 | CNBC | news | 4 | 1 | 0 | 1 | 4.0 |
 | Meta Engineering | eng | 2 | 1 | 0 | 1 | 3.0 |
@@ -24,13 +24,12 @@ Updated 2026-12-15 09:17 UTC. Seen: new articles in the source's feed. Written: 
 | Foreign Affairs | mag | 2 | 1 | 0 | 2 | 4.5 |
 | Game Developer | news | 2 | 1 | 0 | 4 | 3.8 |
 | Microsoft Research | lab | 1 | 1 | 0 | 1 | 4.0 |
-| NDTV | news | 98 | 0 | 0 | 5 | 3.2 |
-| Deadline | news | 50 | 0 | 1 | 1 | 3.0 |
-| The Hollywood Reporter | news | 47 | 0 | 5 | 12 | 3.4 |
+| NDTV | news | 114 | 0 | 0 | 5 | 3.2 |
+| The Hollywood Reporter | news | 49 | 0 | 5 | 11 | 3.4 |
 | PC Gamer | news | 31 | 0 | 1 | 1 | 3.0 |
 | Kotaku | news | 22 | 0 | 1 | 1 | 4.0 |
 | Stereogum | mag | 18 | 0 | 1 | 1 | 3.0 |
-| Koimoi | news | 12 | 0 | 0 | 1 | – |
+| Koimoi | news | 13 | 0 | 0 | 1 | – |
 | Nature | journal | 10 | 0 | 0 | 1 | 4.0 |
 | Dezeen | mag | 7 | 0 | 0 | 4 | 3.0 |
 | Mongabay | news | 7 | 0 | 0 | 3 | 4.0 |
@@ -52,14 +51,15 @@ Updated 2026-12-15 09:17 UTC. Seen: new articles in the source's feed. Written: 
 | Nielsen Norman Group | mag | 0 | 0 | 0 | 1 | 4.0 |
 | CNBC | news | 0 | 0 | 0 | 3 | 3.7 |
 
-## Nothing written (77)
+## Nothing written (78)
 
 Candidates to replace, or sources whose feed failed.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 248 | 0 | 0 | 0 | – |
-| Investing.com | news | 113 | 0 | 0 | 0 | – |
+| Investing.com | news | 122 | 0 | 0 | 0 | – |
+| Deadline | news | 54 | 0 | 1 | 0 | – |
 | arXiv cs.CL | preprint | 53 | 0 | 0 | 0 | – |
 | STAT | news | 15 | 0 | 0 | 0 | – |
 | InfoQ | news | 11 | 0 | 0 | 0 | – |
