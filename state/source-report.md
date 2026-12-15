@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-15 04:55 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-15 06:54 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -8,15 +8,15 @@ Updated 2026-12-15 04:55 UTC. Seen: new articles in the source's feed. Written: 
 | The Verge | news | 14 | 5 | 2 | 43 | 3.7 |
 | BleepingComputer | news | 10 | 4 | 0 | 26 | 3.9 |
 | OpenAI | lab | 7 | 4 | 0 | 5 | 4.0 |
+| Inc42 | news | 29 | 3 | 0 | 16 | 3.9 |
 | NASA | gov | 6 | 3 | 0 | 7 | 3.4 |
 | arXiv cs.AI | preprint | 350 | 2 | 0 | 3 | 4.0 |
-| Inc42 | news | 26 | 2 | 0 | 15 | 3.9 |
+| YourStory | news | 27 | 2 | 0 | 8 | 3.1 |
 | Ars Technica | news | 14 | 2 | 0 | 12 | 4.2 |
-| Variety | news | 48 | 1 | 12 | 11 | 3.2 |
-| Billboard | news | 43 | 1 | 14 | 21 | 3.4 |
+| Variety | news | 51 | 1 | 12 | 11 | 3.2 |
+| Billboard | news | 44 | 1 | 14 | 21 | 3.4 |
 | IGN | news | 42 | 1 | 19 | 10 | 3.5 |
 | MarketWatch | news | 26 | 1 | 0 | 2 | 3.5 |
-| YourStory | news | 24 | 1 | 0 | 7 | 3.1 |
 | The Record | news | 7 | 1 | 0 | 6 | 4.0 |
 | CNBC | news | 4 | 1 | 0 | 1 | 4.0 |
 | Meta Engineering | eng | 2 | 1 | 0 | 1 | 3.0 |
@@ -24,9 +24,9 @@ Updated 2026-12-15 04:55 UTC. Seen: new articles in the source's feed. Written: 
 | Foreign Affairs | mag | 2 | 1 | 0 | 2 | 4.5 |
 | Game Developer | news | 2 | 1 | 0 | 4 | 3.8 |
 | Microsoft Research | lab | 1 | 1 | 0 | 1 | 4.0 |
-| NDTV | news | 75 | 0 | 0 | 5 | 3.2 |
-| Deadline | news | 46 | 0 | 1 | 1 | 3.0 |
-| The Hollywood Reporter | news | 42 | 0 | 5 | 13 | 3.5 |
+| NDTV | news | 84 | 0 | 0 | 5 | 3.2 |
+| Deadline | news | 47 | 0 | 1 | 1 | 3.0 |
+| The Hollywood Reporter | news | 44 | 0 | 5 | 12 | 3.4 |
 | PC Gamer | news | 31 | 0 | 1 | 1 | 3.0 |
 | Kotaku | news | 22 | 0 | 1 | 1 | 4.0 |
 | Stereogum | mag | 18 | 0 | 1 | 1 | 3.0 |
@@ -59,7 +59,7 @@ Candidates to replace, or sources whose feed failed.
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 248 | 0 | 0 | 0 | – |
-| Investing.com | news | 94 | 0 | 0 | 0 | – |
+| Investing.com | news | 103 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 53 | 0 | 0 | 0 | – |
 | STAT | news | 15 | 0 | 0 | 0 | – |
 | InfoQ | news | 11 | 0 | 0 | 0 | – |
