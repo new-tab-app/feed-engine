@@ -1,32 +1,32 @@
 # Sources, last 7 days
 
-Updated 2026-12-15 19:42 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-15 21:25 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| TechCrunch | news | 29 | 8 | 0 | 45 | 3.8 |
-| BleepingComputer | news | 18 | 8 | 0 | 24 | 4.0 |
-| The Verge | news | 31 | 7 | 2 | 40 | 3.6 |
+| TechCrunch | news | 32 | 8 | 0 | 43 | 3.8 |
+| BleepingComputer | news | 20 | 8 | 0 | 23 | 4.0 |
+| The Verge | news | 32 | 7 | 2 | 38 | 3.6 |
+| Inc42 | news | 48 | 6 | 0 | 19 | 3.8 |
 | OpenAI | lab | 11 | 6 | 0 | 7 | 4.0 |
-| Inc42 | news | 47 | 5 | 0 | 18 | 3.9 |
 | YourStory | news | 40 | 3 | 0 | 9 | 3.1 |
-| Ars Technica | news | 21 | 3 | 0 | 13 | 4.1 |
+| Ars Technica | news | 22 | 3 | 0 | 13 | 4.1 |
 | NASA | gov | 6 | 3 | 0 | 7 | 3.4 |
 | arXiv cs.AI | preprint | 350 | 2 | 0 | 3 | 4.0 |
 | The Record | news | 11 | 2 | 0 | 6 | 4.2 |
-| Variety | news | 83 | 1 | 12 | 11 | 3.2 |
-| Billboard | news | 73 | 1 | 14 | 21 | 3.4 |
+| Variety | news | 91 | 1 | 12 | 11 | 3.2 |
+| Billboard | news | 83 | 1 | 14 | 21 | 3.4 |
 | IGN | news | 59 | 1 | 19 | 10 | 3.5 |
-| MarketWatch | news | 43 | 1 | 0 | 2 | 3.5 |
+| MarketWatch | news | 47 | 1 | 0 | 2 | 3.5 |
 | Universe Today | news | 6 | 1 | 0 | 8 | 3.9 |
-| CNBC | news | 5 | 1 | 0 | 1 | 4.0 |
+| CNBC | news | 6 | 1 | 0 | 1 | 4.0 |
 | Meta Engineering | eng | 2 | 1 | 0 | 1 | 3.0 |
 | Google Developers Blog | eng | 2 | 1 | 0 | 6 | 4.0 |
 | Foreign Affairs | mag | 2 | 1 | 0 | 2 | 4.5 |
 | Game Developer | news | 2 | 1 | 0 | 4 | 3.8 |
 | Microsoft Research | lab | 1 | 1 | 0 | 1 | 4.0 |
-| NDTV | news | 141 | 0 | 0 | 5 | 3.2 |
-| The Hollywood Reporter | news | 70 | 0 | 5 | 9 | 3.4 |
+| NDTV | news | 147 | 0 | 0 | 5 | 3.2 |
+| The Hollywood Reporter | news | 76 | 0 | 5 | 9 | 3.4 |
 | PC Gamer | news | 31 | 0 | 1 | 1 | 3.0 |
 | Kotaku | news | 22 | 0 | 1 | 1 | 4.0 |
 | Stereogum | mag | 18 | 0 | 1 | 1 | 3.0 |
@@ -56,10 +56,10 @@ Candidates to replace, or sources whose feed failed.
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 248 | 0 | 0 | 0 | – |
-| Investing.com | news | 154 | 0 | 0 | 0 | – |
-| Deadline | news | 85 | 0 | 1 | 0 | – |
+| Investing.com | news | 164 | 0 | 0 | 0 | – |
+| Deadline | news | 96 | 0 | 1 | 0 | – |
 | arXiv cs.CL | preprint | 53 | 0 | 0 | 0 | – |
-| STAT | news | 30 | 0 | 0 | 0 | – |
+| STAT | news | 31 | 0 | 0 | 0 | – |
 | InfoQ | news | 11 | 0 | 0 | 0 | – |
 | Sifted | news | 10 | 0 | 0 | 0 | – |
 | IndieWire | news | 8 | 0 | 0 | 0 | – |
