@@ -1,26 +1,27 @@
 # Sources, last 7 days
 
-Updated 2026-12-15 00:26 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-15 02:57 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| The Verge | news | 14 | 5 | 2 | 44 | 3.7 |
-| TechCrunch | news | 14 | 4 | 0 | 42 | 3.8 |
+| TechCrunch | news | 16 | 6 | 0 | 44 | 3.8 |
+| The Verge | news | 14 | 5 | 2 | 43 | 3.7 |
 | BleepingComputer | news | 10 | 4 | 0 | 26 | 3.9 |
-| OpenAI | lab | 6 | 3 | 0 | 4 | 4.3 |
+| OpenAI | lab | 7 | 4 | 0 | 5 | 4.0 |
 | arXiv cs.AI | preprint | 350 | 2 | 0 | 3 | 4.0 |
-| Inc42 | news | 24 | 2 | 0 | 15 | 3.9 |
+| Inc42 | news | 25 | 2 | 0 | 15 | 3.9 |
 | Ars Technica | news | 14 | 2 | 0 | 12 | 4.2 |
-| Variety | news | 42 | 1 | 12 | 11 | 3.2 |
-| Billboard | news | 41 | 1 | 14 | 21 | 3.4 |
-| IGN | news | 33 | 1 | 19 | 10 | 3.5 |
+| Variety | news | 47 | 1 | 12 | 11 | 3.2 |
+| Billboard | news | 43 | 1 | 14 | 21 | 3.4 |
+| IGN | news | 41 | 1 | 19 | 10 | 3.5 |
 | MarketWatch | news | 26 | 1 | 0 | 2 | 3.5 |
-| YourStory | news | 19 | 1 | 0 | 7 | 3.1 |
+| YourStory | news | 21 | 1 | 0 | 7 | 3.1 |
 | The Record | news | 7 | 1 | 0 | 6 | 4.0 |
+| CNBC | news | 4 | 1 | 0 | 1 | 4.0 |
 | NASA | gov | 3 | 1 | 0 | 5 | 3.6 |
-| NDTV | news | 68 | 0 | 0 | 5 | 3.2 |
-| Deadline | news | 44 | 0 | 1 | 1 | 3.0 |
-| The Hollywood Reporter | news | 39 | 0 | 5 | 13 | 3.5 |
+| NDTV | news | 71 | 0 | 0 | 5 | 3.2 |
+| Deadline | news | 46 | 0 | 1 | 1 | 3.0 |
+| The Hollywood Reporter | news | 42 | 0 | 5 | 13 | 3.5 |
 | PC Gamer | news | 12 | 0 | 1 | 1 | 3.0 |
 | Koimoi | news | 10 | 0 | 0 | 1 | – |
 | Mongabay | news | 7 | 0 | 0 | 3 | 4.0 |
@@ -49,19 +50,18 @@ Updated 2026-12-15 00:26 UTC. Seen: new articles in the source's feed. Written: 
 | Game Developer | news | 0 | 0 | 0 | 3 | 4.0 |
 | CNBC | news | 0 | 0 | 0 | 3 | 3.7 |
 
-## Nothing written (80)
+## Nothing written (79)
 
 Candidates to replace, or sources whose feed failed.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 248 | 0 | 0 | 0 | – |
-| Investing.com | news | 77 | 0 | 0 | 0 | – |
+| Investing.com | news | 86 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 53 | 0 | 0 | 0 | – |
 | STAT | news | 15 | 0 | 0 | 0 | – |
 | Sifted | news | 5 | 0 | 0 | 0 | – |
 | Creative Boom | mag | 4 | 0 | 0 | 0 | – |
-| CNBC | news | 3 | 0 | 0 | 0 | – |
 | The Art Newspaper | news | 3 | 0 | 0 | 0 | – |
 | InfoQ | news | 2 | 0 | 0 | 0 | – |
 | Artnet News | news | 2 | 0 | 1 | 0 | – |
