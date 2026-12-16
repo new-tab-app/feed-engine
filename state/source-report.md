@@ -1,14 +1,14 @@
 # Sources, last 7 days
 
-Updated 2026-12-16 08:14 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-16 09:13 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | TechCrunch | news | 39 | 11 | 0 | 43 | 3.8 |
-| Inc42 | news | 58 | 10 | 0 | 23 | 3.7 |
-| BleepingComputer | news | 22 | 10 | 0 | 24 | 4.0 |
+| BleepingComputer | news | 23 | 11 | 0 | 23 | 3.9 |
+| Inc42 | news | 59 | 10 | 0 | 23 | 3.7 |
+| YourStory | news | 50 | 7 | 0 | 13 | 3.2 |
 | The Verge | news | 34 | 7 | 2 | 36 | 3.6 |
-| YourStory | news | 48 | 6 | 0 | 12 | 3.2 |
 | OpenAI | lab | 11 | 6 | 0 | 7 | 4.0 |
 | arXiv cs.AI | preprint | 1042 | 3 | 0 | 4 | 4.0 |
 | Ars Technica | news | 23 | 3 | 0 | 12 | 4.2 |
@@ -18,8 +18,8 @@ Updated 2026-12-16 08:14 UTC. Seen: new articles in the source's feed. Written: 
 | The Record | news | 11 | 2 | 0 | 4 | 4.0 |
 | Game Developer | news | 6 | 2 | 0 | 5 | 3.8 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 3 | 3.7 |
-| Investing.com | news | 239 | 1 | 0 | 1 | 4.0 |
-| NDTV | news | 174 | 1 | 0 | 6 | 3.3 |
+| Investing.com | news | 249 | 1 | 0 | 1 | 4.0 |
+| NDTV | news | 185 | 1 | 0 | 6 | 3.3 |
 | Variety | news | 106 | 1 | 12 | 11 | 3.2 |
 | IGN | news | 77 | 1 | 19 | 10 | 3.5 |
 | MarketWatch | news | 50 | 1 | 0 | 2 | 3.5 |
@@ -34,7 +34,7 @@ Updated 2026-12-16 08:14 UTC. Seen: new articles in the source's feed. Written: 
 | Kotaku | news | 42 | 0 | 1 | 1 | 4.0 |
 | Stereogum | mag | 28 | 0 | 1 | 1 | 3.0 |
 | Nature | journal | 22 | 0 | 0 | 1 | 4.0 |
-| Koimoi | news | 21 | 0 | 0 | 1 | – |
+| Koimoi | news | 22 | 0 | 0 | 1 | – |
 | Mongabay | news | 16 | 0 | 0 | 3 | 4.0 |
 | designboom | mag | 16 | 0 | 0 | 1 | 3.0 |
 | Pinkvilla | news | 16 | 0 | 0 | 1 | 3.0 |
@@ -59,7 +59,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 821 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 182 | 0 | 0 | 0 | – |
-| Deadline | news | 107 | 0 | 1 | 0 | – |
+| Deadline | news | 110 | 0 | 1 | 0 | – |
 | STAT | news | 31 | 0 | 0 | 0 | – |
 | IndieWire | news | 20 | 0 | 0 | 0 | – |
 | InfoQ | news | 14 | 0 | 0 | 0 | – |
