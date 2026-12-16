@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-16 01:26 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-16 02:54 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -13,23 +13,23 @@ Updated 2026-12-16 01:26 UTC. Seen: new articles in the source's feed. Written: 
 | YourStory | news | 40 | 3 | 0 | 9 | 3.1 |
 | Ars Technica | news | 23 | 3 | 0 | 12 | 4.2 |
 | NASA | gov | 13 | 3 | 0 | 6 | 3.3 |
+| Billboard | news | 95 | 2 | 14 | 21 | 3.4 |
 | The Record | news | 11 | 2 | 0 | 4 | 4.0 |
 | Game Developer | news | 6 | 2 | 0 | 5 | 3.8 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 3 | 3.7 |
-| Investing.com | news | 184 | 1 | 0 | 1 | 4.0 |
-| Variety | news | 100 | 1 | 12 | 11 | 3.2 |
-| Billboard | news | 92 | 1 | 14 | 20 | 3.4 |
+| Investing.com | news | 193 | 1 | 0 | 1 | 4.0 |
+| Variety | news | 101 | 1 | 12 | 11 | 3.2 |
+| The Hollywood Reporter | news | 87 | 1 | 5 | 9 | 3.6 |
 | IGN | news | 76 | 1 | 19 | 10 | 3.5 |
 | MarketWatch | news | 50 | 1 | 0 | 2 | 3.5 |
 | Foreign Affairs | mag | 9 | 1 | 0 | 2 | 4.5 |
 | Universe Today | news | 6 | 1 | 0 | 8 | 3.9 |
 | CNBC | news | 6 | 1 | 0 | 1 | 4.0 |
-| Google Developers Blog | eng | 3 | 1 | 0 | 6 | 4.0 |
+| Google Developers Blog | eng | 3 | 1 | 0 | 3 | 4.0 |
 | Meta Engineering | eng | 2 | 1 | 0 | 1 | 3.0 |
 | Carbon Brief | news | 2 | 1 | 0 | 1 | 4.0 |
 | Microsoft Research | lab | 1 | 1 | 0 | 1 | 4.0 |
-| NDTV | news | 148 | 0 | 0 | 5 | 3.2 |
-| The Hollywood Reporter | news | 85 | 0 | 5 | 8 | 3.5 |
+| NDTV | news | 152 | 0 | 0 | 5 | 3.2 |
 | PC Gamer | news | 51 | 0 | 1 | 1 | 3.0 |
 | Kotaku | news | 42 | 0 | 1 | 1 | 4.0 |
 | Stereogum | mag | 28 | 0 | 1 | 1 | 3.0 |
