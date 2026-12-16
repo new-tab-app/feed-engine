@@ -1,15 +1,15 @@
 # Sources, last 7 days
 
-Updated 2026-12-16 05:53 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-16 07:14 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| TechCrunch | news | 38 | 10 | 0 | 42 | 3.8 |
+| TechCrunch | news | 39 | 11 | 0 | 43 | 3.8 |
+| Inc42 | news | 55 | 9 | 0 | 22 | 3.8 |
 | BleepingComputer | news | 21 | 9 | 0 | 23 | 4.0 |
-| Inc42 | news | 52 | 7 | 0 | 20 | 3.8 |
 | The Verge | news | 34 | 7 | 2 | 36 | 3.6 |
 | OpenAI | lab | 11 | 6 | 0 | 7 | 4.0 |
-| YourStory | news | 45 | 5 | 0 | 11 | 3.2 |
+| YourStory | news | 46 | 5 | 0 | 11 | 3.2 |
 | arXiv cs.AI | preprint | 1042 | 3 | 0 | 4 | 4.0 |
 | Ars Technica | news | 23 | 3 | 0 | 12 | 4.2 |
 | NASA | gov | 13 | 3 | 0 | 6 | 3.3 |
@@ -17,9 +17,10 @@ Updated 2026-12-16 05:53 UTC. Seen: new articles in the source's feed. Written: 
 | The Record | news | 11 | 2 | 0 | 4 | 4.0 |
 | Game Developer | news | 6 | 2 | 0 | 5 | 3.8 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 3 | 3.7 |
-| Investing.com | news | 220 | 1 | 0 | 1 | 4.0 |
-| Variety | news | 105 | 1 | 12 | 11 | 3.2 |
-| The Hollywood Reporter | news | 89 | 1 | 5 | 8 | 3.5 |
+| Investing.com | news | 229 | 1 | 0 | 1 | 4.0 |
+| NDTV | news | 174 | 1 | 0 | 6 | 3.3 |
+| Variety | news | 106 | 1 | 12 | 11 | 3.2 |
+| The Hollywood Reporter | news | 90 | 1 | 5 | 8 | 3.5 |
 | IGN | news | 77 | 1 | 19 | 10 | 3.5 |
 | MarketWatch | news | 50 | 1 | 0 | 2 | 3.5 |
 | Foreign Affairs | mag | 9 | 1 | 0 | 2 | 4.5 |
@@ -29,16 +30,15 @@ Updated 2026-12-16 05:53 UTC. Seen: new articles in the source's feed. Written: 
 | Meta Engineering | eng | 2 | 1 | 0 | 1 | 3.0 |
 | Carbon Brief | news | 2 | 1 | 0 | 1 | 4.0 |
 | Microsoft Research | lab | 1 | 1 | 0 | 1 | 4.0 |
-| NDTV | news | 164 | 0 | 0 | 5 | 3.2 |
 | PC Gamer | news | 51 | 0 | 1 | 1 | 3.0 |
 | Kotaku | news | 42 | 0 | 1 | 1 | 4.0 |
 | Stereogum | mag | 28 | 0 | 1 | 1 | 3.0 |
 | Nature | journal | 22 | 0 | 0 | 1 | 4.0 |
-| Koimoi | news | 18 | 0 | 0 | 1 | – |
+| Koimoi | news | 20 | 0 | 0 | 1 | – |
 | Mongabay | news | 16 | 0 | 0 | 3 | 4.0 |
 | designboom | mag | 16 | 0 | 0 | 1 | 3.0 |
 | Dezeen | mag | 15 | 0 | 0 | 4 | 3.0 |
-| Pinkvilla | news | 14 | 0 | 0 | 1 | 3.0 |
+| Pinkvilla | news | 15 | 0 | 0 | 1 | 3.0 |
 | The Better India | news | 12 | 0 | 1 | 7 | 3.9 |
 | Simon Willison | nl | 10 | 0 | 0 | 1 | 3.0 |
 | LWN.net | news | 9 | 0 | 0 | 1 | 4.0 |
@@ -59,7 +59,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 821 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 182 | 0 | 0 | 0 | – |
-| Deadline | news | 105 | 0 | 1 | 0 | – |
+| Deadline | news | 106 | 0 | 1 | 0 | – |
 | STAT | news | 31 | 0 | 0 | 0 | – |
 | IndieWire | news | 20 | 0 | 0 | 0 | – |
 | InfoQ | news | 14 | 0 | 0 | 0 | – |
