@@ -1,13 +1,13 @@
 # Sources, last 7 days
 
-Updated 2026-12-16 02:54 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-16 03:55 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| TechCrunch | news | 37 | 9 | 0 | 41 | 3.8 |
+| TechCrunch | news | 38 | 10 | 0 | 42 | 3.8 |
 | BleepingComputer | news | 20 | 8 | 0 | 22 | 4.0 |
 | The Verge | news | 34 | 7 | 2 | 36 | 3.6 |
-| Inc42 | news | 49 | 6 | 0 | 19 | 3.8 |
+| Inc42 | news | 50 | 6 | 0 | 19 | 3.8 |
 | OpenAI | lab | 11 | 6 | 0 | 7 | 4.0 |
 | arXiv cs.AI | preprint | 1042 | 3 | 0 | 4 | 4.0 |
 | YourStory | news | 40 | 3 | 0 | 9 | 3.1 |
@@ -17,10 +17,10 @@ Updated 2026-12-16 02:54 UTC. Seen: new articles in the source's feed. Written: 
 | The Record | news | 11 | 2 | 0 | 4 | 4.0 |
 | Game Developer | news | 6 | 2 | 0 | 5 | 3.8 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 3 | 3.7 |
-| Investing.com | news | 193 | 1 | 0 | 1 | 4.0 |
-| Variety | news | 101 | 1 | 12 | 11 | 3.2 |
+| Investing.com | news | 202 | 1 | 0 | 1 | 4.0 |
+| Variety | news | 103 | 1 | 12 | 11 | 3.2 |
 | The Hollywood Reporter | news | 87 | 1 | 5 | 9 | 3.6 |
-| IGN | news | 76 | 1 | 19 | 10 | 3.5 |
+| IGN | news | 77 | 1 | 19 | 10 | 3.5 |
 | MarketWatch | news | 50 | 1 | 0 | 2 | 3.5 |
 | Foreign Affairs | mag | 9 | 1 | 0 | 2 | 4.5 |
 | Universe Today | news | 6 | 1 | 0 | 8 | 3.9 |
@@ -29,7 +29,7 @@ Updated 2026-12-16 02:54 UTC. Seen: new articles in the source's feed. Written: 
 | Meta Engineering | eng | 2 | 1 | 0 | 1 | 3.0 |
 | Carbon Brief | news | 2 | 1 | 0 | 1 | 4.0 |
 | Microsoft Research | lab | 1 | 1 | 0 | 1 | 4.0 |
-| NDTV | news | 152 | 0 | 0 | 5 | 3.2 |
+| NDTV | news | 156 | 0 | 0 | 5 | 3.2 |
 | PC Gamer | news | 51 | 0 | 1 | 1 | 3.0 |
 | Kotaku | news | 42 | 0 | 1 | 1 | 4.0 |
 | Stereogum | mag | 28 | 0 | 1 | 1 | 3.0 |
