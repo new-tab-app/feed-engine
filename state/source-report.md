@@ -1,28 +1,28 @@
 # Sources, last 7 days
 
-Updated 2026-12-16 11:56 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-16 13:11 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| TechCrunch | news | 39 | 11 | 0 | 43 | 3.8 |
+| TechCrunch | news | 39 | 11 | 0 | 42 | 3.8 |
 | BleepingComputer | news | 25 | 11 | 0 | 22 | 3.9 |
-| Inc42 | news | 62 | 10 | 0 | 23 | 3.7 |
-| YourStory | news | 56 | 7 | 0 | 13 | 3.2 |
-| The Verge | news | 34 | 7 | 2 | 36 | 3.6 |
+| Inc42 | news | 63 | 10 | 0 | 23 | 3.7 |
+| The Verge | news | 39 | 9 | 2 | 37 | 3.6 |
+| YourStory | news | 59 | 7 | 0 | 13 | 3.2 |
 | OpenAI | lab | 12 | 6 | 0 | 7 | 4.0 |
 | arXiv cs.AI | preprint | 1042 | 3 | 0 | 4 | 4.0 |
-| Ars Technica | news | 23 | 3 | 0 | 12 | 4.2 |
+| The Hollywood Reporter | news | 98 | 3 | 5 | 10 | 3.5 |
+| Ars Technica | news | 24 | 3 | 0 | 11 | 4.2 |
 | NASA | gov | 13 | 3 | 0 | 6 | 3.3 |
-| The Hollywood Reporter | news | 95 | 2 | 5 | 9 | 3.6 |
-| Billboard | news | 95 | 2 | 14 | 19 | 3.4 |
+| Billboard | news | 96 | 2 | 14 | 19 | 3.4 |
 | The Record | news | 14 | 2 | 0 | 4 | 4.0 |
 | Game Developer | news | 6 | 2 | 0 | 5 | 3.8 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 3 | 3.7 |
-| Investing.com | news | 274 | 1 | 0 | 1 | 4.0 |
-| NDTV | news | 206 | 1 | 0 | 6 | 3.3 |
-| Variety | news | 115 | 1 | 12 | 11 | 3.2 |
-| IGN | news | 77 | 1 | 19 | 9 | 3.6 |
-| MarketWatch | news | 55 | 1 | 0 | 2 | 3.5 |
+| Investing.com | news | 282 | 1 | 0 | 1 | 4.0 |
+| NDTV | news | 209 | 1 | 0 | 6 | 3.3 |
+| Variety | news | 118 | 1 | 12 | 10 | 3.2 |
+| IGN | news | 82 | 1 | 19 | 9 | 3.6 |
+| MarketWatch | news | 58 | 1 | 0 | 2 | 3.5 |
 | Universe Today | news | 10 | 1 | 0 | 8 | 3.9 |
 | Foreign Affairs | mag | 9 | 1 | 0 | 2 | 4.5 |
 | CNBC | news | 6 | 1 | 0 | 1 | 4.0 |
@@ -37,7 +37,7 @@ Updated 2026-12-16 11:56 UTC. Seen: new articles in the source's feed. Written: 
 | designboom | mag | 24 | 0 | 0 | 1 | 3.0 |
 | Koimoi | news | 23 | 0 | 0 | 1 | – |
 | Nature | journal | 22 | 0 | 0 | 1 | 4.0 |
-| Pinkvilla | news | 19 | 0 | 0 | 1 | 3.0 |
+| Pinkvilla | news | 20 | 0 | 0 | 1 | 3.0 |
 | Dezeen | mag | 15 | 0 | 0 | 4 | 3.0 |
 | The Better India | news | 15 | 0 | 1 | 5 | 3.8 |
 | Simon Willison | nl | 10 | 0 | 0 | 1 | 3.0 |
@@ -59,8 +59,8 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 821 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 182 | 0 | 0 | 0 | – |
-| Deadline | news | 120 | 0 | 1 | 0 | – |
-| STAT | news | 36 | 0 | 0 | 0 | – |
+| Deadline | news | 123 | 0 | 1 | 0 | – |
+| STAT | news | 37 | 0 | 0 | 0 | – |
 | IndieWire | news | 20 | 0 | 0 | 0 | – |
 | InfoQ | news | 14 | 0 | 0 | 0 | – |
 | Sifted | news | 13 | 0 | 0 | 0 | – |
