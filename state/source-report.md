@@ -1,33 +1,33 @@
 # Sources, last 7 days
 
-Updated 2026-12-16 21:52 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-16 22:47 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| TechCrunch | news | 55 | 12 | 0 | 38 | 3.8 |
-| BleepingComputer | news | 33 | 12 | 0 | 23 | 3.9 |
-| Inc42 | news | 71 | 10 | 0 | 22 | 3.7 |
+| TechCrunch | news | 58 | 12 | 0 | 37 | 3.8 |
+| BleepingComputer | news | 34 | 12 | 0 | 23 | 3.9 |
+| Inc42 | news | 72 | 10 | 0 | 22 | 3.7 |
 | The Verge | news | 58 | 10 | 2 | 31 | 3.6 |
 | YourStory | news | 65 | 7 | 0 | 13 | 3.2 |
 | OpenAI | lab | 13 | 7 | 0 | 8 | 3.9 |
-| Billboard | news | 133 | 5 | 14 | 19 | 3.5 |
+| Billboard | news | 135 | 5 | 14 | 19 | 3.5 |
 | Ars Technica | news | 29 | 4 | 0 | 12 | 4.2 |
 | The Record | news | 21 | 4 | 0 | 6 | 4.0 |
-| NASA | gov | 21 | 4 | 0 | 7 | 3.3 |
+| NASA | gov | 21 | 4 | 0 | 6 | 3.3 |
 | arXiv cs.AI | preprint | 1450 | 3 | 0 | 4 | 4.0 |
-| The Hollywood Reporter | news | 136 | 3 | 5 | 10 | 3.5 |
-| MarketWatch | news | 74 | 3 | 0 | 4 | 3.5 |
+| The Hollywood Reporter | news | 140 | 3 | 5 | 10 | 3.5 |
+| MarketWatch | news | 75 | 3 | 0 | 4 | 3.5 |
 | Game Developer | news | 10 | 3 | 0 | 5 | 3.6 |
 | NDTV | news | 241 | 2 | 0 | 6 | 3.4 |
 | Foreign Affairs | mag | 10 | 2 | 0 | 3 | 4.3 |
 | CNBC | news | 9 | 2 | 0 | 2 | 4.0 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 3 | 3.7 |
-| Investing.com | news | 358 | 1 | 0 | 1 | 4.0 |
-| Variety | news | 172 | 1 | 12 | 7 | 3.3 |
+| Investing.com | news | 367 | 1 | 0 | 1 | 4.0 |
+| Variety | news | 175 | 1 | 12 | 7 | 3.3 |
 | IGN | news | 111 | 1 | 19 | 9 | 3.6 |
 | Koimoi | news | 25 | 1 | 0 | 2 | – |
 | Dezeen | mag | 24 | 1 | 0 | 4 | 3.0 |
-| Universe Today | news | 10 | 1 | 0 | 8 | 3.9 |
+| Universe Today | news | 10 | 1 | 0 | 7 | 3.9 |
 | Google Developers Blog | eng | 5 | 1 | 0 | 3 | 4.0 |
 | SpaceNews | news | 3 | 1 | 0 | 1 | 3.0 |
 | Meta Engineering | eng | 2 | 1 | 0 | 1 | 3.0 |
@@ -58,7 +58,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1051 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 251 | 0 | 0 | 0 | – |
-| Deadline | news | 165 | 0 | 1 | 0 | – |
+| Deadline | news | 169 | 0 | 1 | 0 | – |
 | STAT | news | 43 | 0 | 0 | 0 | – |
 | IndieWire | news | 27 | 0 | 0 | 0 | – |
 | InfoQ | news | 21 | 0 | 0 | 0 | – |
