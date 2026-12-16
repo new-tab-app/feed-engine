@@ -200,3 +200,7 @@ With the [Claude CLI](https://code.claude.com) signed in, the engine can run on 
    `windows\uninstall-task.ps1` removes it.
 
 Don't run both the home task and the cloud workflow, or they'll publish over each other.
+
+## Made by
+
+New Tab and this feed engine are created and maintained by Suru Labs.

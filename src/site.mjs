@@ -112,7 +112,7 @@ ${image ? `<meta property="og:image" content="${esc(image)}">` : ""}
 <main>
 ${body}
 </main>
-<footer>Short summaries of what's new in tech, science and culture, linking to the original reporting. Made by New Tab. <a href="${esc(siteUrl)}/about.html">How it works</a> · <a href="${esc(siteUrl)}/privacy.html">Privacy</a> · <a href="${esc(siteUrl)}/terms.html">Terms</a>.</footer>
+<footer>Short summaries of what's new in tech, science and culture, linking to the original reporting. New Tab is created and maintained by Suru Labs. <a href="${esc(siteUrl)}/about.html">How it works</a> · <a href="${esc(siteUrl)}/privacy.html">Privacy</a> · <a href="${esc(siteUrl)}/terms.html">Terms</a>.</footer>
 </body>
 </html>
 `
