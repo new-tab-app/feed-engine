@@ -1,27 +1,27 @@
 # Sources, last 7 days
 
-Updated 2026-12-16 14:08 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-16 15:00 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | TechCrunch | news | 40 | 11 | 0 | 42 | 3.8 |
 | BleepingComputer | news | 25 | 11 | 0 | 22 | 3.9 |
-| Inc42 | news | 66 | 10 | 0 | 23 | 3.7 |
-| The Verge | news | 43 | 9 | 2 | 37 | 3.6 |
-| YourStory | news | 62 | 7 | 0 | 13 | 3.2 |
+| Inc42 | news | 69 | 10 | 0 | 23 | 3.7 |
+| The Verge | news | 44 | 9 | 2 | 36 | 3.6 |
+| YourStory | news | 64 | 7 | 0 | 13 | 3.2 |
 | OpenAI | lab | 12 | 6 | 0 | 7 | 4.0 |
 | arXiv cs.AI | preprint | 1042 | 3 | 0 | 4 | 4.0 |
-| The Hollywood Reporter | news | 102 | 3 | 5 | 10 | 3.5 |
-| Ars Technica | news | 24 | 3 | 0 | 11 | 4.2 |
+| The Hollywood Reporter | news | 103 | 3 | 5 | 10 | 3.5 |
+| Ars Technica | news | 25 | 3 | 0 | 11 | 4.2 |
 | NASA | gov | 13 | 3 | 0 | 6 | 3.3 |
-| Billboard | news | 101 | 2 | 14 | 19 | 3.4 |
-| The Record | news | 15 | 2 | 0 | 4 | 4.0 |
+| Billboard | news | 102 | 2 | 14 | 19 | 3.4 |
+| The Record | news | 16 | 2 | 0 | 4 | 4.0 |
 | Game Developer | news | 6 | 2 | 0 | 5 | 3.8 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 3 | 3.7 |
-| Investing.com | news | 291 | 1 | 0 | 1 | 4.0 |
-| NDTV | news | 215 | 1 | 0 | 6 | 3.3 |
-| Variety | news | 122 | 1 | 12 | 9 | 3.2 |
-| IGN | news | 82 | 1 | 19 | 9 | 3.6 |
+| Investing.com | news | 299 | 1 | 0 | 1 | 4.0 |
+| NDTV | news | 222 | 1 | 0 | 6 | 3.3 |
+| Variety | news | 126 | 1 | 12 | 9 | 3.2 |
+| IGN | news | 88 | 1 | 19 | 9 | 3.6 |
 | MarketWatch | news | 59 | 1 | 0 | 2 | 3.5 |
 | Universe Today | news | 10 | 1 | 0 | 8 | 3.9 |
 | Foreign Affairs | mag | 9 | 1 | 0 | 2 | 4.5 |
@@ -57,8 +57,8 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 821 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 182 | 0 | 0 | 0 | – |
-| Deadline | news | 127 | 0 | 1 | 0 | – |
-| STAT | news | 38 | 0 | 0 | 0 | – |
+| Deadline | news | 128 | 0 | 1 | 0 | – |
+| STAT | news | 39 | 0 | 0 | 0 | – |
 | IndieWire | news | 20 | 0 | 0 | 0 | – |
 | InfoQ | news | 14 | 0 | 0 | 0 | – |
 | Sifted | news | 13 | 0 | 0 | 0 | – |
