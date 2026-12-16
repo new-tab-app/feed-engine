@@ -1,35 +1,35 @@
 # Sources, last 7 days
 
-Updated 2026-12-16 18:58 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-16 19:50 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| BleepingComputer | news | 29 | 12 | 0 | 23 | 3.9 |
-| TechCrunch | news | 48 | 11 | 0 | 40 | 3.9 |
-| Inc42 | news | 69 | 10 | 0 | 23 | 3.7 |
-| The Verge | news | 54 | 10 | 2 | 33 | 3.6 |
+| TechCrunch | news | 49 | 12 | 0 | 40 | 3.9 |
+| BleepingComputer | news | 30 | 12 | 0 | 23 | 3.9 |
+| Inc42 | news | 70 | 10 | 0 | 23 | 3.7 |
+| The Verge | news | 55 | 10 | 2 | 32 | 3.6 |
 | YourStory | news | 65 | 7 | 0 | 13 | 3.2 |
 | OpenAI | lab | 13 | 7 | 0 | 8 | 3.9 |
+| Ars Technica | news | 29 | 4 | 0 | 12 | 4.2 |
 | arXiv cs.AI | preprint | 1042 | 3 | 0 | 4 | 4.0 |
-| The Hollywood Reporter | news | 126 | 3 | 5 | 10 | 3.5 |
-| MarketWatch | news | 71 | 3 | 0 | 4 | 3.5 |
-| Ars Technica | news | 28 | 3 | 0 | 11 | 4.2 |
+| The Hollywood Reporter | news | 128 | 3 | 5 | 10 | 3.5 |
+| Billboard | news | 127 | 3 | 14 | 18 | 3.5 |
+| MarketWatch | news | 72 | 3 | 0 | 4 | 3.5 |
 | NASA | gov | 13 | 3 | 0 | 6 | 3.3 |
-| NDTV | news | 233 | 2 | 0 | 7 | 3.3 |
-| Billboard | news | 122 | 2 | 14 | 17 | 3.5 |
+| NDTV | news | 241 | 2 | 0 | 7 | 3.3 |
 | The Record | news | 17 | 2 | 0 | 4 | 4.0 |
 | CNBC | news | 8 | 2 | 0 | 2 | 4.0 |
 | Game Developer | news | 6 | 2 | 0 | 4 | 3.8 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 3 | 3.7 |
-| Investing.com | news | 332 | 1 | 0 | 1 | 4.0 |
-| Variety | news | 160 | 1 | 12 | 9 | 3.2 |
+| Investing.com | news | 341 | 1 | 0 | 1 | 4.0 |
+| Variety | news | 165 | 1 | 12 | 9 | 3.2 |
 | IGN | news | 102 | 1 | 19 | 9 | 3.6 |
 | Koimoi | news | 24 | 1 | 0 | 2 | – |
 | Universe Today | news | 10 | 1 | 0 | 8 | 3.9 |
 | Foreign Affairs | mag | 9 | 1 | 0 | 2 | 4.5 |
 | Google Developers Blog | eng | 3 | 1 | 0 | 3 | 4.0 |
+| SpaceNews | news | 3 | 1 | 0 | 1 | 3.0 |
 | Meta Engineering | eng | 2 | 1 | 0 | 1 | 3.0 |
-| SpaceNews | news | 2 | 1 | 0 | 1 | 3.0 |
 | Carbon Brief | news | 2 | 1 | 0 | 1 | 4.0 |
 | Microsoft Research | lab | 1 | 1 | 0 | 1 | 4.0 |
 | PC Gamer | news | 51 | 0 | 1 | 1 | 3.0 |
@@ -58,7 +58,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 821 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 182 | 0 | 0 | 0 | – |
-| Deadline | news | 152 | 0 | 1 | 0 | – |
+| Deadline | news | 157 | 0 | 1 | 0 | – |
 | STAT | news | 42 | 0 | 0 | 0 | – |
 | IndieWire | news | 20 | 0 | 0 | 0 | – |
 | InfoQ | news | 14 | 0 | 0 | 0 | – |
