@@ -1,29 +1,29 @@
 # Sources, last 7 days
 
-Updated 2026-12-17 03:54 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-17 04:57 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| TechCrunch | news | 61 | 15 | 0 | 38 | 3.8 |
+| TechCrunch | news | 62 | 15 | 0 | 38 | 3.8 |
 | BleepingComputer | news | 35 | 13 | 0 | 24 | 3.9 |
-| Inc42 | news | 73 | 10 | 0 | 21 | 3.7 |
+| Inc42 | news | 73 | 10 | 0 | 20 | 3.7 |
 | The Verge | news | 58 | 10 | 2 | 29 | 3.6 |
-| YourStory | news | 68 | 7 | 0 | 12 | 3.2 |
+| YourStory | news | 69 | 7 | 0 | 12 | 3.2 |
 | OpenAI | lab | 13 | 7 | 0 | 8 | 3.9 |
 | NDTV | news | 248 | 5 | 0 | 9 | 3.4 |
-| Billboard | news | 144 | 5 | 14 | 18 | 3.5 |
+| Billboard | news | 145 | 5 | 14 | 17 | 3.5 |
 | Ars Technica | news | 29 | 4 | 0 | 12 | 4.2 |
 | The Record | news | 21 | 4 | 0 | 6 | 4.0 |
 | NASA | gov | 21 | 4 | 0 | 6 | 3.3 |
 | arXiv cs.AI | preprint | 1450 | 3 | 0 | 4 | 4.0 |
-| The Hollywood Reporter | news | 142 | 3 | 5 | 10 | 3.5 |
+| The Hollywood Reporter | news | 143 | 3 | 5 | 10 | 3.5 |
 | MarketWatch | news | 76 | 3 | 0 | 4 | 3.5 |
 | Game Developer | news | 10 | 3 | 0 | 5 | 3.6 |
-| Variety | news | 183 | 2 | 12 | 6 | 3.2 |
+| Variety | news | 184 | 2 | 12 | 6 | 3.2 |
 | Foreign Affairs | mag | 10 | 2 | 0 | 3 | 4.3 |
 | CNBC | news | 9 | 2 | 0 | 2 | 4.0 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 3 | 3.7 |
-| Investing.com | news | 403 | 1 | 0 | 1 | 4.0 |
+| Investing.com | news | 412 | 1 | 0 | 1 | 4.0 |
 | IGN | news | 122 | 1 | 19 | 9 | 3.6 |
 | Koimoi | news | 25 | 1 | 0 | 2 | – |
 | Dezeen | mag | 24 | 1 | 0 | 4 | 3.0 |
