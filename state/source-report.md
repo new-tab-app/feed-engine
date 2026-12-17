@@ -1,33 +1,33 @@
 # Sources, last 7 days
 
-Updated 2026-12-17 16:56 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-17 17:48 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| TechCrunch | news | 69 | 15 | 0 | 36 | 3.8 |
-| BleepingComputer | news | 43 | 15 | 0 | 24 | 4.0 |
-| Inc42 | news | 92 | 12 | 0 | 20 | 3.6 |
-| The Verge | news | 67 | 12 | 2 | 30 | 3.6 |
+| TechCrunch | news | 74 | 16 | 0 | 36 | 3.8 |
+| BleepingComputer | news | 44 | 15 | 0 | 24 | 4.0 |
+| Inc42 | news | 93 | 12 | 0 | 20 | 3.6 |
+| The Verge | news | 67 | 12 | 2 | 29 | 3.6 |
 | YourStory | news | 83 | 10 | 0 | 14 | 3.3 |
-| OpenAI | lab | 14 | 7 | 0 | 8 | 3.9 |
-| Billboard | news | 162 | 6 | 14 | 16 | 3.4 |
-| Ars Technica | news | 34 | 6 | 0 | 14 | 4.1 |
+| Ars Technica | news | 35 | 7 | 0 | 14 | 4.1 |
+| OpenAI | lab | 15 | 7 | 0 | 8 | 3.9 |
+| Billboard | news | 163 | 6 | 14 | 15 | 3.4 |
 | The Record | news | 28 | 6 | 0 | 8 | 4.0 |
 | NDTV | news | 316 | 5 | 0 | 8 | 3.4 |
 | NASA | gov | 21 | 4 | 0 | 5 | 3.2 |
 | arXiv cs.AI | preprint | 1450 | 3 | 0 | 4 | 4.0 |
-| The Hollywood Reporter | news | 163 | 3 | 5 | 10 | 3.5 |
+| The Hollywood Reporter | news | 167 | 3 | 5 | 10 | 3.5 |
 | MarketWatch | news | 89 | 3 | 0 | 4 | 3.5 |
 | Game Developer | news | 10 | 3 | 0 | 5 | 3.6 |
 | SpaceNews | news | 5 | 3 | 0 | 3 | 3.3 |
-| Investing.com | news | 507 | 2 | 0 | 2 | 4.0 |
-| Variety | news | 207 | 2 | 12 | 6 | 3.2 |
+| Investing.com | news | 515 | 2 | 0 | 2 | 4.0 |
+| Variety | news | 217 | 2 | 12 | 6 | 3.2 |
 | Koimoi | news | 32 | 2 | 0 | 3 | – |
 | Universe Today | news | 14 | 2 | 0 | 8 | 3.9 |
 | CNBC | news | 13 | 2 | 0 | 2 | 4.0 |
 | Foreign Affairs | mag | 10 | 2 | 0 | 3 | 4.3 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 3 | 3.7 |
-| Deadline | news | 198 | 1 | 1 | 1 | 3.0 |
+| Deadline | news | 204 | 1 | 1 | 1 | 3.0 |
 | IGN | news | 136 | 1 | 19 | 9 | 3.6 |
 | Dezeen | mag | 24 | 1 | 0 | 4 | 3.0 |
 | The Better India | news | 20 | 1 | 1 | 5 | 3.6 |
