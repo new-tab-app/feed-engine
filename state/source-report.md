@@ -1,10 +1,10 @@
 # Sources, last 7 days
 
-Updated 2026-12-17 14:08 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-17 14:58 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| TechCrunch | news | 63 | 15 | 0 | 38 | 3.8 |
+| TechCrunch | news | 63 | 15 | 0 | 37 | 3.8 |
 | BleepingComputer | news | 39 | 15 | 0 | 24 | 4.0 |
 | Inc42 | news | 85 | 12 | 0 | 20 | 3.6 |
 | The Verge | news | 64 | 11 | 2 | 30 | 3.6 |
