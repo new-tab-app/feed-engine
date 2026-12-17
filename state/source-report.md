@@ -1,28 +1,28 @@
 # Sources, last 7 days
 
-Updated 2026-12-17 20:52 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-17 21:51 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| TechCrunch | news | 81 | 16 | 0 | 35 | 3.8 |
+| TechCrunch | news | 84 | 16 | 0 | 34 | 3.8 |
 | BleepingComputer | news | 46 | 16 | 0 | 25 | 4.0 |
-| The Verge | news | 70 | 13 | 2 | 29 | 3.6 |
-| Inc42 | news | 93 | 12 | 0 | 20 | 3.6 |
+| Inc42 | news | 95 | 13 | 0 | 20 | 3.6 |
+| The Verge | news | 71 | 13 | 2 | 29 | 3.6 |
 | YourStory | news | 83 | 10 | 0 | 14 | 3.3 |
-| Ars Technica | news | 38 | 8 | 0 | 15 | 4.1 |
-| Billboard | news | 171 | 7 | 14 | 16 | 3.4 |
+| Billboard | news | 176 | 8 | 14 | 17 | 3.4 |
+| Ars Technica | news | 40 | 8 | 0 | 15 | 4.1 |
 | The Record | news | 30 | 7 | 0 | 9 | 4.0 |
 | OpenAI | lab | 15 | 7 | 0 | 8 | 3.9 |
 | NDTV | news | 335 | 5 | 0 | 7 | 3.5 |
 | NASA | gov | 26 | 5 | 0 | 6 | 3.3 |
 | arXiv cs.AI | preprint | 1766 | 4 | 0 | 5 | 4.0 |
 | Game Developer | news | 12 | 4 | 0 | 5 | 3.4 |
-| The Hollywood Reporter | news | 178 | 3 | 5 | 10 | 3.5 |
-| MarketWatch | news | 92 | 3 | 0 | 4 | 3.5 |
+| The Hollywood Reporter | news | 182 | 3 | 5 | 10 | 3.5 |
+| MarketWatch | news | 93 | 3 | 0 | 4 | 3.5 |
 | Google Developers Blog | eng | 7 | 3 | 0 | 3 | 3.7 |
 | SpaceNews | news | 6 | 3 | 0 | 3 | 3.3 |
-| Investing.com | news | 536 | 2 | 0 | 2 | 4.0 |
-| Variety | news | 229 | 2 | 12 | 6 | 3.2 |
+| Investing.com | news | 545 | 2 | 0 | 2 | 4.0 |
+| Variety | news | 231 | 2 | 12 | 6 | 3.2 |
 | Koimoi | news | 34 | 2 | 0 | 3 | – |
 | Universe Today | news | 14 | 2 | 0 | 7 | 3.9 |
 | CNBC | news | 13 | 2 | 0 | 2 | 4.0 |
@@ -46,7 +46,7 @@ Updated 2026-12-17 20:52 UTC. Seen: new articles in the source's feed. Written: 
 | LWN.net | news | 17 | 0 | 0 | 1 | 4.0 |
 | Simon Willison | nl | 14 | 0 | 0 | 1 | 3.0 |
 | MIT Technology Review | mag | 14 | 0 | 0 | 1 | 4.0 |
-| EFF | nl | 6 | 0 | 0 | 3 | 4.0 |
+| EFF | nl | 6 | 0 | 0 | 1 | 4.0 |
 | Nielsen Norman Group | mag | 0 | 0 | 0 | 1 | 4.0 |
 | CNBC | news | 0 | 0 | 0 | 2 | 3.5 |
 
