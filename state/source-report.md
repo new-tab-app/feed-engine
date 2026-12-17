@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-17 09:05 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-17 09:58 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -8,25 +8,25 @@ Updated 2026-12-17 09:05 UTC. Seen: new articles in the source's feed. Written: 
 | BleepingComputer | news | 35 | 13 | 0 | 24 | 3.9 |
 | Inc42 | news | 76 | 12 | 0 | 21 | 3.7 |
 | The Verge | news | 58 | 10 | 2 | 29 | 3.6 |
-| YourStory | news | 76 | 9 | 0 | 14 | 3.3 |
-| OpenAI | lab | 13 | 7 | 0 | 8 | 3.9 |
+| YourStory | news | 76 | 9 | 0 | 13 | 3.3 |
+| OpenAI | lab | 14 | 7 | 0 | 8 | 3.9 |
 | Billboard | news | 147 | 6 | 14 | 17 | 3.5 |
-| NDTV | news | 274 | 5 | 0 | 9 | 3.4 |
+| NDTV | news | 280 | 5 | 0 | 8 | 3.4 |
 | Ars Technica | news | 29 | 4 | 0 | 12 | 4.2 |
 | The Record | news | 21 | 4 | 0 | 6 | 4.0 |
 | NASA | gov | 21 | 4 | 0 | 6 | 3.3 |
 | arXiv cs.AI | preprint | 1450 | 3 | 0 | 4 | 4.0 |
 | The Hollywood Reporter | news | 146 | 3 | 5 | 10 | 3.5 |
-| MarketWatch | news | 76 | 3 | 0 | 4 | 3.5 |
+| MarketWatch | news | 77 | 3 | 0 | 4 | 3.5 |
 | Game Developer | news | 10 | 3 | 0 | 5 | 3.6 |
-| Investing.com | news | 445 | 2 | 0 | 2 | 4.0 |
-| Variety | news | 189 | 2 | 12 | 6 | 3.2 |
+| Investing.com | news | 454 | 2 | 0 | 2 | 4.0 |
+| Variety | news | 191 | 2 | 12 | 6 | 3.2 |
 | Koimoi | news | 27 | 2 | 0 | 3 | – |
 | Universe Today | news | 14 | 2 | 0 | 8 | 3.9 |
 | Foreign Affairs | mag | 10 | 2 | 0 | 3 | 4.3 |
 | CNBC | news | 10 | 2 | 0 | 2 | 4.0 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 3 | 3.7 |
-| Deadline | news | 179 | 1 | 1 | 1 | 3.0 |
+| Deadline | news | 180 | 1 | 1 | 1 | 3.0 |
 | IGN | news | 122 | 1 | 19 | 9 | 3.6 |
 | Dezeen | mag | 24 | 1 | 0 | 4 | 3.0 |
 | The Better India | news | 20 | 1 | 1 | 5 | 3.6 |
@@ -59,7 +59,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1051 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 251 | 0 | 0 | 0 | – |
-| STAT | news | 44 | 0 | 0 | 0 | – |
+| STAT | news | 50 | 0 | 0 | 0 | – |
 | IndieWire | news | 27 | 0 | 0 | 0 | – |
 | InfoQ | news | 21 | 0 | 0 | 0 | – |
 | Sifted | news | 21 | 0 | 0 | 0 | – |
