@@ -1,35 +1,35 @@
 # Sources, last 7 days
 
-Updated 2026-12-18 19:54 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-18 20:50 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| BleepingComputer | news | 51 | 19 | 0 | 23 | 4.0 |
-| The Verge | news | 88 | 18 | 2 | 28 | 3.6 |
-| Inc42 | news | 112 | 17 | 0 | 24 | 3.6 |
-| TechCrunch | news | 91 | 17 | 0 | 29 | 3.8 |
-| Billboard | news | 212 | 11 | 14 | 14 | 3.5 |
+| BleepingComputer | news | 53 | 19 | 0 | 23 | 4.0 |
+| The Verge | news | 88 | 18 | 2 | 26 | 3.7 |
+| Inc42 | news | 113 | 17 | 0 | 24 | 3.6 |
+| TechCrunch | news | 92 | 17 | 0 | 29 | 3.8 |
+| Billboard | news | 219 | 11 | 14 | 14 | 3.5 |
 | Ars Technica | news | 50 | 11 | 0 | 16 | 3.9 |
 | YourStory | news | 101 | 10 | 0 | 11 | 3.4 |
 | The Record | news | 37 | 9 | 0 | 10 | 4.0 |
-| OpenAI | lab | 18 | 7 | 0 | 7 | 3.7 |
+| OpenAI | lab | 19 | 8 | 0 | 8 | 3.8 |
 | arXiv cs.AI | preprint | 2204 | 5 | 0 | 5 | 4.0 |
-| NDTV | news | 435 | 5 | 0 | 7 | 3.5 |
-| The Hollywood Reporter | news | 221 | 5 | 5 | 12 | 3.5 |
+| NDTV | news | 436 | 5 | 0 | 7 | 3.5 |
+| The Hollywood Reporter | news | 225 | 5 | 5 | 12 | 3.5 |
 | NASA | gov | 36 | 5 | 0 | 6 | 3.3 |
 | Universe Today | news | 19 | 4 | 0 | 8 | 4.0 |
-| Game Developer | news | 14 | 4 | 0 | 5 | 3.4 |
+| Game Developer | news | 14 | 4 | 0 | 4 | 3.3 |
 | Google Developers Blog | eng | 8 | 4 | 0 | 4 | 3.8 |
-| Investing.com | news | 725 | 3 | 0 | 3 | 4.0 |
-| Variety | news | 287 | 3 | 12 | 6 | 3.3 |
-| MarketWatch | news | 108 | 3 | 0 | 3 | 3.7 |
+| Investing.com | news | 733 | 3 | 0 | 3 | 4.0 |
+| Variety | news | 289 | 3 | 12 | 6 | 3.3 |
+| MarketWatch | news | 109 | 3 | 0 | 3 | 3.7 |
 | Foreign Affairs | mag | 12 | 3 | 0 | 3 | 4.3 |
 | SpaceNews | news | 6 | 3 | 0 | 3 | 3.3 |
 | Koimoi | news | 40 | 2 | 0 | 3 | – |
 | CNBC | news | 16 | 2 | 0 | 2 | 4.0 |
 | Carbon Brief | news | 6 | 2 | 0 | 2 | 4.0 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 2 | 3.5 |
-| Deadline | news | 266 | 1 | 1 | 1 | 3.0 |
+| Deadline | news | 270 | 1 | 1 | 1 | 3.0 |
 | IGN | news | 177 | 1 | 19 | 6 | 3.3 |
 | Dezeen | mag | 42 | 1 | 0 | 3 | 3.0 |
 | The Better India | news | 25 | 1 | 1 | 3 | 3.7 |
@@ -43,10 +43,9 @@ Updated 2026-12-18 19:54 UTC. Seen: new articles in the source's feed. Written: 
 | Stereogum | mag | 53 | 0 | 1 | 1 | 3.0 |
 | designboom | mag | 39 | 0 | 0 | 1 | 3.0 |
 | Simon Willison | nl | 21 | 0 | 0 | 1 | 3.0 |
-| EFF | nl | 7 | 0 | 0 | 1 | 4.0 |
 | CNBC | news | 0 | 0 | 0 | 2 | 3.5 |
 
-## Nothing written (83)
+## Nothing written (84)
 
 Candidates to replace, or sources whose feed failed.
 
@@ -70,6 +69,7 @@ Candidates to replace, or sources whose feed failed.
 | NVIDIA Technical Blog | lab | 12 | 0 | 0 | 0 | – |
 | Science News | news | 11 | 0 | 0 | 0 | – |
 | NPR Music | news | 10 | 0 | 0 | 0 | – |
+| EFF | nl | 7 | 0 | 0 | 0 | – |
 | Android Developers Blog | eng | 6 | 0 | 0 | 0 | – |
 | Schneier on Security | nl | 6 | 0 | 0 | 0 | – |
 | Spaceflight Now | news | 6 | 0 | 0 | 0 | – |
