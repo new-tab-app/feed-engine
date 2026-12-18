@@ -1,28 +1,28 @@
 # Sources, last 7 days
 
-Updated 2026-12-18 22:46 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-18 23:43 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | BleepingComputer | news | 55 | 20 | 0 | 24 | 4.0 |
 | TechCrunch | news | 94 | 19 | 0 | 30 | 3.8 |
-| The Verge | news | 88 | 18 | 2 | 25 | 3.7 |
+| The Verge | news | 90 | 18 | 2 | 24 | 3.7 |
 | Inc42 | news | 113 | 17 | 0 | 24 | 3.6 |
-| Billboard | news | 226 | 12 | 14 | 15 | 3.5 |
-| Ars Technica | news | 53 | 12 | 0 | 14 | 3.9 |
+| Billboard | news | 229 | 12 | 14 | 13 | 3.5 |
+| Ars Technica | news | 55 | 12 | 0 | 14 | 3.9 |
 | YourStory | news | 101 | 10 | 0 | 11 | 3.4 |
 | The Record | news | 37 | 9 | 0 | 9 | 4.0 |
 | OpenAI | lab | 20 | 9 | 0 | 9 | 3.8 |
 | arXiv cs.AI | preprint | 2204 | 5 | 0 | 5 | 4.0 |
 | NDTV | news | 438 | 5 | 0 | 7 | 3.5 |
-| The Hollywood Reporter | news | 233 | 5 | 5 | 12 | 3.5 |
+| The Hollywood Reporter | news | 238 | 5 | 5 | 12 | 3.5 |
 | NASA | gov | 36 | 5 | 0 | 6 | 3.3 |
 | Universe Today | news | 19 | 4 | 0 | 8 | 4.0 |
 | Game Developer | news | 14 | 4 | 0 | 4 | 3.3 |
 | Google Developers Blog | eng | 8 | 4 | 0 | 4 | 3.8 |
-| Investing.com | news | 749 | 3 | 0 | 3 | 4.0 |
-| Variety | news | 297 | 3 | 12 | 6 | 3.3 |
-| MarketWatch | news | 112 | 3 | 0 | 3 | 3.7 |
+| Investing.com | news | 758 | 3 | 0 | 3 | 4.0 |
+| Variety | news | 299 | 3 | 12 | 6 | 3.3 |
+| MarketWatch | news | 113 | 3 | 0 | 3 | 3.7 |
 | Foreign Affairs | mag | 12 | 3 | 0 | 3 | 4.3 |
 | SpaceNews | news | 6 | 3 | 0 | 3 | 3.3 |
 | Koimoi | news | 40 | 2 | 0 | 3 | – |
@@ -30,7 +30,7 @@ Updated 2026-12-18 22:46 UTC. Seen: new articles in the source's feed. Written: 
 | Carbon Brief | news | 6 | 2 | 0 | 2 | 4.0 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 2 | 3.5 |
 | Deadline | news | 276 | 1 | 1 | 1 | 3.0 |
-| IGN | news | 182 | 1 | 19 | 6 | 3.3 |
+| IGN | news | 186 | 1 | 19 | 6 | 3.3 |
 | Dezeen | mag | 42 | 1 | 0 | 3 | 3.0 |
 | The Better India | news | 25 | 1 | 1 | 3 | 3.7 |
 | Colossal | mag | 11 | 1 | 0 | 1 | 4.0 |
@@ -79,6 +79,7 @@ Candidates to replace, or sources whose feed failed.
 | IEEE Spectrum | mag | 4 | 0 | 0 | 0 | – |
 | Money Stuff | nl | 4 | 0 | 0 | 0 | – |
 | Yale Environment 360 | mag | 4 | 0 | 0 | 0 | – |
+| NASASpaceFlight | news | 4 | 0 | 0 | 0 | – |
 | GitHub Blog | eng | 3 | 0 | 0 | 0 | – |
 | Kubernetes Blog | eng | 3 | 0 | 0 | 0 | – |
 | The Pragmatic Engineer | nl | 3 | 0 | 0 | 0 | – |
@@ -93,7 +94,6 @@ Candidates to replace, or sources whose feed failed.
 | web.dev | eng | 1 | 0 | 0 | 0 | – |
 | Krebs on Security | news | 1 | 0 | 0 | 0 | – |
 | Knowable Magazine | mag | 1 | 0 | 0 | 0 | – |
-| NASASpaceFlight | news | 1 | 0 | 0 | 0 | – |
 | Stripe Blog | eng | 0 | 0 | 0 | 0 | – |
 | Figma Blog | eng | 0 | 0 | 0 | 0 | – |
 | Discord Blog | eng | 0 | 0 | 0 | 0 | – |
