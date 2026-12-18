@@ -1,12 +1,12 @@
 # Sources, last 7 days
 
-Updated 2026-12-18 02:02 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-18 02:57 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| TechCrunch | news | 87 | 16 | 0 | 32 | 3.8 |
+| TechCrunch | news | 88 | 17 | 0 | 33 | 3.8 |
+| The Verge | news | 77 | 16 | 2 | 29 | 3.6 |
 | BleepingComputer | news | 46 | 16 | 0 | 23 | 4.0 |
-| The Verge | news | 76 | 15 | 2 | 29 | 3.6 |
 | Inc42 | news | 95 | 13 | 0 | 20 | 3.6 |
 | YourStory | news | 83 | 10 | 0 | 14 | 3.3 |
 | Billboard | news | 186 | 8 | 14 | 16 | 3.4 |
@@ -17,22 +17,22 @@ Updated 2026-12-18 02:02 UTC. Seen: new articles in the source's feed. Written: 
 | NASA | gov | 26 | 5 | 0 | 6 | 3.3 |
 | arXiv cs.AI | preprint | 1766 | 4 | 0 | 5 | 4.0 |
 | Game Developer | news | 12 | 4 | 0 | 5 | 3.4 |
-| Investing.com | news | 572 | 3 | 0 | 3 | 4.0 |
-| The Hollywood Reporter | news | 188 | 3 | 5 | 10 | 3.5 |
+| Investing.com | news | 582 | 3 | 0 | 3 | 4.0 |
+| The Hollywood Reporter | news | 192 | 3 | 5 | 10 | 3.5 |
 | MarketWatch | news | 97 | 3 | 0 | 4 | 3.5 |
 | Google Developers Blog | eng | 7 | 3 | 0 | 3 | 3.7 |
 | SpaceNews | news | 6 | 3 | 0 | 3 | 3.3 |
-| Variety | news | 242 | 2 | 12 | 5 | 3.2 |
+| Variety | news | 246 | 2 | 12 | 5 | 3.2 |
 | Koimoi | news | 34 | 2 | 0 | 3 | – |
 | Universe Today | news | 14 | 2 | 0 | 7 | 3.9 |
 | CNBC | news | 13 | 2 | 0 | 2 | 4.0 |
 | Foreign Affairs | mag | 11 | 2 | 0 | 3 | 4.3 |
 | Carbon Brief | news | 4 | 2 | 0 | 2 | 4.0 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 3 | 3.7 |
-| Deadline | news | 234 | 1 | 1 | 1 | 3.0 |
+| Deadline | news | 238 | 1 | 1 | 1 | 3.0 |
 | IGN | news | 155 | 1 | 19 | 7 | 3.4 |
 | Dezeen | mag | 33 | 1 | 0 | 4 | 3.0 |
-| The Better India | news | 20 | 1 | 1 | 5 | 3.6 |
+| The Better India | news | 20 | 1 | 1 | 4 | 3.8 |
 | Colossal | mag | 8 | 1 | 0 | 1 | 4.0 |
 | Meta Engineering | eng | 3 | 1 | 0 | 1 | 3.0 |
 | Microsoft Research | lab | 1 | 1 | 0 | 1 | 4.0 |
