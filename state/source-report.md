@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-18 01:13 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-18 02:02 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -30,7 +30,7 @@ Updated 2026-12-18 01:13 UTC. Seen: new articles in the source's feed. Written: 
 | Carbon Brief | news | 4 | 2 | 0 | 2 | 4.0 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 3 | 3.7 |
 | Deadline | news | 234 | 1 | 1 | 1 | 3.0 |
-| IGN | news | 155 | 1 | 19 | 8 | 3.5 |
+| IGN | news | 155 | 1 | 19 | 7 | 3.4 |
 | Dezeen | mag | 33 | 1 | 0 | 4 | 3.0 |
 | The Better India | news | 20 | 1 | 1 | 5 | 3.6 |
 | Colossal | mag | 8 | 1 | 0 | 1 | 4.0 |
