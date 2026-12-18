@@ -27,6 +27,8 @@ import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs"
 import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
 
+import { PICTURE_CHECK_VERSION } from "./picture-check.mjs"
+
 /** The editable list of picture sources */
 export const IMAGE_SOURCES = JSON.parse(
   readFileSync(
@@ -418,7 +420,9 @@ export async function fromAi(
       `Illustration: ${story.tags?.visual || story.imageQuery || story.tags?.field || story.title}`,
       200
     ),
-    imageCredit: "AI-generated illustration"
+    imageCredit: "AI-generated illustration",
+    // not online until the site is pushed: the picture check reads it here
+    localFile: join(repoDir, "images", `${id}.jpg`)
   }
 }
 
@@ -442,6 +446,8 @@ export async function findImage(
     aiGapMs,
     /** pictures other stories already use */
     avoid = new Set(),
+    /** the quality bar (picture-check.mjs): `(found, story) => { ok, why, checked }` */
+    check,
     log = () => {}
   }
 ) {
@@ -481,6 +487,21 @@ export async function findImage(
         }[source]
         found = finder ? await finder(query, ctx) : null
       }
+      let pictureCheck
+      if (found && check) {
+        const verdict = await check(found, story)
+        pictureCheck = {
+          v: PICTURE_CHECK_VERSION,
+          checked: verdict.checked,
+          ...(verdict.why ? { why: verdict.why } : {})
+        }
+        if (!verdict.ok) {
+          log(`  picture from ${source} turned down: ${verdict.why}`)
+          avoid.add(found.imageOrigin ?? found.image)
+          if (found.localFile) rmSync(found.localFile, { force: true })
+          continue
+        }
+      }
       if (found && PHOTO_SOURCES.has(source) && repoDir) {
         // keep the library's address to spot the same photo on two stories
         const origin = found.image
@@ -492,7 +513,12 @@ export async function findImage(
       }
       if (found) {
         avoid.add(found.imageOrigin ?? found.image)
-        return { ...found, imageSource: source }
+        const { localFile: _file, ...picture } = found
+        return {
+          ...picture,
+          imageSource: source,
+          ...(pictureCheck ? { pictureCheck } : {})
+        }
       }
     } catch (error) {
       log(`  picture from ${source} failed: ${error.message}`)

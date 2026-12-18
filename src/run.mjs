@@ -55,6 +55,7 @@ import {
   sourceReport,
   withinDailyCaps
 } from "./daily.mjs"
+import { checkPicture, PICTURE_CHECK_VERSION } from "./picture-check.mjs"
 import { hiddenIds, isPending, renderReview } from "./review.mjs"
 import { writeDrafts } from "./social.mjs"
 import {
@@ -338,6 +339,7 @@ async function write({
       ...(story.imageQuery ? { imageQuery: story.imageQuery } : {}),
       ...(found?.imageSource === "ai" ? { aiKeyedV4: true } : {}),
       ...(found?.imageOrigin ? { imageOrigin: found.imageOrigin } : {}),
+      ...(found?.pictureCheck ? { pictureCheck: found.pictureCheck } : {}),
       ...(story.quality
         ? { quality: story.quality, rubric: RUBRIC_VERSION }
         : {}),
@@ -419,6 +421,7 @@ export async function upgradeExcerpts({
         : {},
       found?.imageSource === "ai" ? { aiKeyedV4: true } : {},
       found?.imageOrigin ? { imageOrigin: found.imageOrigin } : {},
+      found?.pictureCheck ? { pictureCheck: found.pictureCheck } : {},
       out.story.quality
         ? { quality: out.story.quality, rubric: RUBRIC_VERSION }
         : {},
@@ -721,7 +724,63 @@ function dropPicture(entry) {
   delete entry.item.imageCredit
   Object.assign(entry.article, { image: "", imageAlt: "" })
   delete entry.imageOrigin
+  delete entry.pictureCheck
   entry.pictureTries = 0
+}
+
+/** Pictures turned down are remembered (the newest 500) so no story picks them again */
+const MAX_REJECTED = 500
+export function rememberRejected(state, address) {
+  if (!address) return
+  const list = (state.rejectedPictures ??= [])
+  if (!list.includes(address)) list.push(address)
+  if (list.length > MAX_REJECTED) list.splice(0, list.length - MAX_REJECTED)
+}
+
+/** What a story's picture should show, for the picture check */
+export const pictureSubject = (story) =>
+  String(story.tags?.visual || story.imageQuery || story.title || "").trim()
+
+/**
+ * Published pictures not yet looked at (made before the picture check, or
+ * when a run's looks ran out) are looked at now, newest first. A picture that
+ * fails the bar is taken down and remembered, so backfillImages looks for
+ * another. `check(found, story)` is the run's picture check.
+ */
+export async function recheckPictures({ state, limit, check, log = () => {} }) {
+  if (limit <= 0) return 0
+  const due = state.stories
+    .filter(
+      (s) =>
+        s.item.image &&
+        !(s.pictureCheck?.checked && s.pictureCheck.v >= PICTURE_CHECK_VERSION)
+    )
+    .sort((a, b) => b.item.publishedAt.localeCompare(a.item.publishedAt))
+    .slice(0, limit)
+  let dropped = 0
+  for (const entry of due) {
+    const { item } = entry
+    const story = {
+      title: item.title,
+      imageQuery: entry.imageQuery,
+      tags: tagsFromList(item.tags)
+    }
+    const found = {
+      image: item.image,
+      imageOrigin: entry.imageOrigin,
+      imageAlt: item.imageAlt
+    }
+    const verdict = await check(found, story)
+    if (!verdict.ok) {
+      log(`  picture taken down (${verdict.why}): ${item.id}`)
+      rememberRejected(state, entry.imageOrigin ?? item.image)
+      dropPicture(entry)
+      dropped++
+    } else if (verdict.checked) {
+      entry.pictureCheck = { v: PICTURE_CHECK_VERSION, checked: true }
+    }
+  }
+  return dropped
 }
 
 /**
@@ -836,6 +895,7 @@ export async function backfillImages({
     }
     if (found.imageSource === "ai") entry.aiKeyedV4 = true
     if (found.imageOrigin) entry.imageOrigin = found.imageOrigin
+    if (found.pictureCheck) entry.pictureCheck = found.pictureCheck
     Object.assign(item, fields)
     Object.assign(article, { image: found.image, imageAlt: found.imageAlt })
     added++
@@ -947,20 +1007,38 @@ export async function main(argv = process.argv.slice(2)) {
         console.log(`  [${p.score}] ${p.source}: ${p.title}`)
       return 0
     }
-    const budget = { ai: config.aiImagesPerRun }
-    // one picture per story: skip those already on another story
-    const avoid = new Set(
-      state.stories.map((s) => s.imageOrigin ?? s.item.image).filter(Boolean)
-    )
+    const budget = {
+      ai: config.aiImagesPerRun,
+      looks: config.pictureLooksPerRun
+    }
+    // one picture per story: skip those already on another story, and those turned down
+    const avoid = new Set([
+      ...state.stories
+        .map((s) => s.imageOrigin ?? s.item.image)
+        .filter(Boolean),
+      ...(state.rejectedPictures ?? [])
+    ])
+    const userAgent = `NewTabFeedBot/1.0 (+${config.siteUrl}/about.html)`
+    const check = async (found, story) => {
+      const verdict = await checkPicture(found, pictureSubject(story), {
+        budget,
+        userAgent,
+        model: config.geminiModel,
+        log
+      })
+      if (!verdict.ok) rememberRejected(state, found.imageOrigin ?? found.image)
+      return verdict
+    }
     const picture = (story, candidate, page, id) =>
       findImage(story, candidate, page, {
         id,
         avoid,
+        check,
         sources: config.images,
         budget,
         repoDir: opts.publish ? config.feedRepoDir : "",
         siteUrl: config.siteUrl,
-        userAgent: `NewTabFeedBot/1.0 (+${config.siteUrl}/about.html)`,
+        userAgent,
         log
       })
     const made = await write({
@@ -1010,7 +1088,6 @@ export async function main(argv = process.argv.slice(2)) {
       config.longReadsPerRun,
       config.longReadsPerDay - longDone
     )
-    const userAgent = `NewTabFeedBot/1.0 (+${config.siteUrl}/about.html)`
     const long = await longReads({
       state,
       limit: longRoom,
@@ -1052,6 +1129,13 @@ export async function main(argv = process.argv.slice(2)) {
       log
     })
     if (gisted) log(`${gisted} card gists written`)
+    const takenDown = await recheckPictures({
+      state,
+      limit: config.pictureRecheckPerRun,
+      check,
+      log
+    })
+    if (takenDown) log(`${takenDown} pictures taken down by the picture check`)
     if (opts.publish && config.feedRepoDir) {
       await localiseImages({
         state,

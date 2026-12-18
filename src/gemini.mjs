@@ -42,7 +42,9 @@ export function geminiText(reply) {
 
 /**
  * Same contract as runClaude: resolves with the model's text.
- * `fetchImpl`, `apiKey` and `gapMs` can be passed in for tests.
+ * `prompt` is text, or a list of Gemini parts (text and inline pictures, as
+ * picture-check.mjs sends). `fetchImpl`, `apiKey` and `gapMs` can be passed in
+ * for tests.
  */
 export async function runGemini(
   prompt,
@@ -68,7 +70,12 @@ export async function runGemini(
         "x-goog-api-key": apiKey ?? ""
       },
       body: JSON.stringify({
-        contents: [{ role: "user", parts: [{ text: prompt }] }],
+        contents: [
+          {
+            role: "user",
+            parts: Array.isArray(prompt) ? prompt : [{ text: prompt }]
+          }
+        ],
         generationConfig: {
           temperature: 0.3,
           maxOutputTokens,
