@@ -41,7 +41,11 @@ jobs:
           FEED_GEMINI_MODEL: ${{ vars.FEED_GEMINI_MODEL }}
           # optional: more pictures (free keys)
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_API_KEY }}
+          # free AI pictures when Pollinations has no credit: Cloudflare Workers AI
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           # paid alternative: the Claude API
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           FEED_MODEL: ${{ vars.FEED_MODEL }}

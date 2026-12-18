@@ -6,7 +6,10 @@
     "licence": "Public domain (NASA media policy)",
     "key": null,
     "enabled": true,
-    "goodFor": { "topics": [], "styles": [] },
+    "goodFor": {
+      "topics": [],
+      "styles": []
+    },
     "notes": "Used only for NASA's own articles, when the picture has a description."
   },
   {
@@ -84,16 +87,33 @@
     "notes": "Strong for everyday, office and lifestyle scenes. 200 requests an hour free."
   },
   {
+    "id": "pixabay",
+    "name": "Pixabay",
+    "site": "https://pixabay.com",
+    "docs": "https://pixabay.com/api/docs/",
+    "licence": "Pixabay content licence; images must be downloaded, not hotlinked for long",
+    "key": "PIXABAY_API_KEY",
+    "enabled": true,
+    "goodFor": {
+      "topics": [],
+      "styles": []
+    },
+    "notes": "Photos only (no illustrations), at least 1200 px wide; downloaded and saved on the site as Pixabay asks. Free key."
+  },
+  {
     "id": "ai",
-    "name": "Pollinations (AI illustration)",
+    "name": "AI illustration (Pollinations, then Cloudflare Workers AI)",
     "site": "https://pollinations.ai",
     "api": "https://gen.pollinations.ai/image/",
     "docs": "https://enter.pollinations.ai/api/docs",
     "licence": "AI-generated; credited as such",
-    "key": "POLLINATIONS_TOKEN",
+    "key": "POLLINATIONS_TOKEN, or CLOUDFLARE_ACCOUNT_ID + CLOUDFLARE_API_TOKEN",
     "enabled": true,
-    "goodFor": { "topics": [], "styles": [] },
-    "notes": "The fallback for every story, and the first choice for abstract, futuristic, data and playful stories. Saved into the site."
+    "goodFor": {
+      "topics": [],
+      "styles": []
+    },
+    "notes": "The fallback for every story, and the first choice for abstract, futuristic, data and playful stories. Pollinations is tried first when its token is set; when it has no credit left (402) or isn't set, Cloudflare Workers AI's free daily allowance draws instead (FLUX.1 schnell). Saved into the site."
   },
   {
     "id": "unsplash",
@@ -103,19 +123,11 @@
     "licence": "Unsplash licence; the API requires hotlinking and credit",
     "key": "UNSPLASH_ACCESS_KEY",
     "enabled": false,
-    "goodFor": { "topics": [], "styles": ["natural", "urban", "human"] },
+    "goodFor": {
+      "topics": [],
+      "styles": ["natural", "urban", "human"]
+    },
     "notes": "Not wired up yet. Free key; 50 requests an hour in demo mode."
-  },
-  {
-    "id": "pixabay",
-    "name": "Pixabay",
-    "site": "https://pixabay.com",
-    "docs": "https://pixabay.com/api/docs/",
-    "licence": "Pixabay content licence; images must be downloaded, not hotlinked for long",
-    "key": "PIXABAY_API_KEY",
-    "enabled": false,
-    "goodFor": { "topics": [], "styles": ["natural", "playful", "abstract"] },
-    "notes": "Not wired up yet. Also has illustrations and vectors."
   },
   {
     "id": "met",
@@ -167,7 +179,10 @@
     "licence": "Varies; the Free to Use sets are cleared",
     "key": null,
     "enabled": false,
-    "goodFor": { "topics": ["policy"], "styles": ["cultural"] },
+    "goodFor": {
+      "topics": ["policy"],
+      "styles": ["cultural"]
+    },
     "notes": "Not wired up yet. History, maps and American archives."
   },
   {
@@ -177,7 +192,10 @@
     "licence": "Many images CC BY-SA 3.0 IGO; check each",
     "key": null,
     "enabled": false,
-    "goodFor": { "topics": ["space"], "styles": ["scientific"] },
+    "goodFor": {
+      "topics": ["space"],
+      "styles": ["scientific"]
+    },
     "notes": "No public API. Worth a manual look for space stories."
   }
 ]

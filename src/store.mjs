@@ -48,6 +48,13 @@ export const DEFAULT_CONFIG = {
   images: DEFAULT_IMAGE_SOURCES,
   /** AI illustrations per run (Pollinations' free tier draws one every 45 s) */
   aiImagesPerRun: 3,
+  /**
+   * Pictures Gemini looks at per run for the quality bar (picture-check.mjs):
+   * new pictures first, then published ones not looked at yet
+   */
+  pictureLooksPerRun: 20,
+  /** Published pictures re-checked per run (from the looks above) */
+  pictureRecheckPerRun: 10,
   /** Older stories without a picture that get one try per run */
   imageBackfillPerRun: 10,
   /** Older stories without tags given tags per run (a short, cheap prompt each) */
