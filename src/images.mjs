@@ -43,6 +43,7 @@ const ADAPTED = new Set([
   "commons",
   "openverse",
   "pexels",
+  "pixabay",
   "ai"
 ])
 export const DEFAULT_IMAGE_SOURCES = IMAGE_SOURCES.filter(
@@ -100,7 +101,8 @@ export const PHOTO_SOURCES = new Set([
   "commons",
   "openverse",
   "nasa-library",
-  "pexels"
+  "pexels",
+  "pixabay"
 ])
 
 // ---------------------------------------------------------------------------
@@ -172,9 +174,6 @@ export async function saveCopy(
   const version = createHash("sha1").update(bytes).digest("hex").slice(0, 8)
   return `${siteUrl}/images/${id}.${ext}?v=${version}`
 }
-/** Pollinations' free tier allows one picture every 45 seconds */
-const AI_GAP_MS = 46_000
-let lastAi = 0
 
 /** HTML from Commons metadata, as plain text */
 function plain(html) {
@@ -357,6 +356,65 @@ export async function fromPexels(query, { fetchImpl, env, avoid = new Set() }) {
   }
 }
 
+/** Pixabay: free licence, photos must be downloaded (saveCopy does); needs a free key */
+export async function fromPixabay(
+  query,
+  { fetchImpl, env, avoid = new Set() }
+) {
+  if (!env.PIXABAY_API_KEY) return null
+  const params = new URLSearchParams({
+    key: env.PIXABAY_API_KEY,
+    q: query.slice(0, 100),
+    image_type: "photo",
+    orientation: "horizontal",
+    safesearch: "true",
+    min_width: "1200",
+    per_page: "10"
+  })
+  const data = await getJson(fetchImpl, `https://pixabay.com/api/?${params}`)
+  const hit = (data?.hits ?? []).find(
+    (h) =>
+      h.largeImageURL && !avoid.has(h.largeImageURL) && fitsStory(query, h.tags)
+  )
+  if (!hit) return null
+  return {
+    image: hit.largeImageURL,
+    imageAlt: short(hit.tags || query, 200),
+    imageCredit: `Photo: ${short(hit.user || "Pixabay", 60)} / Pixabay`
+  }
+}
+
+/**
+ * The searches a story's picture is looked for with, most specific first:
+ * its visual tag, then its main subject (the last two words before "in",
+ * "on", "showing"…: "rocket thruster component in a cleanroom" → "thruster
+ * component"), then the story's field tag. A picture found with a wider
+ * search is kept only once the picture check has looked at it.
+ * Wider searches find more photos; the picture check still asks whether each
+ * shows the story's subject.
+ */
+export function searchQueries(story) {
+  const visual = String(story.tags?.visual ?? story.imageQuery ?? "").trim()
+  // the subject phrase: up to the first "in", "on", "with", "showing"…
+  const all = visual
+    .toLowerCase()
+    .split(/[^a-z0-9]+/)
+    .filter(Boolean)
+  const cut = all.findIndex(
+    (w, i) => STOP_WORDS.has(w) || (i > 0 && /ing$/.test(w))
+  )
+  const head = (cut === -1 ? all : all.slice(0, cut)).filter(
+    (w) => !STOP_WORDS.has(w) && w.length > 2
+  )
+  const field = words(story.tags?.field ?? "").filter((w) => !STOP_WORDS.has(w))
+  const queries = [
+    visual,
+    head.length > 2 ? head.slice(-2).join(" ") : head.join(" "),
+    field.join(" ")
+  ]
+  return [...new Set(queries.map((q) => q.trim()).filter(Boolean))]
+}
+
 /**
  * The words an illustration is drawn from. Image models draw what a prompt
  * names, even after "no", so it only says what to show: the model's concrete
@@ -375,16 +433,11 @@ export function aiPrompt(story) {
   return `Bold flat vector illustration of ${String(subject).toLowerCase()}, one clear central subject, simple geometric shapes, ${look}, wide editorial magazine illustration`
 }
 
-/** Pollinations: draws an illustration and saves it into the site */
-export async function fromAi(
-  story,
-  { fetchImpl, id, repoDir, siteUrl, env, aiGapMs = AI_GAP_MS }
-) {
-  // without a token Pollinations stamps its logo on the picture
-  if (!repoDir || !env.POLLINATIONS_TOKEN) return null
-  const wait = env.POLLINATIONS_TOKEN ? 0 : lastAi + aiGapMs - Date.now()
-  if (wait > 0) await new Promise((resolve) => setTimeout(resolve, wait))
-  lastAi = Date.now()
+/** A drawing service turned the request down for lack of credit or quota */
+class OutOfCredit extends Error {}
+
+/** Pollinations (with a token: no watermark). Resolves with JPEG/PNG/WebP bytes */
+async function drawWithPollinations(prompt, id, { fetchImpl, env }) {
   const params = new URLSearchParams({
     width: "1200",
     height: "630",
@@ -396,24 +449,103 @@ export async function fromAi(
     )
   })
   const res = await fetchImpl(
-    `https://gen.pollinations.ai/image/${encodeURIComponent(aiPrompt(story))}?${params}`,
+    `https://gen.pollinations.ai/image/${encodeURIComponent(prompt)}?${params}`,
     {
-      headers: env.POLLINATIONS_TOKEN
-        ? { authorization: `Bearer ${env.POLLINATIONS_TOKEN}` }
-        : {},
+      headers: { authorization: `Bearer ${env.POLLINATIONS_TOKEN}` },
       signal: AbortSignal.timeout(90_000)
     }
   )
+  if (res.status === 402 || res.status === 429) {
+    throw new OutOfCredit(`Pollinations returned ${res.status}`)
+  }
   if (!res.ok) throw new Error(`Pollinations returned ${res.status}`)
   if (!/^image\/(jpeg|png|webp)/.test(res.headers.get("content-type") ?? "")) {
     throw new Error("Pollinations sent something that isn't a picture")
   }
-  const bytes = Buffer.from(await res.arrayBuffer())
+  return Buffer.from(await res.arrayBuffer())
+}
+
+/**
+ * Cloudflare Workers AI (FLUX.1 schnell), inside its free daily allowance:
+ * needs CLOUDFLARE_ACCOUNT_ID and an API token allowed to use Workers AI.
+ * Draws a square picture; covers crop it.
+ */
+async function drawWithCloudflare(prompt, id, { fetchImpl, env }) {
+  const res = await fetchImpl(
+    `https://api.cloudflare.com/client/v4/accounts/${encodeURIComponent(env.CLOUDFLARE_ACCOUNT_ID)}/ai/run/@cf/black-forest-labs/flux-1-schnell`,
+    {
+      method: "POST",
+      headers: {
+        authorization: `Bearer ${env.CLOUDFLARE_API_TOKEN}`,
+        "content-type": "application/json"
+      },
+      body: JSON.stringify({
+        prompt,
+        steps: 4,
+        seed: [...id].reduce(
+          (h, ch) => (h * 31 + ch.charCodeAt(0)) % 2147483647,
+          7
+        )
+      }),
+      signal: AbortSignal.timeout(90_000)
+    }
+  )
+  if (res.status === 429) throw new OutOfCredit("Cloudflare returned 429")
+  if (!res.ok) throw new Error(`Cloudflare returned ${res.status}`)
+  const data = await res.json()
+  const image = data?.result?.image
+  if (!image) throw new Error("Cloudflare sent no picture")
+  return Buffer.from(image, "base64")
+}
+
+/** The drawing services, tried in order */
+const DRAWERS = [
+  {
+    name: "pollinations",
+    ready: (env) => Boolean(env.POLLINATIONS_TOKEN),
+    draw: drawWithPollinations
+  },
+  {
+    name: "cloudflare",
+    ready: (env) =>
+      Boolean(env.CLOUDFLARE_ACCOUNT_ID && env.CLOUDFLARE_API_TOKEN),
+    draw: drawWithCloudflare
+  }
+]
+
+/** Which drawing services can draw now (a service out of credit sits out the rest of the run) */
+export const drawersReady = (env, out = new Set()) =>
+  DRAWERS.filter((d) => d.ready(env) && !out.has(d.name)).map((d) => d.name)
+
+/**
+ * Draws an AI illustration and saves it into the site: Pollinations first,
+ * then Cloudflare. A service out of credit is skipped for the rest of the run
+ * (`aiOut`, shared through the run's budget).
+ */
+export async function fromAi(
+  story,
+  { fetchImpl, id, repoDir, siteUrl, env, aiOut = new Set(), log = () => {} }
+) {
+  if (!repoDir) return null
+  const prompt = aiPrompt(story)
+  let bytes = null
+  for (const drawer of DRAWERS) {
+    if (!drawer.ready(env) || aiOut.has(drawer.name)) continue
+    try {
+      bytes = await drawer.draw(prompt, id, { fetchImpl, env })
+      break
+    } catch (error) {
+      if (error instanceof OutOfCredit) aiOut.add(drawer.name)
+      log(`  AI picture from ${drawer.name} failed: ${error.message}`)
+    }
+  }
+  if (!bytes) return null
   if (bytes.length > MAX_AI_BYTES || bytes.length < 2_000) {
     throw new Error(`AI picture of ${bytes.length} bytes`)
   }
   mkdirSync(join(repoDir, "images"), { recursive: true })
-  writeFileSync(join(repoDir, "images", `${id}.jpg`), bytes)
+  const file = join(repoDir, "images", `${id}.jpg`)
+  writeFileSync(file, bytes)
   return {
     image: `${siteUrl}/images/${id}.jpg`,
     imageAlt: short(
@@ -422,8 +554,34 @@ export async function fromAi(
     ),
     imageCredit: "AI-generated illustration",
     // not online until the site is pushed: the picture check reads it here
-    localFile: join(repoDir, "images", `${id}.jpg`)
+    localFile: file
   }
+}
+
+/** Photo libraries searched by words */
+const LIBRARIES = {
+  commons: fromCommons,
+  "nasa-library": fromNasaLibrary,
+  openverse: fromOpenverse,
+  pexels: fromPexels,
+  pixabay: fromPixabay
+}
+
+/**
+ * Each source in order, libraries with the most specific search; then the
+ * libraries again with each wider search, before a final AI illustration
+ * (real photos first). `[source, query]` pairs.
+ */
+export function attempts(sources, queries) {
+  const [first, ...wider] = queries
+  const list = sources.map((s) => [s, LIBRARIES[s] ? first : undefined])
+  const again = wider.flatMap((q) =>
+    sources.filter((s) => LIBRARIES[s]).map((s) => [s, q])
+  )
+  const aiLast = list.length > 1 && list.at(-1)[0] === "ai"
+  return aiLast
+    ? [...list.slice(0, -1), ...again, list.at(-1)]
+    : [...list, ...again]
 }
 
 /**
@@ -443,7 +601,6 @@ export async function findImage(
     repoDir,
     siteUrl,
     userAgent = "NewTabFeedBot/1.0",
-    aiGapMs,
     /** pictures other stories already use */
     avoid = new Set(),
     /** the quality bar (picture-check.mjs): `(found, story) => { ok, why, checked }` */
@@ -451,18 +608,20 @@ export async function findImage(
     log = () => {}
   }
 ) {
-  const query = String(story.tags?.visual ?? story.imageQuery ?? "").trim()
+  const queries = searchQueries(story)
+  budget.aiOut ??= new Set()
   const ctx = {
     fetchImpl,
     env,
+    aiOut: budget.aiOut,
+    log,
     userAgent,
     id,
     repoDir,
     siteUrl,
-    aiGapMs,
     avoid
   }
-  for (const source of sourcesFor(story, allowed)) {
+  for (const [source, query] of attempts(sourcesFor(story, allowed), queries)) {
     try {
       let found = null
       if (source === "nasa") {
@@ -479,17 +638,17 @@ export async function findImage(
           found = await fromAi(story, ctx)
         }
       } else if (query) {
-        const finder = {
-          commons: fromCommons,
-          "nasa-library": fromNasaLibrary,
-          openverse: fromOpenverse,
-          pexels: fromPexels
-        }[source]
+        const finder = LIBRARIES[source]
         found = finder ? await finder(query, ctx) : null
       }
       let pictureCheck
       if (found && check) {
-        const verdict = await check(found, story)
+        const checked = await check(found, story)
+        // a wider search matches loosely: only a real look can vouch for it
+        const verdict =
+          query && query !== queries[0] && checked.ok && !checked.checked
+            ? { ok: false, why: "wider match not looked at", checked: false }
+            : checked
         pictureCheck = {
           v: PICTURE_CHECK_VERSION,
           checked: verdict.checked,

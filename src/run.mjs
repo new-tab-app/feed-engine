@@ -844,8 +844,7 @@ export async function backfillImages({
   // watermark: take them down so they're drawn again
   for (const entry of state.stories) {
     const watermarked =
-      entry.item.imageCredit === "AI-generated illustration" &&
-      (!env.POLLINATIONS_TOKEN || !entry.aiKeyedV4)
+      entry.item.imageCredit === "AI-generated illustration" && !entry.aiKeyedV4
     if (!watermarked) continue
     Object.assign(entry.item, { image: "", imageAlt: "" })
     delete entry.item.imageCredit

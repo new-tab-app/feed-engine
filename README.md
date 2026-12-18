@@ -109,7 +109,7 @@ The feed carries them as `"facet:value"` strings in each item's `tags`, for the 
 
 ## Pictures
 
-Pictures are chosen by the story's tags from the sources in **`src/image-sources.json`**. Edit that file to reorder sources, switch one off (`"enabled": false`) or change what each is good for (`goodFor` topics and styles). Entries the engine has no code for yet (Unsplash, Pixabay, The Met, Smithsonian, Europeana, Library of Congress, ESA) are kept there as a catalogue, with their sites, API docs, licences and keys.
+Pictures are chosen by the story's tags from the sources in **`src/image-sources.json`**. Edit that file to reorder sources, switch one off (`"enabled": false`) or change what each is good for (`goodFor` topics and styles). Entries the engine has no code for yet (Unsplash, The Met, Smithsonian, Europeana, Library of Congress, ESA) are kept there as a catalogue, with their sites, API docs, licences and keys.
 
 The engine can use:
 
@@ -118,9 +118,10 @@ The engine can use:
 3. **Wikimedia Commons**: only landscape files under CC0, public domain, CC BY or CC BY-SA.
 4. **Openverse**: Creative Commons images that allow commercial use. Anonymous use is often throttled.
 5. **Pexels**, only when the `PEXELS_API_KEY` secret is set.
-6. An **AI illustration** from Pollinations, saved into the site as `images/<id>.jpg`, only when the `POLLINATIONS_API_KEY` secret is set (without it, Pollinations adds a watermark). At most `aiImagesPerRun` per run. It's drawn in the story's `style`, from its `visual` or `field` tag, never from the title.
+6. **Pixabay** photos, only when the `PIXABAY_API_KEY` secret is set (free key at pixabay.com/api/docs). Downloaded and saved on the site, as Pixabay asks.
+7. An **AI illustration**, saved into the site as `images/<id>.jpg`, at most `aiImagesPerRun` per run. It's drawn in the story's `style`, from its `visual` or `field` tag, never from the title. Pollinations draws it when the `POLLINATIONS_API_KEY` secret is set; when Pollinations has no credit left (it answers 402) or has no token, **Cloudflare Workers AI** (FLUX.1 schnell, within Cloudflare's free daily allowance) draws it when the `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` secrets are set. A service out of credit sits out the rest of the run.
 
-Stories tagged abstract, futuristic, data or playful go to the AI illustration first; the rest try the photo libraries first, searching with the `visual` tag. If nothing fits, the story keeps the drawn cover. Each run also gives up to `imageBackfillPerRun` older stories without a picture another try (3 tries each).
+Stories tagged abstract, futuristic, data or playful go to the AI illustration first; the rest try the photo libraries first. The libraries are searched with the `visual` tag first, then wider: its main subject ("rocket thruster component in a cleanroom" → "thruster component"), then the story's field. A picture found with a wider search is kept only when Gemini has looked at it (see the quality bar below), so loose matches never get through on rules alone. If nothing fits, the story keeps the drawn cover. Each run also gives up to `imageBackfillPerRun` older stories without a picture another try (3 tries each).
 
 **Relevance.** A library photo is used only if at least half the words of the `visual` tag appear in its title, description or tags, and it isn't a cartoon, logo, icon, map, chart, screenshot, poster or a picture about Wikipedia itself.
 

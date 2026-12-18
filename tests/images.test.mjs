@@ -314,13 +314,13 @@ describe("tags and picture sources", () => {
     const { sourcesFor } = await import("../src/images.mjs")
     expect(
       sourcesFor({ topics: ["space"], tags: { style: "scientific" } })
-    ).toEqual(["nasa", "nasa-library", "commons", "ai"])
+    ).toEqual(["nasa", "nasa-library", "commons", "pixabay", "ai"])
     expect(sourcesFor({ topics: ["ai"], tags: { style: "abstract" } })).toEqual(
-      ["ai", "nasa"]
+      ["ai", "nasa", "pixabay"]
     )
     expect(
       sourcesFor({ topics: ["business"], tags: { style: "human" } })
-    ).toEqual(["nasa", "commons", "openverse", "pexels", "ai"])
+    ).toEqual(["nasa", "commons", "openverse", "pexels", "pixabay", "ai"])
   })
   it("draws in the story's style from its tags, never its title", async () => {
     const { aiPrompt } = await import("../src/images.mjs")
