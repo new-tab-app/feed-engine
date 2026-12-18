@@ -1,36 +1,36 @@
 # Sources, last 7 days
 
-Updated 2026-12-18 21:48 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-18 22:46 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| BleepingComputer | news | 54 | 19 | 0 | 23 | 4.0 |
+| BleepingComputer | news | 55 | 20 | 0 | 24 | 4.0 |
+| TechCrunch | news | 94 | 19 | 0 | 30 | 3.8 |
 | The Verge | news | 88 | 18 | 2 | 25 | 3.7 |
 | Inc42 | news | 113 | 17 | 0 | 24 | 3.6 |
-| TechCrunch | news | 92 | 17 | 0 | 28 | 3.8 |
-| Billboard | news | 224 | 12 | 14 | 15 | 3.5 |
-| Ars Technica | news | 52 | 12 | 0 | 16 | 3.9 |
+| Billboard | news | 226 | 12 | 14 | 15 | 3.5 |
+| Ars Technica | news | 53 | 12 | 0 | 14 | 3.9 |
 | YourStory | news | 101 | 10 | 0 | 11 | 3.4 |
 | The Record | news | 37 | 9 | 0 | 9 | 4.0 |
-| OpenAI | lab | 19 | 8 | 0 | 8 | 3.8 |
+| OpenAI | lab | 20 | 9 | 0 | 9 | 3.8 |
 | arXiv cs.AI | preprint | 2204 | 5 | 0 | 5 | 4.0 |
 | NDTV | news | 438 | 5 | 0 | 7 | 3.5 |
-| The Hollywood Reporter | news | 228 | 5 | 5 | 12 | 3.5 |
+| The Hollywood Reporter | news | 233 | 5 | 5 | 12 | 3.5 |
 | NASA | gov | 36 | 5 | 0 | 6 | 3.3 |
 | Universe Today | news | 19 | 4 | 0 | 8 | 4.0 |
 | Game Developer | news | 14 | 4 | 0 | 4 | 3.3 |
 | Google Developers Blog | eng | 8 | 4 | 0 | 4 | 3.8 |
-| Investing.com | news | 741 | 3 | 0 | 3 | 4.0 |
-| Variety | news | 292 | 3 | 12 | 6 | 3.3 |
-| MarketWatch | news | 110 | 3 | 0 | 3 | 3.7 |
+| Investing.com | news | 749 | 3 | 0 | 3 | 4.0 |
+| Variety | news | 297 | 3 | 12 | 6 | 3.3 |
+| MarketWatch | news | 112 | 3 | 0 | 3 | 3.7 |
 | Foreign Affairs | mag | 12 | 3 | 0 | 3 | 4.3 |
 | SpaceNews | news | 6 | 3 | 0 | 3 | 3.3 |
 | Koimoi | news | 40 | 2 | 0 | 3 | – |
 | CNBC | news | 16 | 2 | 0 | 2 | 4.0 |
 | Carbon Brief | news | 6 | 2 | 0 | 2 | 4.0 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 2 | 3.5 |
-| Deadline | news | 273 | 1 | 1 | 1 | 3.0 |
-| IGN | news | 180 | 1 | 19 | 6 | 3.3 |
+| Deadline | news | 276 | 1 | 1 | 1 | 3.0 |
+| IGN | news | 182 | 1 | 19 | 6 | 3.3 |
 | Dezeen | mag | 42 | 1 | 0 | 3 | 3.0 |
 | The Better India | news | 25 | 1 | 1 | 3 | 3.7 |
 | Colossal | mag | 11 | 1 | 0 | 1 | 4.0 |
@@ -51,7 +51,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1629 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 377 | 0 | 0 | 0 | – |
-| STAT | news | 72 | 0 | 0 | 0 | – |
+| STAT | news | 73 | 0 | 0 | 0 | – |
 | Mongabay | news | 56 | 0 | 0 | 0 | – |
 | Stereogum | mag | 53 | 0 | 1 | 0 | – |
 | IndieWire | news | 47 | 0 | 0 | 0 | – |
