@@ -1,36 +1,36 @@
 # Sources, last 7 days
 
-Updated 2026-12-18 17:45 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-18 19:00 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | BleepingComputer | news | 51 | 19 | 0 | 23 | 4.0 |
 | The Verge | news | 87 | 18 | 2 | 28 | 3.6 |
 | Inc42 | news | 112 | 17 | 0 | 24 | 3.6 |
-| TechCrunch | news | 90 | 17 | 0 | 30 | 3.8 |
-| Billboard | news | 207 | 10 | 14 | 13 | 3.5 |
+| TechCrunch | news | 90 | 17 | 0 | 29 | 3.8 |
+| Ars Technica | news | 49 | 11 | 0 | 17 | 4.0 |
+| Billboard | news | 210 | 10 | 14 | 13 | 3.5 |
 | YourStory | news | 101 | 10 | 0 | 11 | 3.4 |
-| Ars Technica | news | 46 | 10 | 0 | 16 | 4.0 |
-| The Record | news | 36 | 9 | 0 | 10 | 4.0 |
-| OpenAI | lab | 18 | 7 | 0 | 8 | 3.9 |
+| The Record | news | 37 | 9 | 0 | 10 | 4.0 |
+| OpenAI | lab | 18 | 7 | 0 | 7 | 3.7 |
 | arXiv cs.AI | preprint | 2204 | 5 | 0 | 5 | 4.0 |
-| NDTV | news | 422 | 5 | 0 | 7 | 3.5 |
-| The Hollywood Reporter | news | 211 | 5 | 5 | 12 | 3.5 |
+| NDTV | news | 434 | 5 | 0 | 7 | 3.5 |
+| The Hollywood Reporter | news | 217 | 5 | 5 | 12 | 3.5 |
 | NASA | gov | 36 | 5 | 0 | 6 | 3.3 |
 | Universe Today | news | 19 | 4 | 0 | 8 | 4.0 |
 | Game Developer | news | 14 | 4 | 0 | 5 | 3.4 |
 | Google Developers Blog | eng | 8 | 4 | 0 | 4 | 3.8 |
-| Investing.com | news | 708 | 3 | 0 | 3 | 4.0 |
-| Variety | news | 277 | 3 | 12 | 6 | 3.3 |
-| MarketWatch | news | 106 | 3 | 0 | 3 | 3.7 |
+| Investing.com | news | 717 | 3 | 0 | 3 | 4.0 |
+| Variety | news | 283 | 3 | 12 | 6 | 3.3 |
+| MarketWatch | news | 108 | 3 | 0 | 3 | 3.7 |
 | Foreign Affairs | mag | 12 | 3 | 0 | 3 | 4.3 |
 | SpaceNews | news | 6 | 3 | 0 | 3 | 3.3 |
 | Koimoi | news | 40 | 2 | 0 | 3 | – |
 | CNBC | news | 16 | 2 | 0 | 2 | 4.0 |
 | Carbon Brief | news | 6 | 2 | 0 | 2 | 4.0 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 2 | 3.5 |
-| Deadline | news | 258 | 1 | 1 | 1 | 3.0 |
-| IGN | news | 173 | 1 | 19 | 6 | 3.3 |
+| Deadline | news | 264 | 1 | 1 | 1 | 3.0 |
+| IGN | news | 174 | 1 | 19 | 6 | 3.3 |
 | Dezeen | mag | 42 | 1 | 0 | 3 | 3.0 |
 | The Better India | news | 25 | 1 | 1 | 3 | 3.7 |
 | Colossal | mag | 11 | 1 | 0 | 1 | 4.0 |
@@ -43,12 +43,10 @@ Updated 2026-12-18 17:45 UTC. Seen: new articles in the source's feed. Written: 
 | Stereogum | mag | 53 | 0 | 1 | 1 | 3.0 |
 | designboom | mag | 39 | 0 | 0 | 1 | 3.0 |
 | Simon Willison | nl | 21 | 0 | 0 | 1 | 3.0 |
-| MIT Technology Review | mag | 17 | 0 | 0 | 1 | 4.0 |
 | EFF | nl | 7 | 0 | 0 | 1 | 4.0 |
-| Nielsen Norman Group | mag | 0 | 0 | 0 | 1 | 4.0 |
 | CNBC | news | 0 | 0 | 0 | 2 | 3.5 |
 
-## Nothing written (81)
+## Nothing written (83)
 
 Candidates to replace, or sources whose feed failed.
 
@@ -58,12 +56,13 @@ Candidates to replace, or sources whose feed failed.
 | arXiv cs.CL | preprint | 377 | 0 | 0 | 0 | – |
 | STAT | news | 72 | 0 | 0 | 0 | – |
 | IndieWire | news | 47 | 0 | 0 | 0 | – |
-| Pinkvilla | news | 35 | 0 | 0 | 0 | – |
+| Pinkvilla | news | 36 | 0 | 0 | 0 | – |
 | InfoQ | news | 32 | 0 | 0 | 0 | – |
 | Artnet News | news | 26 | 0 | 1 | 0 | – |
 | The Art Newspaper | news | 25 | 0 | 0 | 0 | – |
 | Sifted | news | 22 | 0 | 0 | 0 | – |
 | LWN.net | news | 20 | 0 | 0 | 0 | – |
+| MIT Technology Review | mag | 17 | 0 | 0 | 0 | – |
 | Creative Boom | mag | 17 | 0 | 0 | 0 | – |
 | Hugging Face | lab | 14 | 0 | 0 | 0 | – |
 | Canary Media | news | 13 | 0 | 0 | 0 | – |
@@ -113,6 +112,7 @@ Candidates to replace, or sources whose feed failed.
 | SemiAnalysis | nl | 0 | 0 | 0 | 0 | – |
 | Chips and Cheese | mag | 0 | 0 | 0 | 0 | – |
 | World Health Organization | gov | 0 | 0 | 0 | 0 | – |
+| Nielsen Norman Group | mag | 0 | 0 | 0 | 0 | – |
 | Y Combinator | nl | 0 | 0 | 0 | 0 | – |
 | Hacker News | agg | 0 | 0 | 0 | 0 | – |
 | BBC News | news | 0 | 0 | 0 | 0 | – |
