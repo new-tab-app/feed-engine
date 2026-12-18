@@ -1,30 +1,30 @@
 # Sources, last 7 days
 
-Updated 2026-12-18 09:00 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-18 09:57 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 105 | 17 | 0 | 24 | 3.6 |
+| Inc42 | news | 106 | 17 | 0 | 24 | 3.6 |
 | TechCrunch | news | 88 | 17 | 0 | 31 | 3.8 |
-| BleepingComputer | news | 47 | 17 | 0 | 22 | 4.0 |
-| The Verge | news | 77 | 16 | 2 | 29 | 3.6 |
-| YourStory | news | 87 | 10 | 0 | 11 | 3.4 |
+| BleepingComputer | news | 48 | 17 | 0 | 21 | 4.0 |
+| The Verge | news | 77 | 16 | 2 | 28 | 3.6 |
+| YourStory | news | 88 | 10 | 0 | 11 | 3.4 |
 | Billboard | news | 192 | 9 | 14 | 15 | 3.4 |
 | Ars Technica | news | 40 | 8 | 0 | 14 | 4.0 |
-| The Record | news | 30 | 7 | 0 | 8 | 4.0 |
+| The Record | news | 32 | 7 | 0 | 8 | 4.0 |
 | OpenAI | lab | 15 | 7 | 0 | 8 | 3.9 |
 | NDTV | news | 376 | 5 | 0 | 7 | 3.5 |
 | NASA | gov | 26 | 5 | 0 | 6 | 3.3 |
 | arXiv cs.AI | preprint | 1766 | 4 | 0 | 4 | 4.0 |
 | Universe Today | news | 19 | 4 | 0 | 9 | 3.9 |
 | Game Developer | news | 12 | 4 | 0 | 5 | 3.4 |
-| Investing.com | news | 629 | 3 | 0 | 3 | 4.0 |
+| Investing.com | news | 639 | 3 | 0 | 3 | 4.0 |
 | Variety | news | 252 | 3 | 12 | 6 | 3.3 |
 | The Hollywood Reporter | news | 192 | 3 | 5 | 10 | 3.5 |
-| MarketWatch | news | 97 | 3 | 0 | 4 | 3.5 |
+| MarketWatch | news | 99 | 3 | 0 | 4 | 3.5 |
 | Google Developers Blog | eng | 7 | 3 | 0 | 3 | 3.7 |
 | SpaceNews | news | 6 | 3 | 0 | 3 | 3.3 |
-| Koimoi | news | 35 | 2 | 0 | 3 | – |
+| Koimoi | news | 36 | 2 | 0 | 3 | – |
 | CNBC | news | 13 | 2 | 0 | 2 | 4.0 |
 | Foreign Affairs | mag | 11 | 2 | 0 | 2 | 4.5 |
 | Carbon Brief | news | 4 | 2 | 0 | 2 | 4.0 |
@@ -57,7 +57,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1312 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 313 | 0 | 0 | 0 | – |
-| STAT | news | 59 | 0 | 0 | 0 | – |
+| STAT | news | 65 | 0 | 0 | 0 | – |
 | IndieWire | news | 36 | 0 | 0 | 0 | – |
 | Pinkvilla | news | 30 | 0 | 0 | 0 | – |
 | Artnet News | news | 26 | 0 | 1 | 0 | – |
