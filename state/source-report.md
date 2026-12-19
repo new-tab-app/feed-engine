@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-19 04:51 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-19 05:48 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -10,17 +10,17 @@ Updated 2026-12-19 04:51 UTC. Seen: new articles in the source's feed. Written: 
 | Inc42 | news | 115 | 18 | 0 | 25 | 3.6 |
 | Billboard | news | 237 | 13 | 14 | 14 | 3.5 |
 | Ars Technica | news | 55 | 12 | 0 | 14 | 3.9 |
-| YourStory | news | 103 | 10 | 0 | 11 | 3.4 |
+| YourStory | news | 104 | 11 | 0 | 11 | 3.4 |
+| NDTV | news | 456 | 9 | 0 | 11 | 3.5 |
 | The Record | news | 37 | 9 | 0 | 9 | 4.0 |
 | OpenAI | lab | 22 | 9 | 0 | 9 | 3.8 |
-| NDTV | news | 451 | 8 | 0 | 10 | 3.5 |
 | The Hollywood Reporter | news | 240 | 6 | 5 | 13 | 3.5 |
 | arXiv cs.AI | preprint | 2204 | 5 | 0 | 5 | 4.0 |
 | NASA | gov | 36 | 5 | 0 | 6 | 3.3 |
 | Universe Today | news | 21 | 5 | 0 | 8 | 4.0 |
 | Game Developer | news | 14 | 4 | 0 | 4 | 3.3 |
 | Google Developers Blog | eng | 8 | 4 | 0 | 4 | 3.8 |
-| Investing.com | news | 795 | 3 | 0 | 3 | 4.0 |
+| Investing.com | news | 801 | 3 | 0 | 3 | 4.0 |
 | Variety | news | 302 | 3 | 12 | 6 | 3.3 |
 | MarketWatch | news | 113 | 3 | 0 | 3 | 3.7 |
 | CNBC | news | 17 | 3 | 0 | 3 | 4.0 |
