@@ -1,34 +1,34 @@
 # Sources, last 7 days
 
-Updated 2026-12-19 13:50 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-19 14:45 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 123 | 21 | 0 | 27 | 3.6 |
+| Inc42 | news | 123 | 21 | 0 | 26 | 3.5 |
 | TechCrunch | news | 97 | 20 | 0 | 30 | 3.8 |
-| BleepingComputer | news | 55 | 20 | 0 | 24 | 4.0 |
-| The Verge | news | 91 | 19 | 2 | 24 | 3.7 |
+| The Verge | news | 94 | 20 | 2 | 24 | 3.7 |
+| BleepingComputer | news | 55 | 20 | 0 | 23 | 4.0 |
 | YourStory | news | 111 | 14 | 0 | 14 | 3.5 |
 | Billboard | news | 239 | 13 | 14 | 14 | 3.5 |
 | Ars Technica | news | 56 | 12 | 0 | 13 | 3.9 |
-| NDTV | news | 492 | 9 | 0 | 10 | 3.4 |
+| NDTV | news | 496 | 9 | 0 | 10 | 3.4 |
+| The Hollywood Reporter | news | 244 | 9 | 5 | 16 | 3.6 |
 | The Record | news | 37 | 9 | 0 | 9 | 4.0 |
 | OpenAI | lab | 22 | 9 | 0 | 9 | 3.8 |
-| The Hollywood Reporter | news | 242 | 8 | 5 | 15 | 3.5 |
 | NASA | gov | 45 | 6 | 0 | 7 | 3.3 |
 | arXiv cs.AI | preprint | 2204 | 5 | 0 | 5 | 4.0 |
 | Universe Today | news | 21 | 5 | 0 | 8 | 4.0 |
 | Game Developer | news | 18 | 5 | 0 | 5 | 3.2 |
 | Google Developers Blog | eng | 11 | 5 | 0 | 5 | 3.8 |
-| Investing.com | news | 859 | 3 | 0 | 3 | 4.0 |
+| Investing.com | news | 860 | 3 | 0 | 3 | 4.0 |
 | Variety | news | 304 | 3 | 12 | 5 | 3.4 |
-| MarketWatch | news | 117 | 3 | 0 | 3 | 3.7 |
+| MarketWatch | news | 118 | 3 | 0 | 3 | 3.7 |
 | CNBC | news | 17 | 3 | 0 | 3 | 4.0 |
 | Foreign Affairs | mag | 12 | 3 | 0 | 3 | 4.3 |
 | SpaceNews | news | 6 | 3 | 0 | 3 | 3.3 |
 | Netflix TechBlog | eng | 3 | 3 | 0 | 3 | 3.7 |
 | Dezeen | mag | 47 | 2 | 0 | 3 | 3.0 |
-| Koimoi | news | 45 | 2 | 0 | 3 | – |
+| Koimoi | news | 47 | 2 | 0 | 3 | – |
 | The Better India | news | 30 | 2 | 1 | 2 | 3.5 |
 | Carbon Brief | news | 6 | 2 | 0 | 2 | 4.0 |
 | Deadline | news | 282 | 1 | 1 | 1 | 3.0 |
