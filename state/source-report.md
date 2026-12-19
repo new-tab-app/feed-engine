@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-19 21:44 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-19 22:44 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -9,19 +9,19 @@ Updated 2026-12-19 21:44 UTC. Seen: new articles in the source's feed. Written: 
 | Inc42 | news | 125 | 21 | 0 | 26 | 3.5 |
 | The Verge | news | 95 | 20 | 2 | 22 | 3.7 |
 | YourStory | news | 111 | 14 | 0 | 14 | 3.5 |
-| Billboard | news | 241 | 13 | 14 | 14 | 3.5 |
-| Ars Technica | news | 56 | 12 | 0 | 13 | 3.9 |
+| Billboard | news | 242 | 13 | 14 | 14 | 3.5 |
+| Ars Technica | news | 57 | 12 | 0 | 13 | 3.9 |
 | NDTV | news | 527 | 9 | 0 | 10 | 3.4 |
-| The Hollywood Reporter | news | 249 | 9 | 5 | 15 | 3.5 |
+| The Hollywood Reporter | news | 251 | 9 | 5 | 14 | 3.6 |
 | The Record | news | 37 | 9 | 0 | 9 | 4.0 |
 | OpenAI | lab | 22 | 9 | 0 | 9 | 3.8 |
 | NASA | gov | 45 | 6 | 0 | 7 | 3.3 |
-| Universe Today | news | 25 | 6 | 0 | 9 | 4.0 |
+| Universe Today | news | 25 | 6 | 0 | 8 | 4.0 |
 | arXiv cs.AI | preprint | 2204 | 5 | 0 | 5 | 4.0 |
 | Game Developer | news | 18 | 5 | 0 | 5 | 3.2 |
 | Google Developers Blog | eng | 11 | 5 | 0 | 5 | 3.8 |
-| Investing.com | news | 877 | 3 | 0 | 3 | 4.0 |
-| Variety | news | 309 | 3 | 12 | 4 | 3.5 |
+| Investing.com | news | 880 | 3 | 0 | 3 | 4.0 |
+| Variety | news | 311 | 3 | 12 | 4 | 3.5 |
 | MarketWatch | news | 120 | 3 | 0 | 3 | 3.7 |
 | The Better India | news | 33 | 3 | 1 | 3 | 3.7 |
 | CNBC | news | 17 | 3 | 0 | 3 | 4.0 |
@@ -32,7 +32,7 @@ Updated 2026-12-19 21:44 UTC. Seen: new articles in the source's feed. Written: 
 | Dezeen | mag | 47 | 2 | 0 | 2 | 3.0 |
 | Carbon Brief | news | 6 | 2 | 0 | 2 | 4.0 |
 | Deadline | news | 289 | 1 | 1 | 1 | 3.0 |
-| IGN | news | 198 | 1 | 19 | 3 | 3.0 |
+| IGN | news | 199 | 1 | 19 | 3 | 3.0 |
 | Mongabay | news | 71 | 1 | 0 | 1 | 3.0 |
 | Inside Climate News | news | 18 | 1 | 0 | 1 | 4.0 |
 | Colossal | mag | 12 | 1 | 0 | 1 | 4.0 |
