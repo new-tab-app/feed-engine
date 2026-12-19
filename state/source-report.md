@@ -1,18 +1,18 @@
 # Sources, last 7 days
 
-Updated 2026-12-19 17:42 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-19 18:53 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| BleepingComputer | news | 58 | 22 | 0 | 24 | 4.0 |
+| BleepingComputer | news | 58 | 22 | 0 | 23 | 4.0 |
 | Inc42 | news | 125 | 21 | 0 | 26 | 3.5 |
-| TechCrunch | news | 98 | 20 | 0 | 28 | 3.8 |
+| TechCrunch | news | 99 | 20 | 0 | 26 | 3.8 |
 | The Verge | news | 95 | 20 | 2 | 22 | 3.7 |
 | YourStory | news | 111 | 14 | 0 | 14 | 3.5 |
-| Billboard | news | 240 | 13 | 14 | 14 | 3.5 |
+| Billboard | news | 241 | 13 | 14 | 14 | 3.5 |
 | Ars Technica | news | 56 | 12 | 0 | 13 | 3.9 |
 | NDTV | news | 514 | 9 | 0 | 10 | 3.4 |
-| The Hollywood Reporter | news | 246 | 9 | 5 | 16 | 3.6 |
+| The Hollywood Reporter | news | 248 | 9 | 5 | 16 | 3.6 |
 | The Record | news | 37 | 9 | 0 | 9 | 4.0 |
 | OpenAI | lab | 22 | 9 | 0 | 9 | 3.8 |
 | NASA | gov | 45 | 6 | 0 | 7 | 3.3 |
@@ -20,19 +20,19 @@ Updated 2026-12-19 17:42 UTC. Seen: new articles in the source's feed. Written: 
 | Universe Today | news | 21 | 5 | 0 | 8 | 4.0 |
 | Game Developer | news | 18 | 5 | 0 | 5 | 3.2 |
 | Google Developers Blog | eng | 11 | 5 | 0 | 5 | 3.8 |
-| Investing.com | news | 868 | 3 | 0 | 3 | 4.0 |
-| Variety | news | 305 | 3 | 12 | 4 | 3.5 |
+| Investing.com | news | 869 | 3 | 0 | 3 | 4.0 |
+| Variety | news | 307 | 3 | 12 | 4 | 3.5 |
 | MarketWatch | news | 120 | 3 | 0 | 3 | 3.7 |
 | CNBC | news | 17 | 3 | 0 | 3 | 4.0 |
 | Foreign Affairs | mag | 12 | 3 | 0 | 3 | 4.3 |
 | SpaceNews | news | 6 | 3 | 0 | 3 | 3.3 |
 | Netflix TechBlog | eng | 3 | 3 | 0 | 3 | 3.7 |
 | Koimoi | news | 48 | 2 | 0 | 3 | – |
-| Dezeen | mag | 47 | 2 | 0 | 3 | 3.0 |
+| Dezeen | mag | 47 | 2 | 0 | 2 | 3.0 |
 | The Better India | news | 30 | 2 | 1 | 2 | 3.5 |
 | Carbon Brief | news | 6 | 2 | 0 | 2 | 4.0 |
-| Deadline | news | 287 | 1 | 1 | 1 | 3.0 |
-| IGN | news | 195 | 1 | 19 | 4 | 3.3 |
+| Deadline | news | 288 | 1 | 1 | 1 | 3.0 |
+| IGN | news | 195 | 1 | 19 | 3 | 3.0 |
 | Inside Climate News | news | 17 | 1 | 0 | 1 | 4.0 |
 | Colossal | mag | 12 | 1 | 0 | 1 | 4.0 |
 | In the Pipeline | nl | 4 | 1 | 0 | 1 | 3.0 |
@@ -40,9 +40,8 @@ Updated 2026-12-19 17:42 UTC. Seen: new articles in the source's feed. Written: 
 | Microsoft Research | lab | 1 | 1 | 0 | 1 | 4.0 |
 | PC Gamer | news | 111 | 0 | 1 | 1 | 3.0 |
 | Kotaku | news | 99 | 0 | 1 | 1 | 4.0 |
-| CNBC | news | 0 | 0 | 0 | 1 | 4.0 |
 
-## Nothing written (87)
+## Nothing written (88)
 
 Candidates to replace, or sources whose feed failed.
 
@@ -124,6 +123,7 @@ Candidates to replace, or sources whose feed failed.
 | The Guardian | news | 0 | 0 | 0 | 0 | – |
 | The Guardian | news | 0 | 0 | 0 | 0 | – |
 | NPR | news | 0 | 0 | 0 | 0 | – |
+| CNBC | news | 0 | 0 | 0 | 0 | – |
 | Engadget | news | 0 | 0 | 0 | 0 | – |
 | GeekWire | news | 0 | 0 | 0 | 0 | – |
 | SiliconANGLE | news | 0 | 0 | 0 | 0 | – |
