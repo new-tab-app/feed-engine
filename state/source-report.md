@@ -1,27 +1,27 @@
 # Sources, last 7 days
 
-Updated 2026-12-19 02:02 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-19 02:54 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
+| TechCrunch | news | 97 | 20 | 0 | 30 | 3.8 |
 | BleepingComputer | news | 55 | 20 | 0 | 24 | 4.0 |
-| TechCrunch | news | 96 | 19 | 0 | 29 | 3.8 |
 | The Verge | news | 91 | 19 | 2 | 25 | 3.7 |
-| Inc42 | news | 113 | 17 | 0 | 24 | 3.6 |
-| Billboard | news | 234 | 13 | 14 | 14 | 3.5 |
+| Inc42 | news | 114 | 18 | 0 | 25 | 3.6 |
+| Billboard | news | 237 | 13 | 14 | 14 | 3.5 |
 | Ars Technica | news | 55 | 12 | 0 | 14 | 3.9 |
-| YourStory | news | 101 | 10 | 0 | 11 | 3.4 |
+| YourStory | news | 102 | 10 | 0 | 11 | 3.4 |
 | The Record | news | 37 | 9 | 0 | 9 | 4.0 |
 | OpenAI | lab | 22 | 9 | 0 | 9 | 3.8 |
+| The Hollywood Reporter | news | 240 | 6 | 5 | 13 | 3.5 |
 | arXiv cs.AI | preprint | 2204 | 5 | 0 | 5 | 4.0 |
-| NDTV | news | 438 | 5 | 0 | 7 | 3.5 |
-| The Hollywood Reporter | news | 239 | 5 | 5 | 12 | 3.5 |
+| NDTV | news | 441 | 5 | 0 | 7 | 3.5 |
 | NASA | gov | 36 | 5 | 0 | 6 | 3.3 |
-| Universe Today | news | 21 | 5 | 0 | 9 | 4.0 |
+| Universe Today | news | 21 | 5 | 0 | 8 | 4.0 |
 | Game Developer | news | 14 | 4 | 0 | 4 | 3.3 |
 | Google Developers Blog | eng | 8 | 4 | 0 | 4 | 3.8 |
-| Investing.com | news | 767 | 3 | 0 | 3 | 4.0 |
-| Variety | news | 300 | 3 | 12 | 6 | 3.3 |
+| Investing.com | news | 777 | 3 | 0 | 3 | 4.0 |
+| Variety | news | 301 | 3 | 12 | 6 | 3.3 |
 | MarketWatch | news | 113 | 3 | 0 | 3 | 3.7 |
 | CNBC | news | 17 | 3 | 0 | 3 | 4.0 |
 | Foreign Affairs | mag | 12 | 3 | 0 | 3 | 4.3 |
@@ -30,7 +30,7 @@ Updated 2026-12-19 02:02 UTC. Seen: new articles in the source's feed. Written: 
 | The Better India | news | 30 | 2 | 1 | 4 | 3.8 |
 | Carbon Brief | news | 6 | 2 | 0 | 2 | 4.0 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 2 | 3.5 |
-| Deadline | news | 278 | 1 | 1 | 1 | 3.0 |
+| Deadline | news | 280 | 1 | 1 | 1 | 3.0 |
 | IGN | news | 189 | 1 | 19 | 6 | 3.3 |
 | Dezeen | mag | 42 | 1 | 0 | 3 | 3.0 |
 | Inside Climate News | news | 17 | 1 | 0 | 1 | 4.0 |
