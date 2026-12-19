@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-19 07:55 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-19 08:51 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -11,7 +11,7 @@ Updated 2026-12-19 07:55 UTC. Seen: new articles in the source's feed. Written: 
 | Billboard | news | 239 | 13 | 14 | 14 | 3.5 |
 | YourStory | news | 109 | 13 | 0 | 13 | 3.4 |
 | Ars Technica | news | 55 | 12 | 0 | 14 | 3.9 |
-| NDTV | news | 465 | 9 | 0 | 11 | 3.5 |
+| NDTV | news | 477 | 9 | 0 | 11 | 3.5 |
 | The Record | news | 37 | 9 | 0 | 9 | 4.0 |
 | OpenAI | lab | 22 | 9 | 0 | 9 | 3.8 |
 | The Hollywood Reporter | news | 240 | 6 | 5 | 13 | 3.5 |
@@ -20,13 +20,13 @@ Updated 2026-12-19 07:55 UTC. Seen: new articles in the source's feed. Written: 
 | Universe Today | news | 21 | 5 | 0 | 8 | 4.0 |
 | Game Developer | news | 14 | 4 | 0 | 4 | 3.3 |
 | Google Developers Blog | eng | 8 | 4 | 0 | 4 | 3.8 |
-| Investing.com | news | 818 | 3 | 0 | 3 | 4.0 |
-| Variety | news | 302 | 3 | 12 | 5 | 3.4 |
+| Investing.com | news | 825 | 3 | 0 | 3 | 4.0 |
+| Variety | news | 303 | 3 | 12 | 5 | 3.4 |
 | MarketWatch | news | 113 | 3 | 0 | 3 | 3.7 |
 | CNBC | news | 17 | 3 | 0 | 3 | 4.0 |
 | Foreign Affairs | mag | 12 | 3 | 0 | 3 | 4.3 |
 | SpaceNews | news | 6 | 3 | 0 | 3 | 3.3 |
-| Koimoi | news | 42 | 2 | 0 | 3 | – |
+| Koimoi | news | 43 | 2 | 0 | 3 | – |
 | The Better India | news | 30 | 2 | 1 | 2 | 3.5 |
 | Carbon Brief | news | 6 | 2 | 0 | 2 | 4.0 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 2 | 3.5 |
@@ -39,10 +39,9 @@ Updated 2026-12-19 07:55 UTC. Seen: new articles in the source's feed. Written: 
 | Microsoft Research | lab | 1 | 1 | 0 | 1 | 4.0 |
 | PC Gamer | news | 100 | 0 | 1 | 1 | 3.0 |
 | Kotaku | news | 86 | 0 | 1 | 1 | 4.0 |
-| designboom | mag | 47 | 0 | 0 | 1 | 3.0 |
 | CNBC | news | 0 | 0 | 0 | 2 | 3.5 |
 
-## Nothing written (87)
+## Nothing written (88)
 
 Candidates to replace, or sources whose feed failed.
 
@@ -55,6 +54,7 @@ Candidates to replace, or sources whose feed failed.
 | Mongabay | news | 70 | 0 | 0 | 0 | – |
 | Stereogum | mag | 53 | 0 | 1 | 0 | – |
 | IndieWire | news | 47 | 0 | 0 | 0 | – |
+| designboom | mag | 47 | 0 | 0 | 0 | – |
 | Pinkvilla | news | 36 | 0 | 0 | 0 | – |
 | The Art Newspaper | news | 34 | 0 | 0 | 0 | – |
 | InfoQ | news | 32 | 0 | 0 | 0 | – |
