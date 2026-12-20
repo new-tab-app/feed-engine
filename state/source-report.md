@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-20 22:56 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-20 23:49 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -13,9 +13,9 @@ Updated 2026-12-20 22:56 UTC. Seen: new articles in the source's feed. Written: 
 | Ars Technica | news | 58 | 12 | 0 | 12 | 3.9 |
 | The Record | news | 39 | 11 | 0 | 11 | 4.0 |
 | NDTV | news | 597 | 10 | 0 | 10 | 3.6 |
-| The Hollywood Reporter | news | 265 | 10 | 5 | 10 | 3.7 |
+| The Hollywood Reporter | news | 266 | 10 | 5 | 10 | 3.7 |
 | OpenAI | lab | 22 | 9 | 0 | 9 | 3.8 |
-| Investing.com | news | 1014 | 6 | 0 | 6 | 3.7 |
+| Investing.com | news | 1021 | 6 | 0 | 6 | 3.7 |
 | NASA | gov | 46 | 6 | 0 | 6 | 3.3 |
 | Universe Today | news | 25 | 6 | 0 | 6 | 4.0 |
 | arXiv cs.AI | preprint | 2204 | 5 | 0 | 5 | 4.0 |
@@ -33,7 +33,7 @@ Updated 2026-12-20 22:56 UTC. Seen: new articles in the source's feed. Written: 
 | Dezeen | mag | 49 | 2 | 0 | 2 | 3.0 |
 | Inside Climate News | news | 20 | 2 | 0 | 2 | 4.0 |
 | Carbon Brief | news | 6 | 2 | 0 | 2 | 4.0 |
-| Deadline | news | 305 | 1 | 1 | 1 | 3.0 |
+| Deadline | news | 306 | 1 | 1 | 1 | 3.0 |
 | Mongabay | news | 71 | 1 | 0 | 1 | 3.0 |
 | Stereogum | mag | 69 | 1 | 1 | 1 | 3.0 |
 | Colossal | mag | 12 | 1 | 0 | 1 | 4.0 |
