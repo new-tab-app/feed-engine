@@ -1,41 +1,41 @@
 # Sources, last 7 days
 
-Updated 2026-12-20 17:04 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-20 17:57 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 129 | 23 | 0 | 25 | 3.5 |
+| TechCrunch | news | 105 | 23 | 0 | 25 | 3.8 |
 | BleepingComputer | news | 59 | 23 | 0 | 23 | 4.0 |
-| TechCrunch | news | 103 | 22 | 0 | 25 | 3.8 |
 | The Verge | news | 98 | 21 | 2 | 22 | 3.8 |
 | YourStory | news | 119 | 16 | 0 | 16 | 3.5 |
-| Billboard | news | 245 | 14 | 14 | 15 | 3.5 |
+| Billboard | news | 246 | 14 | 14 | 15 | 3.5 |
 | Ars Technica | news | 58 | 12 | 0 | 12 | 3.9 |
 | The Record | news | 39 | 11 | 0 | 11 | 4.0 |
-| NDTV | news | 590 | 10 | 0 | 10 | 3.6 |
-| The Hollywood Reporter | news | 258 | 10 | 5 | 12 | 3.7 |
+| NDTV | news | 594 | 10 | 0 | 10 | 3.6 |
+| The Hollywood Reporter | news | 259 | 10 | 5 | 11 | 3.6 |
 | OpenAI | lab | 22 | 9 | 0 | 9 | 3.8 |
 | NASA | gov | 46 | 6 | 0 | 6 | 3.3 |
 | Universe Today | news | 25 | 6 | 0 | 6 | 4.0 |
 | arXiv cs.AI | preprint | 2204 | 5 | 0 | 5 | 4.0 |
-| Investing.com | news | 988 | 5 | 0 | 5 | 3.8 |
+| Investing.com | news | 992 | 5 | 0 | 5 | 3.8 |
 | Game Developer | news | 18 | 5 | 0 | 5 | 3.2 |
 | Google Developers Blog | eng | 11 | 5 | 0 | 5 | 3.8 |
-| Variety | news | 318 | 3 | 12 | 3 | 3.7 |
+| The Better India | news | 36 | 4 | 1 | 4 | 3.8 |
+| Variety | news | 319 | 3 | 12 | 3 | 3.7 |
 | IGN | news | 204 | 3 | 19 | 4 | 3.0 |
 | MarketWatch | news | 123 | 3 | 0 | 3 | 3.7 |
-| The Better India | news | 33 | 3 | 1 | 3 | 3.7 |
 | CNBC | news | 17 | 3 | 0 | 3 | 4.0 |
 | Foreign Affairs | mag | 12 | 3 | 0 | 3 | 4.3 |
 | SpaceNews | news | 6 | 3 | 0 | 3 | 3.3 |
 | Netflix TechBlog | eng | 3 | 3 | 0 | 3 | 3.7 |
-| Koimoi | news | 55 | 2 | 0 | 2 | – |
+| Koimoi | news | 57 | 2 | 0 | 2 | – |
 | Dezeen | mag | 49 | 2 | 0 | 2 | 3.0 |
+| Inside Climate News | news | 20 | 2 | 0 | 2 | 4.0 |
 | Carbon Brief | news | 6 | 2 | 0 | 2 | 4.0 |
-| Deadline | news | 297 | 1 | 1 | 1 | 3.0 |
+| Deadline | news | 299 | 1 | 1 | 1 | 3.0 |
 | Mongabay | news | 71 | 1 | 0 | 1 | 3.0 |
 | Stereogum | mag | 69 | 1 | 1 | 1 | 3.0 |
-| Inside Climate News | news | 18 | 1 | 0 | 1 | 4.0 |
 | Colossal | mag | 12 | 1 | 0 | 1 | 4.0 |
 | IEEE Spectrum | mag | 6 | 1 | 0 | 1 | 4.0 |
 | In the Pipeline | nl | 4 | 1 | 0 | 1 | 3.0 |
@@ -55,7 +55,7 @@ Candidates to replace, or sources whose feed failed.
 | Kotaku | news | 104 | 0 | 1 | 0 | – |
 | STAT | news | 74 | 0 | 0 | 0 | – |
 | IndieWire | news | 53 | 0 | 0 | 0 | – |
-| designboom | mag | 48 | 0 | 0 | 0 | – |
+| designboom | mag | 50 | 0 | 0 | 0 | – |
 | Pinkvilla | news | 43 | 0 | 0 | 0 | – |
 | InfoQ | news | 35 | 0 | 0 | 0 | – |
 | The Art Newspaper | news | 35 | 0 | 0 | 0 | – |
@@ -65,9 +65,9 @@ Candidates to replace, or sources whose feed failed.
 | LWN.net | news | 22 | 0 | 0 | 0 | – |
 | MIT Technology Review | mag | 17 | 0 | 0 | 0 | – |
 | Creative Boom | mag | 17 | 0 | 0 | 0 | – |
+| NPR Music | news | 16 | 0 | 0 | 0 | – |
 | Canary Media | news | 15 | 0 | 0 | 0 | – |
 | Hugging Face | lab | 14 | 0 | 0 | 0 | – |
-| NPR Music | news | 14 | 0 | 0 | 0 | – |
 | NVIDIA Technical Blog | lab | 13 | 0 | 0 | 0 | – |
 | Science News | news | 13 | 0 | 0 | 0 | – |
 | EFF | nl | 9 | 0 | 0 | 0 | – |
