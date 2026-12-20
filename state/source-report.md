@@ -1,18 +1,18 @@
 # Sources, last 7 days
 
-Updated 2026-12-20 05:47 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-20 07:05 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 128 | 23 | 0 | 26 | 3.5 |
+| Inc42 | news | 129 | 23 | 0 | 26 | 3.5 |
 | TechCrunch | news | 102 | 22 | 0 | 26 | 3.8 |
 | BleepingComputer | news | 58 | 22 | 0 | 23 | 4.0 |
 | The Verge | news | 95 | 20 | 2 | 22 | 3.7 |
+| Billboard | news | 244 | 14 | 14 | 15 | 3.5 |
 | YourStory | news | 113 | 14 | 0 | 14 | 3.5 |
-| Billboard | news | 243 | 13 | 14 | 14 | 3.5 |
 | Ars Technica | news | 57 | 12 | 0 | 13 | 3.9 |
-| NDTV | news | 540 | 9 | 0 | 10 | 3.4 |
-| The Hollywood Reporter | news | 256 | 9 | 5 | 13 | 3.6 |
+| NDTV | news | 544 | 9 | 0 | 10 | 3.4 |
+| The Hollywood Reporter | news | 257 | 9 | 5 | 13 | 3.6 |
 | The Record | news | 37 | 9 | 0 | 9 | 4.0 |
 | OpenAI | lab | 22 | 9 | 0 | 9 | 3.8 |
 | NASA | gov | 45 | 6 | 0 | 6 | 3.3 |
@@ -20,18 +20,18 @@ Updated 2026-12-20 05:47 UTC. Seen: new articles in the source's feed. Written: 
 | arXiv cs.AI | preprint | 2204 | 5 | 0 | 5 | 4.0 |
 | Game Developer | news | 18 | 5 | 0 | 5 | 3.2 |
 | Google Developers Blog | eng | 11 | 5 | 0 | 5 | 3.8 |
-| Investing.com | news | 919 | 4 | 0 | 4 | 3.8 |
-| Variety | news | 317 | 3 | 12 | 4 | 3.5 |
+| Investing.com | news | 925 | 4 | 0 | 4 | 3.8 |
+| Variety | news | 318 | 3 | 12 | 4 | 3.5 |
 | MarketWatch | news | 120 | 3 | 0 | 3 | 3.7 |
 | The Better India | news | 33 | 3 | 1 | 3 | 3.7 |
 | CNBC | news | 17 | 3 | 0 | 3 | 4.0 |
 | Foreign Affairs | mag | 12 | 3 | 0 | 3 | 4.3 |
 | SpaceNews | news | 6 | 3 | 0 | 3 | 3.3 |
 | Netflix TechBlog | eng | 3 | 3 | 0 | 3 | 3.7 |
-| Koimoi | news | 49 | 2 | 0 | 3 | – |
+| Koimoi | news | 50 | 2 | 0 | 3 | – |
 | Dezeen | mag | 47 | 2 | 0 | 2 | 3.0 |
 | Carbon Brief | news | 6 | 2 | 0 | 2 | 4.0 |
-| Deadline | news | 295 | 1 | 1 | 1 | 3.0 |
+| Deadline | news | 297 | 1 | 1 | 1 | 3.0 |
 | IGN | news | 202 | 1 | 19 | 2 | 3.0 |
 | Mongabay | news | 71 | 1 | 0 | 1 | 3.0 |
 | Inside Climate News | news | 18 | 1 | 0 | 1 | 4.0 |
