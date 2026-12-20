@@ -1,11 +1,11 @@
 # Sources, last 7 days
 
-Updated 2026-12-20 21:04 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-20 21:56 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
+| TechCrunch | news | 108 | 25 | 0 | 24 | 3.8 |
 | Inc42 | news | 129 | 23 | 0 | 25 | 3.5 |
-| TechCrunch | news | 106 | 23 | 0 | 23 | 3.8 |
 | BleepingComputer | news | 59 | 23 | 0 | 23 | 4.0 |
 | The Verge | news | 98 | 21 | 2 | 21 | 3.8 |
 | YourStory | news | 119 | 16 | 0 | 16 | 3.5 |
@@ -13,16 +13,16 @@ Updated 2026-12-20 21:04 UTC. Seen: new articles in the source's feed. Written: 
 | Ars Technica | news | 58 | 12 | 0 | 12 | 3.9 |
 | The Record | news | 39 | 11 | 0 | 11 | 4.0 |
 | NDTV | news | 597 | 10 | 0 | 10 | 3.6 |
-| The Hollywood Reporter | news | 264 | 10 | 5 | 11 | 3.6 |
+| The Hollywood Reporter | news | 264 | 10 | 5 | 10 | 3.7 |
 | OpenAI | lab | 22 | 9 | 0 | 9 | 3.8 |
+| Investing.com | news | 1008 | 6 | 0 | 6 | 3.7 |
 | NASA | gov | 46 | 6 | 0 | 6 | 3.3 |
 | Universe Today | news | 25 | 6 | 0 | 6 | 4.0 |
 | arXiv cs.AI | preprint | 2204 | 5 | 0 | 5 | 4.0 |
-| Investing.com | news | 1005 | 5 | 0 | 5 | 3.8 |
 | Game Developer | news | 18 | 5 | 0 | 5 | 3.2 |
 | Google Developers Blog | eng | 11 | 5 | 0 | 5 | 3.8 |
 | The Better India | news | 36 | 4 | 1 | 4 | 3.8 |
-| Variety | news | 325 | 3 | 12 | 3 | 3.7 |
+| Variety | news | 326 | 3 | 12 | 3 | 3.7 |
 | IGN | news | 206 | 3 | 19 | 4 | 3.0 |
 | MarketWatch | news | 123 | 3 | 0 | 3 | 3.7 |
 | CNBC | news | 17 | 3 | 0 | 3 | 4.0 |
@@ -33,7 +33,7 @@ Updated 2026-12-20 21:04 UTC. Seen: new articles in the source's feed. Written: 
 | Dezeen | mag | 49 | 2 | 0 | 2 | 3.0 |
 | Inside Climate News | news | 20 | 2 | 0 | 2 | 4.0 |
 | Carbon Brief | news | 6 | 2 | 0 | 2 | 4.0 |
-| Deadline | news | 302 | 1 | 1 | 1 | 3.0 |
+| Deadline | news | 303 | 1 | 1 | 1 | 3.0 |
 | Mongabay | news | 71 | 1 | 0 | 1 | 3.0 |
 | Stereogum | mag | 69 | 1 | 1 | 1 | 3.0 |
 | Colossal | mag | 12 | 1 | 0 | 1 | 4.0 |
