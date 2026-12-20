@@ -1,12 +1,12 @@
 # Sources, last 7 days
 
-Updated 2026-12-20 03:53 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-20 04:52 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Inc42 | news | 128 | 23 | 0 | 27 | 3.5 |
 | TechCrunch | news | 102 | 22 | 0 | 26 | 3.8 |
 | BleepingComputer | news | 58 | 22 | 0 | 23 | 4.0 |
-| Inc42 | news | 126 | 21 | 0 | 25 | 3.5 |
 | The Verge | news | 95 | 20 | 2 | 22 | 3.7 |
 | YourStory | news | 111 | 14 | 0 | 14 | 3.5 |
 | Billboard | news | 243 | 13 | 14 | 14 | 3.5 |
@@ -20,8 +20,8 @@ Updated 2026-12-20 03:53 UTC. Seen: new articles in the source's feed. Written: 
 | arXiv cs.AI | preprint | 2204 | 5 | 0 | 5 | 4.0 |
 | Game Developer | news | 18 | 5 | 0 | 5 | 3.2 |
 | Google Developers Blog | eng | 11 | 5 | 0 | 5 | 3.8 |
-| Investing.com | news | 908 | 4 | 0 | 4 | 3.8 |
-| Variety | news | 313 | 3 | 12 | 4 | 3.5 |
+| Investing.com | news | 915 | 4 | 0 | 4 | 3.8 |
+| Variety | news | 314 | 3 | 12 | 4 | 3.5 |
 | MarketWatch | news | 120 | 3 | 0 | 3 | 3.7 |
 | The Better India | news | 33 | 3 | 1 | 3 | 3.7 |
 | CNBC | news | 17 | 3 | 0 | 3 | 4.0 |
@@ -39,9 +39,8 @@ Updated 2026-12-20 03:53 UTC. Seen: new articles in the source's feed. Written: 
 | In the Pipeline | nl | 4 | 1 | 0 | 1 | 3.0 |
 | Meta Engineering | eng | 3 | 1 | 0 | 1 | 3.0 |
 | Microsoft Research | lab | 1 | 1 | 0 | 1 | 4.0 |
-| PC Gamer | news | 111 | 0 | 1 | 1 | 3.0 |
 
-## Nothing written (88)
+## Nothing written (89)
 
 Candidates to replace, or sources whose feed failed.
 
@@ -49,6 +48,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1629 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 377 | 0 | 0 | 0 | – |
+| PC Gamer | news | 111 | 0 | 1 | 0 | – |
 | Nature | journal | 103 | 0 | 0 | 0 | – |
 | Kotaku | news | 99 | 0 | 1 | 0 | – |
 | STAT | news | 74 | 0 | 0 | 0 | – |
