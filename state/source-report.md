@@ -1,34 +1,34 @@
 # Sources, last 7 days
 
-Updated 2026-12-20 13:01 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-20 14:01 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 129 | 23 | 0 | 26 | 3.5 |
+| Inc42 | news | 129 | 23 | 0 | 25 | 3.5 |
 | TechCrunch | news | 102 | 22 | 0 | 26 | 3.8 |
 | BleepingComputer | news | 58 | 22 | 0 | 23 | 4.0 |
-| The Verge | news | 97 | 21 | 2 | 23 | 3.7 |
+| The Verge | news | 98 | 21 | 2 | 22 | 3.8 |
 | YourStory | news | 119 | 16 | 0 | 16 | 3.5 |
 | Billboard | news | 245 | 14 | 14 | 15 | 3.5 |
 | Ars Technica | news | 58 | 12 | 0 | 12 | 3.9 |
-| NDTV | news | 570 | 10 | 0 | 10 | 3.6 |
+| NDTV | news | 575 | 10 | 0 | 10 | 3.6 |
 | The Hollywood Reporter | news | 257 | 9 | 5 | 13 | 3.6 |
 | The Record | news | 37 | 9 | 0 | 9 | 4.0 |
 | OpenAI | lab | 22 | 9 | 0 | 9 | 3.8 |
 | NASA | gov | 46 | 6 | 0 | 6 | 3.3 |
-| Universe Today | news | 25 | 6 | 0 | 7 | 4.0 |
+| Universe Today | news | 25 | 6 | 0 | 6 | 4.0 |
 | arXiv cs.AI | preprint | 2204 | 5 | 0 | 5 | 4.0 |
-| Investing.com | news | 959 | 5 | 0 | 5 | 3.8 |
+| Investing.com | news | 967 | 5 | 0 | 5 | 3.8 |
 | Game Developer | news | 18 | 5 | 0 | 5 | 3.2 |
 | Google Developers Blog | eng | 11 | 5 | 0 | 5 | 3.8 |
 | Variety | news | 318 | 3 | 12 | 4 | 3.5 |
-| MarketWatch | news | 121 | 3 | 0 | 3 | 3.7 |
+| MarketWatch | news | 122 | 3 | 0 | 3 | 3.7 |
 | The Better India | news | 33 | 3 | 1 | 3 | 3.7 |
 | CNBC | news | 17 | 3 | 0 | 3 | 4.0 |
 | Foreign Affairs | mag | 12 | 3 | 0 | 3 | 4.3 |
 | SpaceNews | news | 6 | 3 | 0 | 3 | 3.3 |
 | Netflix TechBlog | eng | 3 | 3 | 0 | 3 | 3.7 |
-| Koimoi | news | 53 | 2 | 0 | 3 | – |
+| Koimoi | news | 53 | 2 | 0 | 2 | – |
 | Dezeen | mag | 49 | 2 | 0 | 2 | 3.0 |
 | Carbon Brief | news | 6 | 2 | 0 | 2 | 4.0 |
 | Deadline | news | 297 | 1 | 1 | 1 | 3.0 |
@@ -56,7 +56,7 @@ Candidates to replace, or sources whose feed failed.
 | STAT | news | 74 | 0 | 0 | 0 | – |
 | IndieWire | news | 53 | 0 | 0 | 0 | – |
 | designboom | mag | 48 | 0 | 0 | 0 | – |
-| Pinkvilla | news | 42 | 0 | 0 | 0 | – |
+| Pinkvilla | news | 43 | 0 | 0 | 0 | – |
 | InfoQ | news | 35 | 0 | 0 | 0 | – |
 | The Art Newspaper | news | 35 | 0 | 0 | 0 | – |
 | Artnet News | news | 32 | 0 | 1 | 0 | – |
