@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-20 01:55 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-20 02:53 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -9,18 +9,18 @@ Updated 2026-12-20 01:55 UTC. Seen: new articles in the source's feed. Written: 
 | Inc42 | news | 126 | 21 | 0 | 25 | 3.5 |
 | The Verge | news | 95 | 20 | 2 | 22 | 3.7 |
 | YourStory | news | 111 | 14 | 0 | 14 | 3.5 |
-| Billboard | news | 242 | 13 | 14 | 14 | 3.5 |
+| Billboard | news | 243 | 13 | 14 | 14 | 3.5 |
 | Ars Technica | news | 57 | 12 | 0 | 13 | 3.9 |
-| NDTV | news | 527 | 9 | 0 | 10 | 3.4 |
-| The Hollywood Reporter | news | 253 | 9 | 5 | 14 | 3.6 |
+| NDTV | news | 528 | 9 | 0 | 10 | 3.4 |
+| The Hollywood Reporter | news | 255 | 9 | 5 | 13 | 3.6 |
 | The Record | news | 37 | 9 | 0 | 9 | 4.0 |
 | OpenAI | lab | 22 | 9 | 0 | 9 | 3.8 |
 | NASA | gov | 45 | 6 | 0 | 7 | 3.3 |
-| Universe Today | news | 25 | 6 | 0 | 8 | 4.0 |
+| Universe Today | news | 25 | 6 | 0 | 7 | 4.0 |
 | arXiv cs.AI | preprint | 2204 | 5 | 0 | 5 | 4.0 |
 | Game Developer | news | 18 | 5 | 0 | 5 | 3.2 |
 | Google Developers Blog | eng | 11 | 5 | 0 | 5 | 3.8 |
-| Investing.com | news | 891 | 3 | 0 | 3 | 4.0 |
+| Investing.com | news | 899 | 4 | 0 | 4 | 3.8 |
 | Variety | news | 313 | 3 | 12 | 4 | 3.5 |
 | MarketWatch | news | 120 | 3 | 0 | 3 | 3.7 |
 | The Better India | news | 33 | 3 | 1 | 3 | 3.7 |
@@ -32,7 +32,7 @@ Updated 2026-12-20 01:55 UTC. Seen: new articles in the source's feed. Written: 
 | Dezeen | mag | 47 | 2 | 0 | 2 | 3.0 |
 | Carbon Brief | news | 6 | 2 | 0 | 2 | 4.0 |
 | Deadline | news | 292 | 1 | 1 | 1 | 3.0 |
-| IGN | news | 201 | 1 | 19 | 2 | 3.0 |
+| IGN | news | 202 | 1 | 19 | 2 | 3.0 |
 | Mongabay | news | 71 | 1 | 0 | 1 | 3.0 |
 | Inside Climate News | news | 18 | 1 | 0 | 1 | 4.0 |
 | Colossal | mag | 12 | 1 | 0 | 1 | 4.0 |
