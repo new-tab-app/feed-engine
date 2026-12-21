@@ -1,21 +1,21 @@
 # Sources, last 7 days
 
-Updated 2026-12-21 06:11 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-21 07:39 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 107 | 22 | 0 | 24 | 3.5 |
+| Inc42 | news | 110 | 23 | 0 | 25 | 3.4 |
 | TechCrunch | news | 96 | 22 | 0 | 25 | 3.8 |
 | BleepingComputer | news | 50 | 20 | 0 | 24 | 4.0 |
 | The Verge | news | 86 | 17 | 0 | 21 | 3.8 |
-| YourStory | news | 106 | 16 | 0 | 17 | 3.5 |
+| YourStory | news | 107 | 16 | 0 | 17 | 3.5 |
 | Billboard | news | 210 | 15 | 0 | 15 | 3.5 |
-| NDTV | news | 541 | 11 | 0 | 11 | 3.5 |
+| NDTV | news | 545 | 11 | 0 | 11 | 3.5 |
 | The Hollywood Reporter | news | 236 | 11 | 0 | 11 | 3.7 |
 | Ars Technica | news | 44 | 10 | 0 | 12 | 3.9 |
 | The Record | news | 32 | 10 | 0 | 10 | 4.0 |
 | OpenAI | lab | 18 | 7 | 0 | 8 | 3.9 |
-| Investing.com | news | 989 | 6 | 0 | 6 | 3.7 |
+| Investing.com | news | 995 | 6 | 0 | 6 | 3.7 |
 | Universe Today | news | 23 | 6 | 0 | 6 | 4.0 |
 | arXiv cs.AI | preprint | 2217 | 5 | 0 | 5 | 4.0 |
 | NASA | gov | 44 | 5 | 0 | 5 | 3.2 |
@@ -23,7 +23,7 @@ Updated 2026-12-21 06:11 UTC. Seen: new articles in the source's feed. Written: 
 | Google Developers Blog | eng | 11 | 5 | 0 | 5 | 3.8 |
 | The Better India | news | 30 | 4 | 0 | 4 | 3.8 |
 | Variety | news | 293 | 3 | 0 | 3 | 3.7 |
-| IGN | news | 183 | 3 | 0 | 4 | 3.0 |
+| IGN | news | 183 | 3 | 0 | 3 | 3.0 |
 | MarketWatch | news | 100 | 3 | 0 | 4 | 3.5 |
 | CNBC | news | 15 | 3 | 0 | 3 | 4.0 |
 | Foreign Affairs | mag | 12 | 3 | 0 | 3 | 4.3 |
@@ -56,7 +56,7 @@ Candidates to replace, or sources whose feed failed.
 | STAT | news | 61 | 0 | 0 | 0 | – |
 | IndieWire | news | 54 | 0 | 0 | 0 | – |
 | designboom | mag | 44 | 0 | 0 | 0 | – |
-| Pinkvilla | news | 39 | 0 | 0 | 0 | – |
+| Pinkvilla | news | 40 | 0 | 0 | 0 | – |
 | InfoQ | news | 34 | 0 | 0 | 0 | – |
 | The Art Newspaper | news | 32 | 0 | 0 | 0 | – |
 | Artnet News | news | 30 | 0 | 0 | 0 | – |
