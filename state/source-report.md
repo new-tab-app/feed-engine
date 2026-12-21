@@ -1,42 +1,42 @@
 # Sources, last 7 days
 
-Updated 2026-12-20 23:49 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-21 01:42 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| TechCrunch | news | 108 | 25 | 0 | 24 | 3.8 |
-| Inc42 | news | 129 | 23 | 0 | 25 | 3.5 |
-| BleepingComputer | news | 59 | 23 | 0 | 23 | 4.0 |
-| The Verge | news | 98 | 21 | 2 | 21 | 3.8 |
-| YourStory | news | 119 | 16 | 0 | 16 | 3.5 |
-| Billboard | news | 247 | 14 | 14 | 14 | 3.4 |
-| Ars Technica | news | 58 | 12 | 0 | 12 | 3.9 |
-| The Record | news | 39 | 11 | 0 | 11 | 4.0 |
-| NDTV | news | 597 | 10 | 0 | 10 | 3.6 |
-| The Hollywood Reporter | news | 266 | 10 | 5 | 10 | 3.7 |
-| OpenAI | lab | 22 | 9 | 0 | 9 | 3.8 |
-| Investing.com | news | 1021 | 6 | 0 | 6 | 3.7 |
-| NASA | gov | 46 | 6 | 0 | 6 | 3.3 |
-| Universe Today | news | 25 | 6 | 0 | 6 | 4.0 |
-| arXiv cs.AI | preprint | 2204 | 5 | 0 | 5 | 4.0 |
+| Inc42 | news | 106 | 22 | 0 | 26 | 3.5 |
+| TechCrunch | news | 96 | 22 | 0 | 25 | 3.8 |
+| BleepingComputer | news | 49 | 19 | 0 | 23 | 4.0 |
+| The Verge | news | 85 | 17 | 0 | 21 | 3.8 |
+| YourStory | news | 100 | 15 | 0 | 16 | 3.5 |
+| Billboard | news | 209 | 14 | 0 | 14 | 3.4 |
+| NDTV | news | 530 | 10 | 0 | 10 | 3.6 |
+| The Hollywood Reporter | news | 232 | 10 | 0 | 10 | 3.7 |
+| Ars Technica | news | 44 | 10 | 0 | 12 | 3.9 |
+| The Record | news | 32 | 10 | 0 | 10 | 4.0 |
+| OpenAI | lab | 18 | 7 | 0 | 8 | 3.9 |
+| Investing.com | news | 961 | 6 | 0 | 6 | 3.7 |
+| Universe Today | news | 23 | 6 | 0 | 6 | 4.0 |
+| NASA | gov | 43 | 5 | 0 | 6 | 3.3 |
 | Game Developer | news | 18 | 5 | 0 | 5 | 3.2 |
 | Google Developers Blog | eng | 11 | 5 | 0 | 5 | 3.8 |
-| The Better India | news | 36 | 4 | 1 | 4 | 3.8 |
-| Variety | news | 326 | 3 | 12 | 3 | 3.7 |
-| IGN | news | 208 | 3 | 19 | 4 | 3.0 |
-| MarketWatch | news | 123 | 3 | 0 | 3 | 3.7 |
-| CNBC | news | 17 | 3 | 0 | 3 | 4.0 |
+| The Better India | news | 30 | 4 | 0 | 4 | 3.8 |
+| arXiv cs.AI | preprint | 1854 | 3 | 0 | 5 | 4.0 |
+| Variety | news | 288 | 3 | 0 | 3 | 3.7 |
+| CNBC | news | 15 | 3 | 0 | 3 | 4.0 |
 | Foreign Affairs | mag | 12 | 3 | 0 | 3 | 4.3 |
 | SpaceNews | news | 6 | 3 | 0 | 3 | 3.3 |
 | Netflix TechBlog | eng | 3 | 3 | 0 | 3 | 3.7 |
-| Koimoi | news | 62 | 2 | 0 | 2 | – |
-| Dezeen | mag | 49 | 2 | 0 | 2 | 3.0 |
-| Inside Climate News | news | 20 | 2 | 0 | 2 | 4.0 |
-| Carbon Brief | news | 6 | 2 | 0 | 2 | 4.0 |
-| Deadline | news | 306 | 1 | 1 | 1 | 3.0 |
-| Mongabay | news | 71 | 1 | 0 | 1 | 3.0 |
-| Stereogum | mag | 69 | 1 | 1 | 1 | 3.0 |
-| Colossal | mag | 12 | 1 | 0 | 1 | 4.0 |
+| IGN | news | 182 | 2 | 0 | 3 | 3.0 |
+| MarketWatch | news | 99 | 2 | 0 | 3 | 3.7 |
+| Koimoi | news | 52 | 2 | 0 | 2 | – |
+| Dezeen | mag | 47 | 2 | 0 | 2 | 3.0 |
+| Inside Climate News | news | 19 | 2 | 0 | 2 | 4.0 |
+| Carbon Brief | news | 5 | 2 | 0 | 2 | 4.0 |
+| Deadline | news | 264 | 1 | 0 | 1 | 3.0 |
+| Stereogum | mag | 65 | 1 | 0 | 1 | 3.0 |
+| Mongabay | news | 64 | 1 | 0 | 1 | 3.0 |
+| Colossal | mag | 11 | 1 | 0 | 1 | 4.0 |
 | IEEE Spectrum | mag | 6 | 1 | 0 | 1 | 4.0 |
 | In the Pipeline | nl | 4 | 1 | 0 | 1 | 3.0 |
 | Meta Engineering | eng | 3 | 1 | 0 | 1 | 3.0 |
@@ -48,41 +48,41 @@ Candidates to replace, or sources whose feed failed.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| arXiv cs.LG | preprint | 1629 | 0 | 0 | 0 | – |
-| arXiv cs.CL | preprint | 377 | 0 | 0 | 0 | – |
-| PC Gamer | news | 123 | 0 | 1 | 0 | – |
+| arXiv cs.LG | preprint | 1381 | 0 | 0 | 0 | – |
+| arXiv cs.CL | preprint | 324 | 0 | 0 | 0 | – |
+| PC Gamer | news | 111 | 0 | 0 | 0 | – |
 | Nature | journal | 104 | 0 | 0 | 0 | – |
-| Kotaku | news | 104 | 0 | 1 | 0 | – |
-| STAT | news | 75 | 0 | 0 | 0 | – |
+| Kotaku | news | 100 | 0 | 0 | 0 | – |
+| STAT | news | 61 | 0 | 0 | 0 | – |
 | IndieWire | news | 53 | 0 | 0 | 0 | – |
-| designboom | mag | 50 | 0 | 0 | 0 | – |
-| Pinkvilla | news | 43 | 0 | 0 | 0 | – |
-| InfoQ | news | 35 | 0 | 0 | 0 | – |
-| The Art Newspaper | news | 35 | 0 | 0 | 0 | – |
-| Artnet News | news | 32 | 0 | 1 | 0 | – |
-| Simon Willison | nl | 28 | 0 | 0 | 0 | – |
-| Sifted | news | 24 | 0 | 0 | 0 | – |
-| LWN.net | news | 22 | 0 | 0 | 0 | – |
+| designboom | mag | 44 | 0 | 0 | 0 | – |
+| Pinkvilla | news | 38 | 0 | 0 | 0 | – |
+| InfoQ | news | 33 | 0 | 0 | 0 | – |
+| The Art Newspaper | news | 32 | 0 | 0 | 0 | – |
+| Artnet News | news | 30 | 0 | 0 | 0 | – |
+| Simon Willison | nl | 26 | 0 | 0 | 0 | – |
+| LWN.net | news | 21 | 0 | 0 | 0 | – |
+| Sifted | news | 19 | 0 | 0 | 0 | – |
 | MIT Technology Review | mag | 17 | 0 | 0 | 0 | – |
-| Creative Boom | mag | 17 | 0 | 0 | 0 | – |
-| NPR Music | news | 16 | 0 | 0 | 0 | – |
 | Canary Media | news | 15 | 0 | 0 | 0 | – |
+| NPR Music | news | 15 | 0 | 0 | 0 | – |
 | Hugging Face | lab | 14 | 0 | 0 | 0 | – |
 | NVIDIA Technical Blog | lab | 13 | 0 | 0 | 0 | – |
 | Science News | news | 13 | 0 | 0 | 0 | – |
+| Creative Boom | mag | 13 | 0 | 0 | 0 | – |
 | EFF | nl | 9 | 0 | 0 | 0 | – |
 | Schneier on Security | nl | 7 | 0 | 0 | 0 | – |
-| ServeTheHome | news | 7 | 0 | 0 | 0 | – |
-| Spaceflight Now | news | 7 | 0 | 0 | 0 | – |
 | Cloudflare Blog | eng | 6 | 0 | 0 | 0 | – |
 | Android Developers Blog | eng | 6 | 0 | 0 | 0 | – |
+| ServeTheHome | news | 6 | 0 | 0 | 0 | – |
 | NASASpaceFlight | news | 6 | 0 | 0 | 0 | – |
 | Google DeepMind | lab | 5 | 0 | 0 | 0 | – |
 | Google Research | lab | 5 | 0 | 0 | 0 | – |
-| Yale Environment 360 | mag | 5 | 0 | 0 | 0 | – |
 | GitHub Blog | eng | 4 | 0 | 0 | 0 | – |
 | Kubernetes Blog | eng | 4 | 0 | 0 | 0 | – |
+| Spaceflight Now | news | 4 | 0 | 0 | 0 | – |
 | Money Stuff | nl | 4 | 0 | 0 | 0 | – |
+| Yale Environment 360 | mag | 4 | 0 | 0 | 0 | – |
 | The Pragmatic Engineer | nl | 3 | 0 | 0 | 0 | – |
 | Quanta Magazine | mag | 3 | 0 | 0 | 0 | – |
 | The Conversation | mag | 3 | 0 | 0 | 0 | – |
