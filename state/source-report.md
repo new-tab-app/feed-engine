@@ -1,40 +1,40 @@
 # Sources, last 7 days
 
-Updated 2026-12-21 09:16 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-21 10:18 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 112 | 23 | 0 | 25 | 3.4 |
 | TechCrunch | news | 96 | 22 | 0 | 25 | 3.8 |
 | BleepingComputer | news | 50 | 20 | 0 | 24 | 4.0 |
+| YourStory | news | 110 | 17 | 0 | 18 | 3.5 |
 | The Verge | news | 86 | 17 | 0 | 21 | 3.8 |
-| YourStory | news | 109 | 16 | 0 | 17 | 3.5 |
 | Billboard | news | 210 | 15 | 0 | 15 | 3.5 |
-| NDTV | news | 557 | 11 | 0 | 11 | 3.5 |
+| NDTV | news | 564 | 11 | 0 | 11 | 3.5 |
 | The Hollywood Reporter | news | 236 | 11 | 0 | 11 | 3.7 |
 | Ars Technica | news | 44 | 10 | 0 | 12 | 3.9 |
 | The Record | news | 32 | 10 | 0 | 10 | 4.0 |
 | OpenAI | lab | 18 | 7 | 0 | 8 | 3.9 |
-| Investing.com | news | 1004 | 6 | 0 | 6 | 3.7 |
+| Investing.com | news | 1013 | 6 | 0 | 6 | 3.7 |
 | Universe Today | news | 23 | 6 | 0 | 6 | 4.0 |
 | arXiv cs.AI | preprint | 2217 | 5 | 0 | 5 | 4.0 |
 | NASA | gov | 44 | 5 | 0 | 5 | 3.2 |
 | Game Developer | news | 18 | 5 | 0 | 5 | 3.2 |
 | Google Developers Blog | eng | 11 | 5 | 0 | 5 | 3.8 |
+| Variety | news | 294 | 4 | 0 | 4 | 3.5 |
 | The Better India | news | 30 | 4 | 0 | 4 | 3.8 |
-| Variety | news | 293 | 3 | 0 | 3 | 3.7 |
 | IGN | news | 183 | 3 | 0 | 3 | 3.0 |
-| MarketWatch | news | 100 | 3 | 0 | 4 | 3.5 |
+| MarketWatch | news | 104 | 3 | 0 | 3 | 3.3 |
 | CNBC | news | 15 | 3 | 0 | 3 | 4.0 |
 | Foreign Affairs | mag | 12 | 3 | 0 | 2 | 4.0 |
 | SpaceNews | news | 6 | 3 | 0 | 3 | 3.3 |
 | Netflix TechBlog | eng | 3 | 3 | 0 | 3 | 3.7 |
 | Kotaku | news | 106 | 2 | 0 | 2 | 3.0 |
-| Koimoi | news | 54 | 2 | 0 | 2 | – |
+| Koimoi | news | 56 | 2 | 0 | 2 | – |
 | Dezeen | mag | 51 | 2 | 0 | 2 | 3.0 |
 | Inside Climate News | news | 19 | 2 | 0 | 2 | 4.0 |
 | Carbon Brief | news | 5 | 2 | 0 | 2 | 4.0 |
-| Deadline | news | 272 | 1 | 0 | 1 | 3.0 |
+| Deadline | news | 273 | 1 | 0 | 1 | 3.0 |
 | Stereogum | mag | 69 | 1 | 0 | 1 | 3.0 |
 | Mongabay | news | 64 | 1 | 0 | 1 | 3.0 |
 | Colossal | mag | 11 | 1 | 0 | 1 | 4.0 |
@@ -53,7 +53,7 @@ Candidates to replace, or sources whose feed failed.
 | arXiv cs.CL | preprint | 377 | 0 | 0 | 0 | – |
 | PC Gamer | news | 124 | 0 | 0 | 0 | – |
 | Nature | journal | 104 | 0 | 0 | 0 | – |
-| STAT | news | 61 | 0 | 0 | 0 | – |
+| STAT | news | 67 | 0 | 0 | 0 | – |
 | IndieWire | news | 54 | 0 | 0 | 0 | – |
 | designboom | mag | 44 | 0 | 0 | 0 | – |
 | Pinkvilla | news | 41 | 0 | 0 | 0 | – |
