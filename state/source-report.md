@@ -1,39 +1,39 @@
 # Sources, last 7 days
 
-Updated 2026-12-21 03:02 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-21 04:06 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 106 | 22 | 0 | 25 | 3.5 |
 | TechCrunch | news | 96 | 22 | 0 | 25 | 3.8 |
-| BleepingComputer | news | 49 | 19 | 0 | 23 | 4.0 |
+| BleepingComputer | news | 50 | 20 | 0 | 24 | 4.0 |
 | The Verge | news | 86 | 17 | 0 | 21 | 3.8 |
 | YourStory | news | 103 | 16 | 0 | 17 | 3.5 |
 | Billboard | news | 209 | 14 | 0 | 14 | 3.4 |
-| The Hollywood Reporter | news | 234 | 11 | 0 | 11 | 3.7 |
-| NDTV | news | 532 | 10 | 0 | 10 | 3.6 |
+| The Hollywood Reporter | news | 236 | 11 | 0 | 11 | 3.7 |
+| NDTV | news | 534 | 10 | 0 | 10 | 3.6 |
 | Ars Technica | news | 44 | 10 | 0 | 12 | 3.9 |
 | The Record | news | 32 | 10 | 0 | 10 | 4.0 |
 | OpenAI | lab | 18 | 7 | 0 | 8 | 3.9 |
-| Investing.com | news | 967 | 6 | 0 | 6 | 3.7 |
+| Investing.com | news | 975 | 6 | 0 | 6 | 3.7 |
 | Universe Today | news | 23 | 6 | 0 | 6 | 4.0 |
 | NASA | gov | 43 | 5 | 0 | 6 | 3.3 |
 | Game Developer | news | 18 | 5 | 0 | 5 | 3.2 |
 | Google Developers Blog | eng | 11 | 5 | 0 | 5 | 3.8 |
 | The Better India | news | 30 | 4 | 0 | 4 | 3.8 |
 | arXiv cs.AI | preprint | 1854 | 3 | 0 | 5 | 4.0 |
-| Variety | news | 289 | 3 | 0 | 3 | 3.7 |
+| Variety | news | 291 | 3 | 0 | 3 | 3.7 |
 | CNBC | news | 15 | 3 | 0 | 3 | 4.0 |
 | Foreign Affairs | mag | 12 | 3 | 0 | 3 | 4.3 |
 | SpaceNews | news | 6 | 3 | 0 | 3 | 3.3 |
 | Netflix TechBlog | eng | 3 | 3 | 0 | 3 | 3.7 |
 | IGN | news | 182 | 2 | 0 | 3 | 3.0 |
 | MarketWatch | news | 99 | 2 | 0 | 3 | 3.7 |
-| Koimoi | news | 52 | 2 | 0 | 2 | – |
+| Koimoi | news | 53 | 2 | 0 | 2 | – |
 | Dezeen | mag | 47 | 2 | 0 | 2 | 3.0 |
 | Inside Climate News | news | 19 | 2 | 0 | 2 | 4.0 |
 | Carbon Brief | news | 5 | 2 | 0 | 2 | 4.0 |
-| Deadline | news | 267 | 1 | 0 | 1 | 3.0 |
+| Deadline | news | 270 | 1 | 0 | 1 | 3.0 |
 | Stereogum | mag | 65 | 1 | 0 | 1 | 3.0 |
 | Mongabay | news | 64 | 1 | 0 | 1 | 3.0 |
 | Colossal | mag | 11 | 1 | 0 | 1 | 4.0 |
