@@ -1,31 +1,31 @@
 # Sources, last 7 days
 
-Updated 2026-12-21 15:03 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-21 15:59 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 117 | 25 | 0 | 26 | 3.4 |
+| Inc42 | news | 118 | 25 | 0 | 26 | 3.4 |
 | TechCrunch | news | 99 | 22 | 0 | 25 | 3.8 |
-| BleepingComputer | news | 52 | 22 | 0 | 25 | 4.0 |
-| The Verge | news | 89 | 18 | 0 | 22 | 3.7 |
+| BleepingComputer | news | 54 | 22 | 0 | 25 | 4.0 |
+| The Verge | news | 91 | 18 | 0 | 22 | 3.7 |
 | YourStory | news | 117 | 17 | 0 | 17 | 3.5 |
-| Billboard | news | 217 | 16 | 0 | 16 | 3.4 |
-| NDTV | news | 586 | 11 | 0 | 11 | 3.5 |
+| Billboard | news | 221 | 16 | 0 | 16 | 3.4 |
+| NDTV | news | 591 | 11 | 0 | 11 | 3.5 |
 | The Hollywood Reporter | news | 240 | 11 | 0 | 11 | 3.7 |
-| Ars Technica | news | 46 | 10 | 0 | 11 | 3.8 |
-| The Record | news | 33 | 10 | 0 | 10 | 4.0 |
+| Ars Technica | news | 47 | 10 | 0 | 11 | 3.8 |
+| The Record | news | 34 | 10 | 0 | 10 | 4.0 |
 | OpenAI | lab | 21 | 7 | 0 | 7 | 3.9 |
-| Investing.com | news | 1040 | 6 | 0 | 6 | 3.7 |
+| Investing.com | news | 1048 | 6 | 0 | 6 | 3.7 |
 | Universe Today | news | 24 | 6 | 0 | 6 | 4.0 |
 | arXiv cs.AI | preprint | 2217 | 5 | 0 | 5 | 4.0 |
-| Variety | news | 302 | 5 | 0 | 5 | 3.4 |
+| Variety | news | 303 | 5 | 0 | 5 | 3.4 |
 | NASA | gov | 44 | 5 | 0 | 5 | 3.2 |
 | The Better India | news | 36 | 5 | 0 | 5 | 3.6 |
 | Game Developer | news | 18 | 5 | 0 | 4 | 3.3 |
 | Google Developers Blog | eng | 11 | 5 | 0 | 5 | 3.8 |
 | IGN | news | 210 | 3 | 0 | 3 | 3.0 |
-| MarketWatch | news | 110 | 3 | 0 | 3 | 3.3 |
-| CNBC | news | 15 | 3 | 0 | 3 | 4.0 |
+| MarketWatch | news | 113 | 3 | 0 | 3 | 3.3 |
+| CNBC | news | 16 | 3 | 0 | 3 | 4.0 |
 | Foreign Affairs | mag | 12 | 3 | 0 | 2 | 4.0 |
 | SpaceNews | news | 6 | 3 | 0 | 3 | 3.3 |
 | Netflix TechBlog | eng | 3 | 3 | 0 | 3 | 3.7 |
