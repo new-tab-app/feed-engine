@@ -1,36 +1,36 @@
 # Sources, last 7 days
 
-Updated 2026-12-21 11:56 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-21 13:18 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 114 | 24 | 0 | 25 | 3.4 |
+| Inc42 | news | 115 | 25 | 0 | 26 | 3.4 |
 | TechCrunch | news | 96 | 22 | 0 | 25 | 3.8 |
-| BleepingComputer | news | 51 | 21 | 0 | 24 | 4.0 |
-| YourStory | news | 111 | 17 | 0 | 17 | 3.5 |
-| The Verge | news | 87 | 17 | 0 | 21 | 3.8 |
-| Billboard | news | 210 | 15 | 0 | 15 | 3.5 |
-| NDTV | news | 570 | 11 | 0 | 11 | 3.5 |
+| BleepingComputer | news | 52 | 22 | 0 | 25 | 4.0 |
+| The Verge | news | 88 | 18 | 0 | 22 | 3.7 |
+| YourStory | news | 117 | 17 | 0 | 17 | 3.5 |
+| Billboard | news | 212 | 16 | 0 | 16 | 3.4 |
+| NDTV | news | 581 | 11 | 0 | 11 | 3.5 |
 | The Hollywood Reporter | news | 236 | 11 | 0 | 11 | 3.7 |
-| Ars Technica | news | 44 | 10 | 0 | 12 | 3.9 |
-| The Record | news | 32 | 10 | 0 | 10 | 4.0 |
-| OpenAI | lab | 18 | 7 | 0 | 8 | 3.9 |
-| Investing.com | news | 1022 | 6 | 0 | 6 | 3.7 |
+| Ars Technica | news | 45 | 10 | 0 | 11 | 3.8 |
+| The Record | news | 33 | 10 | 0 | 10 | 4.0 |
+| OpenAI | lab | 18 | 7 | 0 | 7 | 3.9 |
+| Investing.com | news | 1030 | 6 | 0 | 6 | 3.7 |
 | Universe Today | news | 23 | 6 | 0 | 6 | 4.0 |
 | arXiv cs.AI | preprint | 2217 | 5 | 0 | 5 | 4.0 |
+| Variety | news | 298 | 5 | 0 | 5 | 3.4 |
 | NASA | gov | 44 | 5 | 0 | 5 | 3.2 |
 | Game Developer | news | 18 | 5 | 0 | 5 | 3.2 |
 | Google Developers Blog | eng | 11 | 5 | 0 | 5 | 3.8 |
-| Variety | news | 295 | 4 | 0 | 4 | 3.5 |
 | The Better India | news | 30 | 4 | 0 | 4 | 3.8 |
-| IGN | news | 203 | 3 | 0 | 3 | 3.0 |
-| MarketWatch | news | 107 | 3 | 0 | 3 | 3.3 |
+| IGN | news | 206 | 3 | 0 | 3 | 3.0 |
+| MarketWatch | news | 109 | 3 | 0 | 3 | 3.3 |
 | CNBC | news | 15 | 3 | 0 | 3 | 4.0 |
 | Foreign Affairs | mag | 12 | 3 | 0 | 2 | 4.0 |
 | SpaceNews | news | 6 | 3 | 0 | 3 | 3.3 |
 | Netflix TechBlog | eng | 3 | 3 | 0 | 3 | 3.7 |
 | Kotaku | news | 106 | 2 | 0 | 2 | 3.0 |
-| Koimoi | news | 58 | 2 | 0 | 2 | – |
+| Koimoi | news | 60 | 2 | 0 | 2 | – |
 | Dezeen | mag | 51 | 2 | 0 | 2 | 3.0 |
 | Inside Climate News | news | 19 | 2 | 0 | 2 | 4.0 |
 | Carbon Brief | news | 5 | 2 | 0 | 2 | 4.0 |
@@ -56,7 +56,7 @@ Candidates to replace, or sources whose feed failed.
 | STAT | news | 67 | 0 | 0 | 0 | – |
 | IndieWire | news | 54 | 0 | 0 | 0 | – |
 | designboom | mag | 44 | 0 | 0 | 0 | – |
-| Pinkvilla | news | 42 | 0 | 0 | 0 | – |
+| Pinkvilla | news | 43 | 0 | 0 | 0 | – |
 | InfoQ | news | 34 | 0 | 0 | 0 | – |
 | The Art Newspaper | news | 32 | 0 | 0 | 0 | – |
 | Artnet News | news | 30 | 0 | 0 | 0 | – |
