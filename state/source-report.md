@@ -1,24 +1,24 @@
 # Sources, last 7 days
 
-Updated 2026-12-21 19:54 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-21 20:54 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 118 | 25 | 0 | 26 | 3.4 |
-| TechCrunch | news | 105 | 24 | 0 | 24 | 3.8 |
+| TechCrunch | news | 106 | 24 | 0 | 24 | 3.8 |
 | BleepingComputer | news | 57 | 22 | 0 | 24 | 3.9 |
-| The Verge | news | 94 | 20 | 0 | 21 | 3.8 |
-| Billboard | news | 238 | 17 | 0 | 17 | 3.4 |
+| The Verge | news | 95 | 20 | 0 | 21 | 3.8 |
+| Billboard | news | 242 | 17 | 0 | 17 | 3.4 |
 | YourStory | news | 117 | 17 | 0 | 17 | 3.5 |
 | NDTV | news | 614 | 12 | 0 | 12 | 3.6 |
-| Ars Technica | news | 50 | 12 | 0 | 13 | 3.9 |
-| The Hollywood Reporter | news | 254 | 11 | 0 | 11 | 3.7 |
+| Ars Technica | news | 51 | 12 | 0 | 12 | 3.9 |
+| The Hollywood Reporter | news | 256 | 11 | 0 | 11 | 3.7 |
 | The Record | news | 35 | 10 | 0 | 10 | 4.0 |
-| Investing.com | news | 1074 | 7 | 0 | 7 | 3.7 |
+| Investing.com | news | 1082 | 7 | 0 | 7 | 3.7 |
 | OpenAI | lab | 21 | 7 | 0 | 5 | 3.8 |
 | Universe Today | news | 24 | 6 | 0 | 6 | 4.0 |
 | arXiv cs.AI | preprint | 2217 | 5 | 0 | 5 | 4.0 |
-| Variety | news | 316 | 5 | 0 | 5 | 3.4 |
+| Variety | news | 318 | 5 | 0 | 5 | 3.4 |
 | NASA | gov | 44 | 5 | 0 | 4 | 3.3 |
 | The Better India | news | 36 | 5 | 0 | 5 | 3.6 |
 | Game Developer | news | 18 | 5 | 0 | 4 | 3.3 |
@@ -34,7 +34,7 @@ Updated 2026-12-21 19:54 UTC. Seen: new articles in the source's feed. Written: 
 | Dezeen | mag | 51 | 2 | 0 | 2 | 3.0 |
 | Inside Climate News | news | 23 | 2 | 0 | 2 | 4.0 |
 | Carbon Brief | news | 5 | 2 | 0 | 2 | 4.0 |
-| Deadline | news | 290 | 1 | 0 | 1 | 3.0 |
+| Deadline | news | 294 | 1 | 0 | 1 | 3.0 |
 | Stereogum | mag | 69 | 1 | 0 | 1 | 3.0 |
 | Mongabay | news | 67 | 1 | 0 | 1 | 3.0 |
 | Colossal | mag | 12 | 1 | 0 | 1 | 4.0 |
