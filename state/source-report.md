@@ -1,20 +1,20 @@
 # Sources, last 7 days
 
-Updated 2026-12-22 03:01 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-22 04:00 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 94 | 21 | 0 | 25 | 3.4 |
+| Inc42 | news | 95 | 22 | 0 | 26 | 3.4 |
 | TechCrunch | news | 91 | 21 | 0 | 23 | 3.8 |
 | The Verge | news | 78 | 19 | 0 | 21 | 3.8 |
 | BleepingComputer | news | 49 | 19 | 0 | 23 | 3.9 |
 | Billboard | news | 196 | 17 | 0 | 17 | 3.4 |
-| YourStory | news | 97 | 15 | 0 | 17 | 3.5 |
+| YourStory | news | 98 | 16 | 0 | 18 | 3.4 |
 | NDTV | news | 540 | 13 | 0 | 13 | 3.5 |
-| The Hollywood Reporter | news | 220 | 11 | 0 | 11 | 3.7 |
+| The Hollywood Reporter | news | 221 | 11 | 0 | 11 | 3.7 |
 | Ars Technica | news | 47 | 11 | 0 | 12 | 3.9 |
 | The Record | news | 32 | 10 | 0 | 11 | 4.0 |
-| Investing.com | news | 1022 | 7 | 0 | 8 | 3.8 |
+| Investing.com | news | 1031 | 7 | 0 | 8 | 3.8 |
 | arXiv cs.AI | preprint | 2217 | 5 | 0 | 5 | 4.0 |
 | The Better India | news | 30 | 5 | 0 | 5 | 3.6 |
 | Universe Today | news | 20 | 5 | 0 | 6 | 4.0 |
@@ -23,7 +23,7 @@ Updated 2026-12-22 03:01 UTC. Seen: new articles in the source's feed. Written: 
 | Game Developer | news | 16 | 4 | 0 | 4 | 3.3 |
 | Google Developers Blog | eng | 10 | 4 | 0 | 5 | 3.8 |
 | Netflix TechBlog | eng | 4 | 4 | 0 | 4 | 3.8 |
-| IGN | news | 196 | 3 | 0 | 3 | 3.0 |
+| IGN | news | 198 | 3 | 0 | 3 | 3.0 |
 | MarketWatch | news | 97 | 3 | 0 | 3 | 3.3 |
 | OpenAI | lab | 16 | 3 | 0 | 5 | 3.8 |
 | Foreign Affairs | mag | 12 | 3 | 0 | 3 | 4.0 |
@@ -34,13 +34,13 @@ Updated 2026-12-22 03:01 UTC. Seen: new articles in the source's feed. Written: 
 | Inside Climate News | news | 18 | 2 | 0 | 2 | 4.0 |
 | CNBC | news | 14 | 2 | 0 | 2 | 4.0 |
 | Carbon Brief | news | 5 | 2 | 0 | 2 | 4.0 |
-| Deadline | news | 247 | 1 | 0 | 1 | 3.0 |
+| In the Pipeline | nl | 4 | 2 | 0 | 2 | 3.5 |
+| Deadline | news | 249 | 1 | 0 | 1 | 3.0 |
 | Stereogum | mag | 64 | 1 | 0 | 1 | 3.0 |
 | Mongabay | news | 58 | 1 | 0 | 1 | 3.0 |
 | Colossal | mag | 10 | 1 | 0 | 1 | 4.0 |
 | IEEE Spectrum | mag | 8 | 1 | 0 | 1 | 4.0 |
 | Kubernetes Blog | eng | 5 | 1 | 0 | 1 | 3.0 |
-| In the Pipeline | nl | 3 | 1 | 0 | 1 | 3.0 |
 
 ## Nothing written (87)
 
