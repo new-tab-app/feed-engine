@@ -1,32 +1,32 @@
 # Sources, last 7 days
 
-Updated 2026-12-22 19:06 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-22 19:58 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 116 | 25 | 0 | 26 | 3.3 |
+| Inc42 | news | 116 | 25 | 0 | 25 | 3.4 |
 | TechCrunch | news | 97 | 25 | 0 | 25 | 3.8 |
-| The Verge | news | 89 | 22 | 0 | 22 | 3.9 |
+| The Verge | news | 90 | 22 | 0 | 22 | 3.9 |
 | BleepingComputer | news | 56 | 22 | 0 | 21 | 3.9 |
-| Billboard | news | 212 | 19 | 0 | 19 | 3.4 |
+| Billboard | news | 217 | 19 | 0 | 19 | 3.4 |
 | YourStory | news | 114 | 19 | 0 | 19 | 3.5 |
-| Ars Technica | news | 51 | 14 | 0 | 14 | 4.1 |
+| Ars Technica | news | 53 | 14 | 0 | 14 | 4.1 |
 | The Record | news | 39 | 14 | 0 | 14 | 4.0 |
-| NDTV | news | 629 | 13 | 0 | 13 | 3.5 |
-| The Hollywood Reporter | news | 239 | 12 | 0 | 12 | 3.7 |
-| Investing.com | news | 1151 | 8 | 0 | 9 | 3.8 |
+| NDTV | news | 641 | 13 | 0 | 13 | 3.5 |
+| The Hollywood Reporter | news | 240 | 13 | 0 | 13 | 3.6 |
+| Investing.com | news | 1159 | 8 | 0 | 9 | 3.8 |
 | The Better India | news | 35 | 6 | 0 | 6 | 3.7 |
 | Universe Today | news | 25 | 6 | 0 | 6 | 4.0 |
 | arXiv cs.AI | preprint | 2217 | 5 | 0 | 4 | 4.0 |
-| Variety | news | 298 | 4 | 0 | 4 | 3.3 |
-| MarketWatch | news | 119 | 4 | 0 | 4 | 3.3 |
+| Variety | news | 299 | 4 | 0 | 4 | 3.3 |
+| MarketWatch | news | 120 | 4 | 0 | 4 | 3.3 |
 | NASA | gov | 50 | 4 | 0 | 4 | 3.5 |
-| Game Developer | news | 16 | 4 | 0 | 4 | 3.3 |
+| OpenAI | lab | 19 | 4 | 0 | 4 | 3.5 |
+| Game Developer | news | 16 | 4 | 0 | 3 | 3.0 |
 | Google Developers Blog | eng | 10 | 4 | 0 | 4 | 3.8 |
 | Netflix TechBlog | eng | 4 | 4 | 0 | 2 | 4.0 |
-| IGN | news | 211 | 3 | 0 | 3 | 3.0 |
+| IGN | news | 212 | 3 | 0 | 3 | 3.0 |
 | Inside Climate News | news | 23 | 3 | 0 | 3 | 4.0 |
-| OpenAI | lab | 17 | 3 | 0 | 3 | 3.7 |
 | Foreign Affairs | mag | 12 | 3 | 0 | 3 | 4.0 |
 | SpaceNews | news | 7 | 3 | 0 | 3 | 3.3 |
 | Kotaku | news | 105 | 2 | 0 | 2 | 3.0 |
@@ -35,7 +35,7 @@ Updated 2026-12-22 19:06 UTC. Seen: new articles in the source's feed. Written: 
 | CNBC | news | 14 | 2 | 0 | 2 | 4.0 |
 | Carbon Brief | news | 5 | 2 | 0 | 1 | 4.0 |
 | In the Pipeline | nl | 4 | 2 | 0 | 2 | 3.5 |
-| Deadline | news | 269 | 1 | 0 | 1 | 3.0 |
+| Deadline | news | 270 | 1 | 0 | 1 | 3.0 |
 | Mongabay | news | 70 | 1 | 0 | 1 | 3.0 |
 | Stereogum | mag | 64 | 1 | 0 | 1 | 3.0 |
 | Colossal | mag | 12 | 1 | 0 | 1 | 4.0 |
