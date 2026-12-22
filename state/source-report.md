@@ -1,20 +1,20 @@
 # Sources, last 7 days
 
-Updated 2026-12-22 09:00 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-22 09:59 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 104 | 25 | 0 | 27 | 3.3 |
+| Inc42 | news | 105 | 25 | 0 | 27 | 3.3 |
 | TechCrunch | news | 91 | 21 | 0 | 23 | 3.8 |
 | The Verge | news | 78 | 19 | 0 | 21 | 3.8 |
-| BleepingComputer | news | 49 | 19 | 0 | 20 | 3.9 |
-| YourStory | news | 108 | 18 | 0 | 19 | 3.4 |
+| BleepingComputer | news | 50 | 19 | 0 | 19 | 3.9 |
+| YourStory | news | 108 | 18 | 0 | 18 | 3.4 |
 | Billboard | news | 196 | 17 | 0 | 17 | 3.4 |
-| NDTV | news | 578 | 13 | 0 | 13 | 3.5 |
+| NDTV | news | 587 | 13 | 0 | 13 | 3.5 |
+| The Hollywood Reporter | news | 223 | 12 | 0 | 12 | 3.7 |
 | Ars Technica | news | 48 | 12 | 0 | 13 | 3.9 |
-| The Hollywood Reporter | news | 222 | 11 | 0 | 11 | 3.7 |
 | The Record | news | 32 | 10 | 0 | 11 | 4.0 |
-| Investing.com | news | 1064 | 7 | 0 | 8 | 3.8 |
+| Investing.com | news | 1072 | 7 | 0 | 8 | 3.8 |
 | arXiv cs.AI | preprint | 2217 | 5 | 0 | 4 | 4.0 |
 | The Better India | news | 30 | 5 | 0 | 5 | 3.6 |
 | Universe Today | news | 20 | 5 | 0 | 6 | 4.0 |
@@ -52,7 +52,7 @@ Candidates to replace, or sources whose feed failed.
 | arXiv cs.CL | preprint | 377 | 0 | 0 | 0 | – |
 | PC Gamer | news | 124 | 0 | 0 | 0 | – |
 | Nature | journal | 103 | 0 | 0 | 0 | – |
-| STAT | news | 54 | 0 | 0 | 0 | – |
+| STAT | news | 61 | 0 | 0 | 0 | – |
 | IndieWire | news | 53 | 0 | 0 | 0 | – |
 | Pinkvilla | news | 41 | 0 | 0 | 0 | – |
 | designboom | mag | 36 | 0 | 0 | 0 | – |
