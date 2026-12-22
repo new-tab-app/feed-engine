@@ -1,25 +1,25 @@
 # Sources, last 7 days
 
-Updated 2026-12-22 15:59 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-22 17:01 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 116 | 25 | 0 | 27 | 3.3 |
-| TechCrunch | news | 94 | 23 | 0 | 23 | 3.8 |
-| The Verge | news | 87 | 22 | 0 | 23 | 3.9 |
-| BleepingComputer | news | 54 | 21 | 0 | 21 | 3.9 |
+| Inc42 | news | 116 | 25 | 0 | 26 | 3.3 |
+| TechCrunch | news | 96 | 25 | 0 | 25 | 3.8 |
+| The Verge | news | 88 | 22 | 0 | 23 | 3.9 |
+| BleepingComputer | news | 55 | 21 | 0 | 20 | 3.9 |
 | YourStory | news | 114 | 19 | 0 | 19 | 3.5 |
-| Billboard | news | 201 | 17 | 0 | 17 | 3.4 |
-| NDTV | news | 620 | 13 | 0 | 13 | 3.5 |
+| Billboard | news | 207 | 17 | 0 | 17 | 3.4 |
+| The Record | news | 37 | 14 | 0 | 14 | 4.0 |
+| NDTV | news | 624 | 13 | 0 | 13 | 3.5 |
 | Ars Technica | news | 50 | 13 | 0 | 14 | 3.9 |
-| The Record | news | 36 | 13 | 0 | 14 | 4.0 |
-| The Hollywood Reporter | news | 228 | 12 | 0 | 12 | 3.7 |
-| Investing.com | news | 1127 | 8 | 0 | 9 | 3.8 |
+| The Hollywood Reporter | news | 235 | 12 | 0 | 12 | 3.7 |
+| Investing.com | news | 1134 | 8 | 0 | 9 | 3.8 |
 | The Better India | news | 35 | 6 | 0 | 6 | 3.7 |
 | Universe Today | news | 25 | 6 | 0 | 6 | 4.0 |
 | arXiv cs.AI | preprint | 2217 | 5 | 0 | 4 | 4.0 |
-| Variety | news | 286 | 4 | 0 | 4 | 3.3 |
-| MarketWatch | news | 112 | 4 | 0 | 4 | 3.3 |
+| Variety | news | 292 | 4 | 0 | 4 | 3.3 |
+| MarketWatch | news | 116 | 4 | 0 | 4 | 3.3 |
 | NASA | gov | 50 | 4 | 0 | 4 | 3.5 |
 | Game Developer | news | 16 | 4 | 0 | 4 | 3.3 |
 | Google Developers Blog | eng | 10 | 4 | 0 | 4 | 3.8 |
@@ -35,7 +35,7 @@ Updated 2026-12-22 15:59 UTC. Seen: new articles in the source's feed. Written: 
 | CNBC | news | 14 | 2 | 0 | 2 | 4.0 |
 | Carbon Brief | news | 5 | 2 | 0 | 2 | 4.0 |
 | In the Pipeline | nl | 4 | 2 | 0 | 2 | 3.5 |
-| Deadline | news | 261 | 1 | 0 | 1 | 3.0 |
+| Deadline | news | 265 | 1 | 0 | 1 | 3.0 |
 | Mongabay | news | 70 | 1 | 0 | 1 | 3.0 |
 | Stereogum | mag | 64 | 1 | 0 | 1 | 3.0 |
 | Colossal | mag | 12 | 1 | 0 | 1 | 4.0 |
@@ -52,9 +52,9 @@ Candidates to replace, or sources whose feed failed.
 | arXiv cs.CL | preprint | 377 | 0 | 0 | 0 | – |
 | PC Gamer | news | 124 | 0 | 0 | 0 | – |
 | Nature | journal | 103 | 0 | 0 | 0 | – |
-| STAT | news | 68 | 0 | 0 | 0 | – |
+| STAT | news | 69 | 0 | 0 | 0 | – |
 | IndieWire | news | 53 | 0 | 0 | 0 | – |
-| Pinkvilla | news | 44 | 0 | 0 | 0 | – |
+| Pinkvilla | news | 45 | 0 | 0 | 0 | – |
 | designboom | mag | 40 | 0 | 0 | 0 | – |
 | The Art Newspaper | news | 36 | 0 | 0 | 0 | – |
 | InfoQ | news | 32 | 0 | 0 | 0 | – |
