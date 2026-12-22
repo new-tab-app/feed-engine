@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-22 04:00 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-22 05:02 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -9,19 +9,19 @@ Updated 2026-12-22 04:00 UTC. Seen: new articles in the source's feed. Written: 
 | The Verge | news | 78 | 19 | 0 | 21 | 3.8 |
 | BleepingComputer | news | 49 | 19 | 0 | 23 | 3.9 |
 | Billboard | news | 196 | 17 | 0 | 17 | 3.4 |
-| YourStory | news | 98 | 16 | 0 | 18 | 3.4 |
-| NDTV | news | 540 | 13 | 0 | 13 | 3.5 |
-| The Hollywood Reporter | news | 221 | 11 | 0 | 11 | 3.7 |
+| YourStory | news | 99 | 16 | 0 | 18 | 3.4 |
+| NDTV | news | 544 | 13 | 0 | 13 | 3.5 |
+| The Hollywood Reporter | news | 222 | 11 | 0 | 11 | 3.7 |
 | Ars Technica | news | 47 | 11 | 0 | 12 | 3.9 |
 | The Record | news | 32 | 10 | 0 | 11 | 4.0 |
-| Investing.com | news | 1031 | 7 | 0 | 8 | 3.8 |
-| arXiv cs.AI | preprint | 2217 | 5 | 0 | 5 | 4.0 |
+| Investing.com | news | 1039 | 7 | 0 | 8 | 3.8 |
+| arXiv cs.AI | preprint | 2217 | 5 | 0 | 4 | 4.0 |
 | The Better India | news | 30 | 5 | 0 | 5 | 3.6 |
 | Universe Today | news | 20 | 5 | 0 | 6 | 4.0 |
-| Variety | news | 269 | 4 | 0 | 4 | 3.3 |
+| Variety | news | 270 | 4 | 0 | 4 | 3.3 |
 | NASA | gov | 50 | 4 | 0 | 4 | 3.5 |
 | Game Developer | news | 16 | 4 | 0 | 4 | 3.3 |
-| Google Developers Blog | eng | 10 | 4 | 0 | 5 | 3.8 |
+| Google Developers Blog | eng | 10 | 4 | 0 | 4 | 3.8 |
 | Netflix TechBlog | eng | 4 | 4 | 0 | 4 | 3.8 |
 | IGN | news | 198 | 3 | 0 | 3 | 3.0 |
 | MarketWatch | news | 97 | 3 | 0 | 3 | 3.3 |
@@ -29,13 +29,13 @@ Updated 2026-12-22 04:00 UTC. Seen: new articles in the source's feed. Written: 
 | Foreign Affairs | mag | 12 | 3 | 0 | 3 | 4.0 |
 | SpaceNews | news | 5 | 3 | 0 | 3 | 3.3 |
 | Kotaku | news | 105 | 2 | 0 | 2 | 3.0 |
-| Koimoi | news | 55 | 2 | 0 | 2 | – |
+| Koimoi | news | 56 | 2 | 0 | 2 | – |
 | Dezeen | mag | 52 | 2 | 0 | 2 | 3.0 |
 | Inside Climate News | news | 18 | 2 | 0 | 2 | 4.0 |
 | CNBC | news | 14 | 2 | 0 | 2 | 4.0 |
 | Carbon Brief | news | 5 | 2 | 0 | 2 | 4.0 |
 | In the Pipeline | nl | 4 | 2 | 0 | 2 | 3.5 |
-| Deadline | news | 249 | 1 | 0 | 1 | 3.0 |
+| Deadline | news | 250 | 1 | 0 | 1 | 3.0 |
 | Stereogum | mag | 64 | 1 | 0 | 1 | 3.0 |
 | Mongabay | news | 58 | 1 | 0 | 1 | 3.0 |
 | Colossal | mag | 10 | 1 | 0 | 1 | 4.0 |
