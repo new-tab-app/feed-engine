@@ -1,24 +1,24 @@
 # Sources, last 7 days
 
-Updated 2026-12-22 07:24 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-22 09:00 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 103 | 25 | 0 | 28 | 3.4 |
+| Inc42 | news | 104 | 25 | 0 | 27 | 3.3 |
 | TechCrunch | news | 91 | 21 | 0 | 23 | 3.8 |
 | The Verge | news | 78 | 19 | 0 | 21 | 3.8 |
-| BleepingComputer | news | 49 | 19 | 0 | 23 | 3.9 |
+| BleepingComputer | news | 49 | 19 | 0 | 20 | 3.9 |
+| YourStory | news | 108 | 18 | 0 | 19 | 3.4 |
 | Billboard | news | 196 | 17 | 0 | 17 | 3.4 |
-| YourStory | news | 102 | 17 | 0 | 18 | 3.4 |
-| NDTV | news | 564 | 13 | 0 | 13 | 3.5 |
+| NDTV | news | 578 | 13 | 0 | 13 | 3.5 |
 | Ars Technica | news | 48 | 12 | 0 | 13 | 3.9 |
 | The Hollywood Reporter | news | 222 | 11 | 0 | 11 | 3.7 |
 | The Record | news | 32 | 10 | 0 | 11 | 4.0 |
-| Investing.com | news | 1056 | 7 | 0 | 8 | 3.8 |
+| Investing.com | news | 1064 | 7 | 0 | 8 | 3.8 |
 | arXiv cs.AI | preprint | 2217 | 5 | 0 | 4 | 4.0 |
 | The Better India | news | 30 | 5 | 0 | 5 | 3.6 |
 | Universe Today | news | 20 | 5 | 0 | 6 | 4.0 |
-| Variety | news | 274 | 4 | 0 | 4 | 3.3 |
+| Variety | news | 275 | 4 | 0 | 4 | 3.3 |
 | NASA | gov | 50 | 4 | 0 | 4 | 3.5 |
 | Game Developer | news | 16 | 4 | 0 | 4 | 3.3 |
 | Google Developers Blog | eng | 10 | 4 | 0 | 4 | 3.8 |
@@ -29,7 +29,7 @@ Updated 2026-12-22 07:24 UTC. Seen: new articles in the source's feed. Written: 
 | Foreign Affairs | mag | 12 | 3 | 0 | 3 | 4.0 |
 | SpaceNews | news | 5 | 3 | 0 | 3 | 3.3 |
 | Kotaku | news | 105 | 2 | 0 | 2 | 3.0 |
-| Koimoi | news | 56 | 2 | 0 | 2 | – |
+| Koimoi | news | 59 | 2 | 0 | 2 | – |
 | Dezeen | mag | 52 | 2 | 0 | 2 | 3.0 |
 | Inside Climate News | news | 18 | 2 | 0 | 2 | 4.0 |
 | CNBC | news | 14 | 2 | 0 | 2 | 4.0 |
@@ -54,7 +54,7 @@ Candidates to replace, or sources whose feed failed.
 | Nature | journal | 103 | 0 | 0 | 0 | – |
 | STAT | news | 54 | 0 | 0 | 0 | – |
 | IndieWire | news | 53 | 0 | 0 | 0 | – |
-| Pinkvilla | news | 39 | 0 | 0 | 0 | – |
+| Pinkvilla | news | 41 | 0 | 0 | 0 | – |
 | designboom | mag | 36 | 0 | 0 | 0 | – |
 | InfoQ | news | 32 | 0 | 0 | 0 | – |
 | The Art Newspaper | news | 30 | 0 | 0 | 0 | – |
@@ -75,10 +75,10 @@ Candidates to replace, or sources whose feed failed.
 | Android Developers Blog | eng | 6 | 0 | 0 | 0 | – |
 | Schneier on Security | nl | 6 | 0 | 0 | 0 | – |
 | Spaceflight Now | news | 6 | 0 | 0 | 0 | – |
+| NASASpaceFlight | news | 6 | 0 | 0 | 0 | – |
 | Cloudflare Blog | eng | 5 | 0 | 0 | 0 | – |
 | Google DeepMind | lab | 5 | 0 | 0 | 0 | – |
 | Google Research | lab | 5 | 0 | 0 | 0 | – |
-| NASASpaceFlight | news | 5 | 0 | 0 | 0 | – |
 | Yale Environment 360 | mag | 4 | 0 | 0 | 0 | – |
 | The Pragmatic Engineer | nl | 3 | 0 | 0 | 0 | – |
 | Quanta Magazine | mag | 3 | 0 | 0 | 0 | – |
