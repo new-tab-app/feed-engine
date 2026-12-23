@@ -1,28 +1,28 @@
 # Sources, last 7 days
 
-Updated 2026-12-23 05:58 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-23 07:23 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 96 | 24 | 0 | 25 | 3.4 |
-| TechCrunch | news | 75 | 21 | 0 | 23 | 3.8 |
+| Inc42 | news | 99 | 25 | 0 | 25 | 3.4 |
+| TechCrunch | news | 75 | 21 | 0 | 22 | 3.8 |
 | The Verge | news | 66 | 19 | 0 | 22 | 3.9 |
-| BleepingComputer | news | 44 | 19 | 0 | 22 | 3.9 |
+| BleepingComputer | news | 44 | 19 | 0 | 21 | 4.0 |
 | Billboard | news | 180 | 16 | 0 | 19 | 3.4 |
-| YourStory | news | 93 | 16 | 0 | 18 | 3.5 |
+| YourStory | news | 94 | 16 | 0 | 18 | 3.5 |
 | Ars Technica | news | 50 | 14 | 0 | 15 | 4.1 |
 | The Hollywood Reporter | news | 196 | 13 | 0 | 15 | 3.6 |
-| Investing.com | news | 1031 | 12 | 0 | 11 | 3.6 |
+| Investing.com | news | 1037 | 12 | 0 | 11 | 3.6 |
 | The Record | news | 29 | 12 | 0 | 14 | 4.0 |
-| NDTV | news | 565 | 11 | 0 | 13 | 3.5 |
-| Variety | news | 236 | 6 | 0 | 6 | 3.3 |
+| NDTV | news | 570 | 11 | 0 | 12 | 3.4 |
+| Variety | news | 237 | 6 | 0 | 6 | 3.3 |
 | The Better India | news | 32 | 6 | 0 | 6 | 3.7 |
 | Universe Today | news | 21 | 6 | 0 | 6 | 4.0 |
 | arXiv cs.AI | preprint | 1938 | 5 | 0 | 5 | 4.0 |
 | NASA | gov | 40 | 5 | 0 | 6 | 3.3 |
 | Game Developer | news | 10 | 4 | 0 | 5 | 3.0 |
 | Google Developers Blog | eng | 9 | 4 | 0 | 4 | 3.8 |
-| IGN | news | 190 | 3 | 0 | 3 | 3.0 |
+| IGN | news | 191 | 3 | 0 | 3 | 3.0 |
 | Inside Climate News | news | 20 | 3 | 0 | 3 | 4.0 |
 | OpenAI | lab | 17 | 3 | 0 | 3 | 3.7 |
 | Foreign Affairs | mag | 5 | 3 | 0 | 4 | 4.0 |
@@ -34,7 +34,7 @@ Updated 2026-12-23 05:58 UTC. Seen: new articles in the source's feed. Written: 
 | Netflix TechBlog | eng | 2 | 2 | 0 | 2 | 4.0 |
 | Deadline | news | 213 | 1 | 0 | 1 | 3.0 |
 | Mongabay | news | 54 | 1 | 0 | 1 | 3.0 |
-| Koimoi | news | 52 | 1 | 0 | 2 | – |
+| Koimoi | news | 53 | 1 | 0 | 2 | – |
 | Dezeen | mag | 40 | 1 | 0 | 2 | 3.0 |
 | Pinkvilla | news | 40 | 1 | 0 | 1 | 5.0 |
 | CNBC | news | 11 | 1 | 0 | 2 | 4.0 |
