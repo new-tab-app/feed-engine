@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-23 15:11 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-23 15:58 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -26,7 +26,7 @@ Updated 2026-12-23 15:11 UTC. Seen: new articles in the source's feed. Written: 
 | Inside Climate News | news | 21 | 3 | 0 | 3 | 4.0 |
 | OpenAI | lab | 17 | 3 | 0 | 3 | 3.7 |
 | Foreign Affairs | mag | 5 | 3 | 0 | 3 | 4.0 |
-| MarketWatch | news | 109 | 2 | 0 | 4 | 3.3 |
+| MarketWatch | news | 109 | 2 | 0 | 2 | 3.0 |
 | Kotaku | news | 84 | 2 | 0 | 2 | 3.0 |
 | Mongabay | news | 65 | 2 | 0 | 2 | 3.5 |
 | Stereogum | mag | 47 | 2 | 0 | 2 | 3.0 |
