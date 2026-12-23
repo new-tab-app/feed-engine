@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-23 09:00 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-23 10:00 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -12,9 +12,9 @@ Updated 2026-12-23 09:00 UTC. Seen: new articles in the source's feed. Written: 
 | YourStory | news | 97 | 16 | 0 | 16 | 3.6 |
 | Ars Technica | news | 50 | 14 | 0 | 15 | 4.1 |
 | The Hollywood Reporter | news | 198 | 13 | 0 | 14 | 3.6 |
-| Investing.com | news | 1047 | 12 | 0 | 11 | 3.6 |
+| Investing.com | news | 1054 | 12 | 0 | 11 | 3.6 |
 | The Record | news | 29 | 12 | 0 | 14 | 4.0 |
-| NDTV | news | 584 | 11 | 0 | 12 | 3.4 |
+| NDTV | news | 590 | 11 | 0 | 12 | 3.4 |
 | The Better India | news | 37 | 8 | 0 | 8 | 3.8 |
 | Universe Today | news | 25 | 7 | 0 | 7 | 4.1 |
 | Variety | news | 237 | 6 | 0 | 6 | 3.3 |
@@ -34,7 +34,7 @@ Updated 2026-12-23 09:00 UTC. Seen: new articles in the source's feed. Written: 
 | In the Pipeline | nl | 4 | 2 | 0 | 2 | 3.5 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 2 | 4.0 |
 | Deadline | news | 213 | 1 | 0 | 1 | 3.0 |
-| Koimoi | news | 53 | 1 | 0 | 2 | – |
+| Koimoi | news | 54 | 1 | 0 | 2 | – |
 | Pinkvilla | news | 42 | 1 | 0 | 1 | 5.0 |
 | Dezeen | mag | 40 | 1 | 0 | 2 | 3.0 |
 | Colossal | mag | 13 | 1 | 0 | 1 | 4.0 |
@@ -52,7 +52,7 @@ Candidates to replace, or sources whose feed failed.
 | arXiv cs.LG | preprint | 1446 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 339 | 0 | 0 | 0 | – |
 | PC Gamer | news | 97 | 0 | 0 | 0 | – |
-| STAT | news | 59 | 0 | 0 | 0 | – |
+| STAT | news | 64 | 0 | 0 | 0 | – |
 | IndieWire | news | 43 | 0 | 0 | 0 | – |
 | The Art Newspaper | news | 37 | 0 | 0 | 0 | – |
 | Nature | journal | 36 | 0 | 0 | 0 | – |
