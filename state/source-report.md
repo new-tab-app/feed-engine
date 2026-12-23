@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-23 01:21 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-23 02:59 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -8,21 +8,21 @@ Updated 2026-12-23 01:21 UTC. Seen: new articles in the source's feed. Written: 
 | TechCrunch | news | 75 | 21 | 0 | 24 | 3.8 |
 | The Verge | news | 66 | 19 | 0 | 22 | 3.9 |
 | BleepingComputer | news | 44 | 19 | 0 | 22 | 3.9 |
-| Billboard | news | 174 | 15 | 0 | 19 | 3.4 |
-| YourStory | news | 90 | 15 | 0 | 19 | 3.5 |
+| Billboard | news | 178 | 16 | 0 | 19 | 3.4 |
+| YourStory | news | 91 | 15 | 0 | 19 | 3.5 |
 | Ars Technica | news | 50 | 14 | 0 | 15 | 4.1 |
-| The Hollywood Reporter | news | 190 | 12 | 0 | 15 | 3.6 |
+| The Hollywood Reporter | news | 193 | 12 | 0 | 14 | 3.6 |
 | The Record | news | 29 | 12 | 0 | 14 | 4.0 |
-| NDTV | news | 552 | 11 | 0 | 13 | 3.5 |
-| Investing.com | news | 999 | 10 | 0 | 9 | 3.8 |
+| NDTV | news | 555 | 11 | 0 | 13 | 3.5 |
+| Investing.com | news | 1009 | 10 | 0 | 9 | 3.8 |
 | The Better India | news | 32 | 6 | 0 | 6 | 3.7 |
 | Universe Today | news | 21 | 6 | 0 | 6 | 4.0 |
 | arXiv cs.AI | preprint | 1938 | 5 | 0 | 5 | 4.0 |
-| Variety | news | 228 | 5 | 0 | 5 | 3.2 |
+| Variety | news | 233 | 5 | 0 | 5 | 3.2 |
 | NASA | gov | 40 | 5 | 0 | 6 | 3.3 |
 | Game Developer | news | 10 | 4 | 0 | 5 | 3.0 |
 | Google Developers Blog | eng | 9 | 4 | 0 | 4 | 3.8 |
-| IGN | news | 187 | 3 | 0 | 3 | 3.0 |
+| IGN | news | 189 | 3 | 0 | 3 | 3.0 |
 | Inside Climate News | news | 20 | 3 | 0 | 3 | 4.0 |
 | OpenAI | lab | 17 | 3 | 0 | 3 | 3.7 |
 | Foreign Affairs | mag | 5 | 3 | 0 | 4 | 4.0 |
@@ -32,7 +32,7 @@ Updated 2026-12-23 01:21 UTC. Seen: new articles in the source's feed. Written: 
 | SpaceNews | news | 5 | 2 | 0 | 3 | 3.3 |
 | In the Pipeline | nl | 4 | 2 | 0 | 2 | 3.5 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 2 | 4.0 |
-| Deadline | news | 208 | 1 | 0 | 1 | 3.0 |
+| Deadline | news | 211 | 1 | 0 | 1 | 3.0 |
 | Mongabay | news | 54 | 1 | 0 | 1 | 3.0 |
 | Koimoi | news | 52 | 1 | 0 | 2 | – |
 | Dezeen | mag | 40 | 1 | 0 | 2 | 3.0 |
