@@ -1,16 +1,16 @@
 # Sources, last 7 days
 
-Updated 2026-12-23 19:05 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-23 19:54 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 107 | 25 | 0 | 25 | 3.4 |
 | The Verge | news | 79 | 22 | 0 | 22 | 3.9 |
-| TechCrunch | news | 79 | 22 | 0 | 23 | 3.8 |
+| TechCrunch | news | 79 | 22 | 0 | 22 | 3.8 |
 | BleepingComputer | news | 51 | 22 | 0 | 22 | 4.0 |
 | YourStory | news | 108 | 18 | 0 | 18 | 3.5 |
-| Ars Technica | news | 61 | 18 | 0 | 19 | 4.1 |
-| Billboard | news | 192 | 16 | 0 | 19 | 3.4 |
+| Ars Technica | news | 61 | 18 | 0 | 18 | 4.1 |
+| Billboard | news | 192 | 16 | 0 | 18 | 3.4 |
 | NDTV | news | 637 | 13 | 0 | 13 | 3.4 |
 | The Hollywood Reporter | news | 214 | 13 | 0 | 13 | 3.6 |
 | Investing.com | news | 1115 | 12 | 0 | 11 | 3.6 |
@@ -18,73 +18,73 @@ Updated 2026-12-23 19:05 UTC. Seen: new articles in the source's feed. Written: 
 | The Better India | news | 37 | 8 | 0 | 8 | 3.8 |
 | Universe Today | news | 25 | 7 | 0 | 7 | 4.1 |
 | Variety | news | 256 | 6 | 0 | 6 | 3.3 |
-| arXiv cs.AI | preprint | 1938 | 5 | 0 | 5 | 4.0 |
-| NASA | gov | 40 | 5 | 0 | 6 | 3.3 |
+| Google Developers Blog | eng | 12 | 6 | 0 | 6 | 3.5 |
+| arXiv cs.AI | preprint | 2379 | 5 | 0 | 5 | 4.0 |
+| NASA | gov | 44 | 5 | 0 | 6 | 3.3 |
 | Game Developer | news | 10 | 4 | 0 | 5 | 3.0 |
-| Google Developers Blog | eng | 9 | 4 | 0 | 4 | 3.8 |
 | IGN | news | 208 | 3 | 0 | 3 | 3.0 |
 | Inside Climate News | news | 21 | 3 | 0 | 3 | 4.0 |
 | OpenAI | lab | 18 | 3 | 0 | 3 | 3.7 |
-| Foreign Affairs | mag | 5 | 3 | 0 | 3 | 4.0 |
+| Foreign Affairs | mag | 7 | 3 | 0 | 3 | 4.0 |
 | MarketWatch | news | 118 | 2 | 0 | 2 | 3.0 |
-| Kotaku | news | 84 | 2 | 0 | 2 | 3.0 |
+| Kotaku | news | 94 | 2 | 0 | 2 | 3.0 |
 | Mongabay | news | 65 | 2 | 0 | 2 | 3.5 |
-| Stereogum | mag | 47 | 2 | 0 | 2 | 3.0 |
+| Stereogum | mag | 50 | 2 | 0 | 2 | 3.0 |
+| Dezeen | mag | 46 | 2 | 0 | 2 | 3.0 |
 | SpaceNews | news | 5 | 2 | 0 | 2 | 3.5 |
 | In the Pipeline | nl | 4 | 2 | 0 | 2 | 3.5 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 2 | 4.0 |
 | Deadline | news | 231 | 1 | 0 | 1 | 3.0 |
+| PC Gamer | news | 108 | 1 | 0 | 1 | 4.0 |
 | Koimoi | news | 58 | 1 | 0 | 1 | – |
+| IndieWire | news | 51 | 1 | 0 | 1 | 3.0 |
 | Pinkvilla | news | 48 | 1 | 0 | 1 | 5.0 |
-| Dezeen | mag | 40 | 1 | 0 | 1 | 3.0 |
+| Canary Media | news | 17 | 1 | 0 | 1 | 3.0 |
 | Colossal | mag | 13 | 1 | 0 | 0 | – |
 | CNBC | news | 11 | 1 | 0 | 1 | 4.0 |
-| IEEE Spectrum | mag | 7 | 1 | 0 | 1 | 4.0 |
+| IEEE Spectrum | mag | 9 | 1 | 0 | 1 | 4.0 |
+| Kubernetes Blog | eng | 4 | 1 | 0 | 1 | 3.0 |
 | Carbon Brief | news | 4 | 1 | 0 | 1 | 4.0 |
-| Kubernetes Blog | eng | 3 | 1 | 0 | 1 | 3.0 |
 
-## Nothing written (86)
+## Nothing written (83)
 
 Candidates to replace, or sources whose feed failed.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| arXiv cs.LG | preprint | 1446 | 0 | 0 | 0 | – |
-| arXiv cs.CL | preprint | 339 | 0 | 0 | 0 | – |
-| PC Gamer | news | 97 | 0 | 0 | 0 | – |
+| arXiv cs.LG | preprint | 1727 | 0 | 0 | 0 | – |
+| arXiv cs.CL | preprint | 402 | 0 | 0 | 0 | – |
+| Nature | journal | 72 | 0 | 0 | 0 | – |
 | STAT | news | 69 | 0 | 0 | 0 | – |
-| IndieWire | news | 43 | 0 | 0 | 0 | – |
 | The Art Newspaper | news | 37 | 0 | 0 | 0 | – |
-| Nature | journal | 36 | 0 | 0 | 0 | – |
 | designboom | mag | 36 | 0 | 0 | 0 | – |
+| InfoQ | news | 32 | 0 | 0 | 0 | – |
 | Artnet News | news | 30 | 0 | 0 | 0 | – |
-| InfoQ | news | 27 | 0 | 0 | 0 | – |
+| LWN.net | news | 28 | 0 | 0 | 0 | – |
 | Sifted | news | 27 | 0 | 0 | 0 | – |
-| LWN.net | news | 23 | 0 | 0 | 0 | – |
-| Simon Willison | nl | 20 | 0 | 0 | 0 | – |
+| Simon Willison | nl | 26 | 0 | 0 | 0 | – |
+| MIT Technology Review | mag | 18 | 0 | 0 | 0 | – |
 | NPR Music | news | 16 | 0 | 0 | 0 | – |
-| Canary Media | news | 14 | 0 | 0 | 0 | – |
-| MIT Technology Review | mag | 13 | 0 | 0 | 0 | – |
-| Science News | news | 9 | 0 | 0 | 0 | – |
-| EFF | nl | 9 | 0 | 0 | 0 | – |
+| EFF | nl | 11 | 0 | 0 | 0 | – |
+| Science News | news | 10 | 0 | 0 | 0 | – |
 | Hugging Face | lab | 8 | 0 | 0 | 0 | – |
+| ServeTheHome | news | 7 | 0 | 0 | 0 | – |
 | NASASpaceFlight | news | 7 | 0 | 0 | 0 | – |
 | NVIDIA Technical Blog | lab | 6 | 0 | 0 | 0 | – |
-| ServeTheHome | news | 6 | 0 | 0 | 0 | – |
 | Spaceflight Now | news | 6 | 0 | 0 | 0 | – |
 | Yale Environment 360 | mag | 6 | 0 | 0 | 0 | – |
 | Creative Boom | mag | 6 | 0 | 0 | 0 | – |
 | Cloudflare Blog | eng | 5 | 0 | 0 | 0 | – |
 | GitHub Blog | eng | 5 | 0 | 0 | 0 | – |
-| Google Research | lab | 4 | 0 | 0 | 0 | – |
-| Schneier on Security | nl | 4 | 0 | 0 | 0 | – |
+| Google Research | lab | 5 | 0 | 0 | 0 | – |
+| Schneier on Security | nl | 5 | 0 | 0 | 0 | – |
+| The Pragmatic Engineer | nl | 3 | 0 | 0 | 0 | – |
+| Rest of World | news | 3 | 0 | 0 | 0 | – |
+| Quanta Magazine | mag | 3 | 0 | 0 | 0 | – |
+| Knowable Magazine | mag | 3 | 0 | 0 | 0 | – |
 | Meta Engineering | eng | 2 | 0 | 0 | 0 | – |
 | Android Developers Blog | eng | 2 | 0 | 0 | 0 | – |
 | Rust Blog | eng | 2 | 0 | 0 | 0 | – |
-| The Pragmatic Engineer | nl | 2 | 0 | 0 | 0 | – |
-| Rest of World | news | 2 | 0 | 0 | 0 | – |
-| Quanta Magazine | mag | 2 | 0 | 0 | 0 | – |
-| Knowable Magazine | mag | 2 | 0 | 0 | 0 | – |
 | Smashing Magazine | mag | 2 | 0 | 0 | 0 | – |
 | Stripe Blog | eng | 1 | 0 | 0 | 0 | – |
 | Figma Blog | eng | 1 | 0 | 0 | 0 | – |
