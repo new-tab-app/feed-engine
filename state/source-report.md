@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-23 04:02 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-23 05:03 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -9,12 +9,12 @@ Updated 2026-12-23 04:02 UTC. Seen: new articles in the source's feed. Written: 
 | The Verge | news | 66 | 19 | 0 | 22 | 3.9 |
 | BleepingComputer | news | 44 | 19 | 0 | 22 | 3.9 |
 | Billboard | news | 179 | 16 | 0 | 19 | 3.4 |
-| YourStory | news | 91 | 15 | 0 | 18 | 3.4 |
+| YourStory | news | 92 | 16 | 0 | 19 | 3.5 |
 | Ars Technica | news | 50 | 14 | 0 | 15 | 4.1 |
-| The Hollywood Reporter | news | 195 | 13 | 0 | 15 | 3.6 |
+| The Hollywood Reporter | news | 196 | 13 | 0 | 15 | 3.6 |
 | The Record | news | 29 | 12 | 0 | 14 | 4.0 |
-| Investing.com | news | 1015 | 11 | 0 | 10 | 3.7 |
-| NDTV | news | 560 | 11 | 0 | 13 | 3.5 |
+| Investing.com | news | 1021 | 11 | 0 | 10 | 3.7 |
+| NDTV | news | 563 | 11 | 0 | 13 | 3.5 |
 | The Better India | news | 32 | 6 | 0 | 6 | 3.7 |
 | Universe Today | news | 21 | 6 | 0 | 6 | 4.0 |
 | arXiv cs.AI | preprint | 1938 | 5 | 0 | 5 | 4.0 |
@@ -32,7 +32,7 @@ Updated 2026-12-23 04:02 UTC. Seen: new articles in the source's feed. Written: 
 | SpaceNews | news | 5 | 2 | 0 | 3 | 3.3 |
 | In the Pipeline | nl | 4 | 2 | 0 | 2 | 3.5 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 2 | 4.0 |
-| Deadline | news | 211 | 1 | 0 | 1 | 3.0 |
+| Deadline | news | 212 | 1 | 0 | 1 | 3.0 |
 | Mongabay | news | 54 | 1 | 0 | 1 | 3.0 |
 | Koimoi | news | 52 | 1 | 0 | 2 | – |
 | Dezeen | mag | 40 | 1 | 0 | 2 | 3.0 |
@@ -68,10 +68,10 @@ Candidates to replace, or sources whose feed failed.
 | Science News | news | 9 | 0 | 0 | 0 | – |
 | EFF | nl | 9 | 0 | 0 | 0 | – |
 | Hugging Face | lab | 8 | 0 | 0 | 0 | – |
+| NASASpaceFlight | news | 7 | 0 | 0 | 0 | – |
 | NVIDIA Technical Blog | lab | 6 | 0 | 0 | 0 | – |
 | ServeTheHome | news | 6 | 0 | 0 | 0 | – |
 | Spaceflight Now | news | 6 | 0 | 0 | 0 | – |
-| NASASpaceFlight | news | 6 | 0 | 0 | 0 | – |
 | Creative Boom | mag | 6 | 0 | 0 | 0 | – |
 | Cloudflare Blog | eng | 5 | 0 | 0 | 0 | – |
 | GitHub Blog | eng | 5 | 0 | 0 | 0 | – |
