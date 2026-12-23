@@ -1,23 +1,23 @@
 # Sources, last 7 days
 
-Updated 2026-12-23 21:51 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-23 22:51 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 108 | 25 | 0 | 25 | 3.4 |
+| TechCrunch | news | 81 | 24 | 0 | 24 | 3.8 |
 | The Verge | news | 81 | 23 | 0 | 23 | 3.9 |
-| TechCrunch | news | 80 | 23 | 0 | 23 | 3.8 |
 | BleepingComputer | news | 53 | 22 | 0 | 22 | 4.0 |
+| Billboard | news | 206 | 18 | 0 | 18 | 3.3 |
 | YourStory | news | 108 | 18 | 0 | 18 | 3.5 |
 | Ars Technica | news | 62 | 18 | 0 | 18 | 4.1 |
-| Billboard | news | 204 | 17 | 0 | 17 | 3.4 |
 | NDTV | news | 647 | 13 | 0 | 13 | 3.4 |
-| The Hollywood Reporter | news | 221 | 13 | 0 | 13 | 3.6 |
+| The Hollywood Reporter | news | 224 | 13 | 0 | 13 | 3.6 |
 | The Record | news | 34 | 13 | 0 | 13 | 4.0 |
-| Investing.com | news | 1133 | 12 | 0 | 11 | 3.6 |
+| Investing.com | news | 1140 | 12 | 0 | 11 | 3.6 |
 | The Better India | news | 37 | 8 | 0 | 8 | 3.8 |
 | Universe Today | news | 25 | 7 | 0 | 6 | 4.2 |
-| Variety | news | 265 | 6 | 0 | 6 | 3.3 |
+| Variety | news | 267 | 6 | 0 | 6 | 3.3 |
 | Google Developers Blog | eng | 12 | 6 | 0 | 6 | 3.5 |
 | arXiv cs.AI | preprint | 2379 | 5 | 0 | 5 | 4.0 |
 | NASA | gov | 44 | 5 | 0 | 5 | 3.4 |
@@ -36,7 +36,7 @@ Updated 2026-12-23 21:51 UTC. Seen: new articles in the source's feed. Written: 
 | Netflix TechBlog | eng | 2 | 2 | 0 | 2 | 4.0 |
 | Deadline | news | 237 | 1 | 0 | 1 | 3.0 |
 | PC Gamer | news | 108 | 1 | 0 | 1 | 4.0 |
-| Koimoi | news | 59 | 1 | 0 | 1 | – |
+| Koimoi | news | 60 | 1 | 0 | 1 | – |
 | IndieWire | news | 51 | 1 | 0 | 1 | 3.0 |
 | Pinkvilla | news | 48 | 1 | 0 | 1 | 5.0 |
 | Canary Media | news | 17 | 1 | 0 | 1 | 3.0 |
