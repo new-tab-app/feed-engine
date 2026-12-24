@@ -1,32 +1,32 @@
 # Sources, last 7 days
 
-Updated 2026-12-24 01:19 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-24 03:00 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 85 | 22 | 0 | 25 | 3.4 |
-| TechCrunch | news | 53 | 20 | 0 | 22 | 3.9 |
+| TechCrunch | news | 53 | 20 | 0 | 21 | 3.9 |
 | The Verge | news | 64 | 19 | 0 | 23 | 3.9 |
-| BleepingComputer | news | 41 | 18 | 0 | 22 | 4.0 |
+| BleepingComputer | news | 41 | 18 | 0 | 21 | 3.9 |
 | Billboard | news | 167 | 15 | 0 | 18 | 3.3 |
 | YourStory | news | 90 | 15 | 0 | 18 | 3.5 |
-| The Hollywood Reporter | news | 181 | 14 | 0 | 14 | 3.6 |
+| The Hollywood Reporter | news | 182 | 14 | 0 | 14 | 3.6 |
 | Ars Technica | news | 52 | 14 | 0 | 18 | 4.1 |
-| Investing.com | news | 973 | 10 | 0 | 11 | 3.6 |
-| NDTV | news | 553 | 10 | 0 | 12 | 3.4 |
+| Investing.com | news | 982 | 11 | 0 | 12 | 3.6 |
+| NDTV | news | 557 | 10 | 0 | 11 | 3.4 |
 | The Record | news | 25 | 10 | 0 | 13 | 4.0 |
 | The Better India | news | 32 | 7 | 0 | 8 | 3.8 |
 | Universe Today | news | 21 | 6 | 0 | 6 | 4.2 |
-| Variety | news | 206 | 5 | 0 | 5 | 3.4 |
+| Variety | news | 207 | 5 | 0 | 5 | 3.4 |
 | arXiv cs.AI | preprint | 2063 | 4 | 0 | 5 | 4.0 |
+| IGN | news | 192 | 4 | 0 | 4 | 3.0 |
 | NASA | gov | 39 | 4 | 0 | 5 | 3.4 |
+| OpenAI | lab | 17 | 4 | 0 | 4 | 4.0 |
 | Google Developers Blog | eng | 10 | 4 | 0 | 6 | 3.5 |
-| IGN | news | 191 | 3 | 0 | 3 | 3.0 |
 | Inside Climate News | news | 20 | 3 | 0 | 3 | 4.0 |
-| OpenAI | lab | 16 | 3 | 0 | 3 | 3.7 |
 | Game Developer | news | 8 | 3 | 0 | 4 | 3.0 |
 | Foreign Affairs | mag | 6 | 3 | 0 | 3 | 4.0 |
-| MarketWatch | news | 102 | 2 | 0 | 2 | 3.0 |
+| MarketWatch | news | 103 | 2 | 0 | 2 | 3.0 |
 | Kotaku | news | 80 | 2 | 0 | 2 | 3.0 |
 | Mongabay | news | 53 | 2 | 0 | 2 | 3.5 |
 | Stereogum | mag | 47 | 2 | 0 | 2 | 3.0 |
