@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-24 05:05 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-24 05:59 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -8,16 +8,16 @@ Updated 2026-12-24 05:05 UTC. Seen: new articles in the source's feed. Written: 
 | TechCrunch | news | 53 | 20 | 0 | 21 | 3.9 |
 | The Verge | news | 64 | 19 | 0 | 23 | 3.9 |
 | BleepingComputer | news | 41 | 18 | 0 | 21 | 3.9 |
+| YourStory | news | 94 | 16 | 0 | 18 | 3.6 |
 | Billboard | news | 167 | 15 | 0 | 18 | 3.3 |
-| YourStory | news | 93 | 15 | 0 | 18 | 3.5 |
 | The Hollywood Reporter | news | 183 | 14 | 0 | 14 | 3.6 |
 | Ars Technica | news | 52 | 14 | 0 | 18 | 4.1 |
-| Investing.com | news | 993 | 11 | 0 | 12 | 3.6 |
-| NDTV | news | 566 | 10 | 0 | 10 | 3.5 |
+| Investing.com | news | 998 | 11 | 0 | 12 | 3.6 |
+| NDTV | news | 570 | 10 | 0 | 10 | 3.5 |
 | The Record | news | 25 | 10 | 0 | 13 | 4.0 |
 | The Better India | news | 35 | 8 | 0 | 8 | 3.8 |
 | Universe Today | news | 25 | 8 | 0 | 8 | 4.1 |
-| Variety | news | 208 | 5 | 0 | 5 | 3.4 |
+| Variety | news | 209 | 5 | 0 | 5 | 3.4 |
 | arXiv cs.AI | preprint | 2063 | 4 | 0 | 4 | 4.0 |
 | IGN | news | 192 | 4 | 0 | 4 | 3.0 |
 | Mongabay | news | 60 | 4 | 0 | 4 | 3.5 |
@@ -42,7 +42,7 @@ Updated 2026-12-24 05:05 UTC. Seen: new articles in the source's feed. Written: 
 | CNBC | news | 7 | 1 | 0 | 1 | 4.0 |
 | Kubernetes Blog | eng | 4 | 1 | 0 | 1 | 3.0 |
 | Deadline | news | 183 | 0 | 0 | 1 | 3.0 |
-| Koimoi | news | 52 | 0 | 0 | 1 | – |
+| Koimoi | news | 53 | 0 | 0 | 1 | – |
 | SpaceNews | news | 2 | 0 | 0 | 2 | 3.5 |
 | Carbon Brief | news | 2 | 0 | 0 | 1 | 4.0 |
 
