@@ -1,11 +1,11 @@
 # Sources, last 7 days
 
-Updated 2026-12-24 14:13 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-24 15:00 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 96 | 26 | 0 | 27 | 3.4 |
-| The Verge | news | 70 | 22 | 0 | 25 | 3.9 |
+| The Verge | news | 70 | 22 | 0 | 24 | 3.9 |
 | TechCrunch | news | 54 | 21 | 0 | 22 | 3.9 |
 | BleepingComputer | news | 45 | 21 | 0 | 22 | 3.9 |
 | YourStory | news | 104 | 19 | 0 | 19 | 3.4 |
@@ -14,7 +14,7 @@ Updated 2026-12-24 14:13 UTC. Seen: new articles in the source's feed. Written: 
 | Ars Technica | news | 54 | 15 | 0 | 17 | 4.1 |
 | Investing.com | news | 1039 | 11 | 0 | 11 | 3.5 |
 | NDTV | news | 606 | 10 | 0 | 10 | 3.5 |
-| The Record | news | 26 | 10 | 0 | 12 | 4.0 |
+| The Record | news | 26 | 10 | 0 | 11 | 4.0 |
 | The Better India | news | 35 | 8 | 0 | 8 | 3.8 |
 | Universe Today | news | 25 | 8 | 0 | 8 | 4.1 |
 | Variety | news | 210 | 5 | 0 | 5 | 3.4 |
