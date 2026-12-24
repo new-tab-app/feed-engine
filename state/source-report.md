@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-24 20:53 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-24 21:50 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -9,10 +9,10 @@ Updated 2026-12-24 20:53 UTC. Seen: new articles in the source's feed. Written: 
 | The Verge | news | 72 | 23 | 0 | 24 | 3.9 |
 | BleepingComputer | news | 46 | 21 | 0 | 21 | 3.9 |
 | YourStory | news | 108 | 19 | 0 | 19 | 3.4 |
-| Billboard | news | 178 | 18 | 0 | 19 | 3.3 |
-| The Hollywood Reporter | news | 191 | 15 | 0 | 15 | 3.7 |
+| Billboard | news | 178 | 18 | 0 | 18 | 3.3 |
+| The Hollywood Reporter | news | 192 | 15 | 0 | 15 | 3.7 |
 | Ars Technica | news | 56 | 15 | 0 | 15 | 4.2 |
-| Investing.com | news | 1079 | 11 | 0 | 11 | 3.5 |
+| Investing.com | news | 1082 | 11 | 0 | 11 | 3.5 |
 | NDTV | news | 637 | 10 | 0 | 10 | 3.5 |
 | The Record | news | 27 | 10 | 0 | 10 | 4.0 |
 | The Better India | news | 35 | 8 | 0 | 8 | 3.8 |
@@ -34,7 +34,7 @@ Updated 2026-12-24 20:53 UTC. Seen: new articles in the source's feed. Written: 
 | CNBC | news | 8 | 2 | 0 | 2 | 3.5 |
 | In the Pipeline | nl | 3 | 2 | 0 | 2 | 3.5 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 2 | 4.0 |
-| Deadline | news | 194 | 1 | 0 | 1 | 3.0 |
+| Deadline | news | 196 | 1 | 0 | 1 | 3.0 |
 | PC Gamer | news | 93 | 1 | 0 | 1 | 4.0 |
 | IndieWire | news | 46 | 1 | 0 | 1 | 3.0 |
 | Pinkvilla | news | 46 | 1 | 0 | 1 | 5.0 |
