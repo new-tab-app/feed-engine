@@ -1,24 +1,24 @@
 # Sources, last 7 days
 
-Updated 2026-12-24 19:53 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-24 20:53 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 103 | 26 | 0 | 27 | 3.4 |
+| Inc42 | news | 103 | 26 | 0 | 26 | 3.4 |
 | TechCrunch | news | 58 | 24 | 0 | 23 | 3.8 |
 | The Verge | news | 72 | 23 | 0 | 24 | 3.9 |
-| BleepingComputer | news | 45 | 21 | 0 | 21 | 3.9 |
+| BleepingComputer | news | 46 | 21 | 0 | 21 | 3.9 |
 | YourStory | news | 108 | 19 | 0 | 19 | 3.4 |
-| Billboard | news | 177 | 17 | 0 | 18 | 3.3 |
+| Billboard | news | 178 | 18 | 0 | 19 | 3.3 |
 | The Hollywood Reporter | news | 191 | 15 | 0 | 15 | 3.7 |
 | Ars Technica | news | 56 | 15 | 0 | 15 | 4.2 |
-| Investing.com | news | 1078 | 11 | 0 | 11 | 3.5 |
-| NDTV | news | 636 | 10 | 0 | 10 | 3.5 |
+| Investing.com | news | 1079 | 11 | 0 | 11 | 3.5 |
+| NDTV | news | 637 | 10 | 0 | 10 | 3.5 |
 | The Record | news | 27 | 10 | 0 | 10 | 4.0 |
 | The Better India | news | 35 | 8 | 0 | 8 | 3.8 |
-| Universe Today | news | 25 | 8 | 0 | 8 | 4.1 |
+| Universe Today | news | 25 | 8 | 0 | 7 | 4.1 |
 | arXiv cs.AI | preprint | 2468 | 6 | 0 | 6 | 4.0 |
-| Variety | news | 216 | 5 | 0 | 5 | 3.4 |
+| Variety | news | 217 | 5 | 0 | 5 | 3.4 |
 | IGN | news | 199 | 5 | 0 | 5 | 3.2 |
 | NASA | gov | 42 | 5 | 0 | 5 | 3.4 |
 | Google Developers Blog | eng | 12 | 5 | 0 | 5 | 3.4 |
@@ -34,7 +34,7 @@ Updated 2026-12-24 19:53 UTC. Seen: new articles in the source's feed. Written: 
 | CNBC | news | 8 | 2 | 0 | 2 | 3.5 |
 | In the Pipeline | nl | 3 | 2 | 0 | 2 | 3.5 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 2 | 4.0 |
-| Deadline | news | 192 | 1 | 0 | 1 | 3.0 |
+| Deadline | news | 194 | 1 | 0 | 1 | 3.0 |
 | PC Gamer | news | 93 | 1 | 0 | 1 | 4.0 |
 | IndieWire | news | 46 | 1 | 0 | 1 | 3.0 |
 | Pinkvilla | news | 46 | 1 | 0 | 1 | 5.0 |
