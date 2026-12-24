@@ -1,23 +1,23 @@
 # Sources, last 7 days
 
-Updated 2026-12-24 03:00 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-24 04:02 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 85 | 22 | 0 | 25 | 3.4 |
+| Inc42 | news | 86 | 22 | 0 | 25 | 3.4 |
 | TechCrunch | news | 53 | 20 | 0 | 21 | 3.9 |
 | The Verge | news | 64 | 19 | 0 | 23 | 3.9 |
 | BleepingComputer | news | 41 | 18 | 0 | 21 | 3.9 |
 | Billboard | news | 167 | 15 | 0 | 18 | 3.3 |
-| YourStory | news | 90 | 15 | 0 | 18 | 3.5 |
+| YourStory | news | 92 | 15 | 0 | 18 | 3.5 |
 | The Hollywood Reporter | news | 182 | 14 | 0 | 14 | 3.6 |
 | Ars Technica | news | 52 | 14 | 0 | 18 | 4.1 |
-| Investing.com | news | 982 | 11 | 0 | 12 | 3.6 |
-| NDTV | news | 557 | 10 | 0 | 11 | 3.4 |
+| Investing.com | news | 990 | 11 | 0 | 12 | 3.6 |
+| NDTV | news | 560 | 10 | 0 | 10 | 3.5 |
 | The Record | news | 25 | 10 | 0 | 13 | 4.0 |
-| The Better India | news | 32 | 7 | 0 | 8 | 3.8 |
+| The Better India | news | 32 | 7 | 0 | 7 | 3.9 |
 | Universe Today | news | 21 | 6 | 0 | 6 | 4.2 |
-| Variety | news | 207 | 5 | 0 | 5 | 3.4 |
+| Variety | news | 208 | 5 | 0 | 5 | 3.4 |
 | arXiv cs.AI | preprint | 2063 | 4 | 0 | 5 | 4.0 |
 | IGN | news | 192 | 4 | 0 | 4 | 3.0 |
 | NASA | gov | 39 | 4 | 0 | 5 | 3.4 |
@@ -40,8 +40,8 @@ Updated 2026-12-24 03:00 UTC. Seen: new articles in the source's feed. Written: 
 | IEEE Spectrum | mag | 9 | 1 | 0 | 1 | 4.0 |
 | CNBC | news | 7 | 1 | 0 | 1 | 4.0 |
 | Kubernetes Blog | eng | 4 | 1 | 0 | 1 | 3.0 |
-| Deadline | news | 181 | 0 | 0 | 1 | 3.0 |
-| Koimoi | news | 51 | 0 | 0 | 1 | – |
+| Deadline | news | 183 | 0 | 0 | 1 | 3.0 |
+| Koimoi | news | 52 | 0 | 0 | 1 | – |
 | SpaceNews | news | 2 | 0 | 0 | 2 | 3.5 |
 | Carbon Brief | news | 2 | 0 | 0 | 1 | 4.0 |
 
