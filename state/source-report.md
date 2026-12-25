@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-25 18:58 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-25 19:51 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -9,10 +9,10 @@ Updated 2026-12-25 18:58 UTC. Seen: new articles in the source's feed. Written: 
 | YourStory | news | 97 | 20 | 0 | 20 | 3.4 |
 | The Verge | news | 60 | 20 | 0 | 20 | 3.9 |
 | BleepingComputer | news | 38 | 18 | 0 | 19 | 3.9 |
-| Billboard | news | 141 | 15 | 0 | 17 | 3.4 |
+| Billboard | news | 141 | 15 | 0 | 16 | 3.3 |
 | The Hollywood Reporter | news | 149 | 13 | 0 | 13 | 3.7 |
-| Investing.com | news | 921 | 12 | 0 | 11 | 3.5 |
-| NDTV | news | 616 | 12 | 0 | 12 | 3.4 |
+| Investing.com | news | 922 | 12 | 0 | 11 | 3.5 |
+| NDTV | news | 620 | 12 | 0 | 12 | 3.4 |
 | Ars Technica | news | 42 | 12 | 0 | 13 | 4.2 |
 | The Better India | news | 36 | 9 | 0 | 8 | 3.8 |
 | The Record | news | 20 | 8 | 0 | 8 | 4.0 |
@@ -51,7 +51,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1628 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 434 | 0 | 0 | 0 | – |
-| Koimoi | news | 66 | 0 | 0 | 0 | – |
+| Koimoi | news | 67 | 0 | 0 | 0 | – |
 | Nature | journal | 52 | 0 | 0 | 0 | – |
 | STAT | news | 43 | 0 | 0 | 0 | – |
 | InfoQ | news | 32 | 0 | 0 | 0 | – |
