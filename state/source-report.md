@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-25 19:51 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-25 20:51 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -10,9 +10,9 @@ Updated 2026-12-25 19:51 UTC. Seen: new articles in the source's feed. Written: 
 | The Verge | news | 60 | 20 | 0 | 20 | 3.9 |
 | BleepingComputer | news | 38 | 18 | 0 | 19 | 3.9 |
 | Billboard | news | 141 | 15 | 0 | 16 | 3.3 |
-| The Hollywood Reporter | news | 149 | 13 | 0 | 13 | 3.7 |
+| The Hollywood Reporter | news | 150 | 14 | 0 | 14 | 3.6 |
 | Investing.com | news | 922 | 12 | 0 | 11 | 3.5 |
-| NDTV | news | 620 | 12 | 0 | 12 | 3.4 |
+| NDTV | news | 621 | 12 | 0 | 12 | 3.4 |
 | Ars Technica | news | 42 | 12 | 0 | 13 | 4.2 |
 | The Better India | news | 36 | 9 | 0 | 8 | 3.8 |
 | The Record | news | 20 | 8 | 0 | 8 | 4.0 |
@@ -27,8 +27,8 @@ Updated 2026-12-25 19:51 UTC. Seen: new articles in the source's feed. Written: 
 | Game Developer | news | 7 | 4 | 0 | 3 | 3.0 |
 | MarketWatch | news | 105 | 3 | 0 | 3 | 3.0 |
 | Dezeen | mag | 34 | 3 | 0 | 3 | 3.0 |
-| Inside Climate News | news | 23 | 3 | 0 | 3 | 4.0 |
-| Deadline | news | 167 | 2 | 0 | 2 | 3.0 |
+| Inside Climate News | news | 23 | 3 | 0 | 2 | 4.0 |
+| Deadline | news | 168 | 2 | 0 | 2 | 3.0 |
 | PC Gamer | news | 93 | 2 | 0 | 2 | 3.5 |
 | Kotaku | news | 75 | 2 | 0 | 2 | 3.0 |
 | Stereogum | mag | 45 | 2 | 0 | 2 | 3.0 |
@@ -51,7 +51,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1628 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 434 | 0 | 0 | 0 | – |
-| Koimoi | news | 67 | 0 | 0 | 0 | – |
+| Koimoi | news | 68 | 0 | 0 | 0 | – |
 | Nature | journal | 52 | 0 | 0 | 0 | – |
 | STAT | news | 43 | 0 | 0 | 0 | – |
 | InfoQ | news | 32 | 0 | 0 | 0 | – |
