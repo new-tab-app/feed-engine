@@ -1,18 +1,18 @@
 # Sources, last 7 days
 
-Updated 2026-12-25 22:50 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-25 23:44 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 94 | 26 | 0 | 26 | 3.4 |
-| TechCrunch | news | 51 | 21 | 0 | 20 | 3.8 |
+| TechCrunch | news | 52 | 22 | 0 | 21 | 3.8 |
 | YourStory | news | 97 | 20 | 0 | 20 | 3.4 |
 | The Verge | news | 60 | 20 | 0 | 20 | 3.9 |
 | BleepingComputer | news | 38 | 18 | 0 | 18 | 3.9 |
-| Billboard | news | 141 | 15 | 0 | 15 | 3.3 |
+| Billboard | news | 142 | 15 | 0 | 15 | 3.3 |
 | The Hollywood Reporter | news | 153 | 14 | 0 | 14 | 3.6 |
-| Investing.com | news | 925 | 12 | 0 | 11 | 3.5 |
-| NDTV | news | 622 | 12 | 0 | 12 | 3.4 |
+| Investing.com | news | 927 | 12 | 0 | 11 | 3.5 |
+| NDTV | news | 623 | 12 | 0 | 12 | 3.4 |
 | Ars Technica | news | 42 | 12 | 0 | 12 | 4.3 |
 | The Better India | news | 41 | 10 | 0 | 9 | 3.8 |
 | Mongabay | news | 66 | 8 | 0 | 8 | 3.8 |
@@ -28,12 +28,12 @@ Updated 2026-12-25 22:50 UTC. Seen: new articles in the source's feed. Written: 
 | MarketWatch | news | 105 | 3 | 0 | 3 | 3.0 |
 | Dezeen | mag | 34 | 3 | 0 | 3 | 3.0 |
 | Inside Climate News | news | 24 | 3 | 0 | 2 | 4.0 |
-| Deadline | news | 170 | 2 | 0 | 2 | 3.0 |
+| Deadline | news | 171 | 2 | 0 | 2 | 3.0 |
 | PC Gamer | news | 93 | 2 | 0 | 2 | 3.5 |
 | Kotaku | news | 75 | 2 | 0 | 2 | 3.0 |
 | Stereogum | mag | 45 | 2 | 0 | 2 | 3.0 |
 | OpenAI | lab | 12 | 2 | 0 | 2 | 4.0 |
-| CNBC | news | 5 | 2 | 0 | 2 | 3.5 |
+| CNBC | news | 5 | 2 | 0 | 1 | 3.0 |
 | In the Pipeline | nl | 3 | 2 | 0 | 1 | 4.0 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 2 | 4.0 |
 | Pinkvilla | news | 44 | 1 | 0 | 1 | 5.0 |
