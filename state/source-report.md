@@ -1,18 +1,18 @@
 # Sources, last 7 days
 
-Updated 2026-12-25 05:08 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-25 06:02 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 88 | 24 | 0 | 26 | 3.4 |
 | TechCrunch | news | 51 | 21 | 0 | 22 | 3.8 |
-| YourStory | news | 92 | 19 | 0 | 19 | 3.4 |
+| YourStory | news | 93 | 20 | 0 | 20 | 3.4 |
 | The Verge | news | 57 | 19 | 0 | 21 | 3.9 |
 | BleepingComputer | news | 37 | 17 | 0 | 21 | 3.9 |
 | Billboard | news | 136 | 15 | 0 | 18 | 3.3 |
 | The Hollywood Reporter | news | 144 | 13 | 0 | 15 | 3.7 |
-| NDTV | news | 553 | 12 | 0 | 12 | 3.4 |
-| Investing.com | news | 898 | 11 | 0 | 10 | 3.5 |
+| NDTV | news | 559 | 12 | 0 | 12 | 3.4 |
+| Investing.com | news | 903 | 11 | 0 | 10 | 3.5 |
 | Ars Technica | news | 41 | 11 | 0 | 15 | 4.2 |
 | The Better India | news | 36 | 9 | 0 | 9 | 3.8 |
 | The Record | news | 20 | 8 | 0 | 9 | 4.0 |
