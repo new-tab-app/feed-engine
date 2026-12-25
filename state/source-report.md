@@ -1,26 +1,26 @@
 # Sources, last 7 days
 
-Updated 2026-12-25 14:00 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-25 14:55 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 92 | 26 | 0 | 26 | 3.4 |
+| Inc42 | news | 93 | 26 | 0 | 26 | 3.4 |
 | TechCrunch | news | 51 | 21 | 0 | 22 | 3.8 |
 | YourStory | news | 97 | 20 | 0 | 20 | 3.4 |
 | The Verge | news | 60 | 20 | 0 | 20 | 3.9 |
 | BleepingComputer | news | 37 | 17 | 0 | 18 | 3.9 |
-| Billboard | news | 137 | 15 | 0 | 18 | 3.3 |
-| The Hollywood Reporter | news | 146 | 13 | 0 | 14 | 3.6 |
+| Billboard | news | 138 | 15 | 0 | 17 | 3.4 |
+| The Hollywood Reporter | news | 147 | 13 | 0 | 13 | 3.7 |
 | Investing.com | news | 915 | 12 | 0 | 11 | 3.5 |
-| NDTV | news | 597 | 12 | 0 | 12 | 3.4 |
+| NDTV | news | 601 | 12 | 0 | 12 | 3.4 |
 | Ars Technica | news | 42 | 12 | 0 | 15 | 4.2 |
-| The Better India | news | 36 | 9 | 0 | 9 | 3.8 |
-| The Record | news | 20 | 8 | 0 | 9 | 4.0 |
+| The Better India | news | 36 | 9 | 0 | 8 | 3.8 |
+| The Record | news | 20 | 8 | 0 | 8 | 4.0 |
 | arXiv cs.AI | preprint | 2366 | 7 | 0 | 7 | 4.0 |
 | Mongabay | news | 58 | 7 | 0 | 7 | 3.7 |
 | IGN | news | 163 | 6 | 0 | 6 | 3.3 |
 | NASA | gov | 33 | 6 | 0 | 6 | 3.3 |
-| Universe Today | news | 20 | 6 | 0 | 6 | 4.2 |
+| Universe Today | news | 20 | 6 | 0 | 5 | 4.2 |
 | Google Developers Blog | eng | 12 | 5 | 0 | 6 | 3.3 |
 | Variety | news | 162 | 4 | 0 | 4 | 3.3 |
 | Foreign Affairs | mag | 8 | 4 | 0 | 4 | 4.5 |
@@ -51,7 +51,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1628 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 434 | 0 | 0 | 0 | – |
-| Koimoi | news | 64 | 0 | 0 | 0 | – |
+| Koimoi | news | 65 | 0 | 0 | 0 | – |
 | Nature | journal | 52 | 0 | 0 | 0 | – |
 | STAT | news | 43 | 0 | 0 | 0 | – |
 | InfoQ | news | 32 | 0 | 0 | 0 | – |
