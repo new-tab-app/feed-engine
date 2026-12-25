@@ -1,27 +1,27 @@
 # Sources, last 7 days
 
-Updated 2026-12-25 14:55 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-25 15:54 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 93 | 26 | 0 | 26 | 3.4 |
+| Inc42 | news | 94 | 26 | 0 | 26 | 3.4 |
 | TechCrunch | news | 51 | 21 | 0 | 22 | 3.8 |
 | YourStory | news | 97 | 20 | 0 | 20 | 3.4 |
 | The Verge | news | 60 | 20 | 0 | 20 | 3.9 |
-| BleepingComputer | news | 37 | 17 | 0 | 18 | 3.9 |
-| Billboard | news | 138 | 15 | 0 | 17 | 3.4 |
-| The Hollywood Reporter | news | 147 | 13 | 0 | 13 | 3.7 |
-| Investing.com | news | 915 | 12 | 0 | 11 | 3.5 |
-| NDTV | news | 601 | 12 | 0 | 12 | 3.4 |
+| BleepingComputer | news | 38 | 18 | 0 | 19 | 3.9 |
+| Billboard | news | 141 | 15 | 0 | 17 | 3.4 |
+| The Hollywood Reporter | news | 148 | 13 | 0 | 13 | 3.7 |
+| Investing.com | news | 917 | 12 | 0 | 11 | 3.5 |
+| NDTV | news | 603 | 12 | 0 | 12 | 3.4 |
 | Ars Technica | news | 42 | 12 | 0 | 15 | 4.2 |
 | The Better India | news | 36 | 9 | 0 | 8 | 3.8 |
 | The Record | news | 20 | 8 | 0 | 8 | 4.0 |
 | arXiv cs.AI | preprint | 2366 | 7 | 0 | 7 | 4.0 |
 | Mongabay | news | 58 | 7 | 0 | 7 | 3.7 |
-| IGN | news | 163 | 6 | 0 | 6 | 3.3 |
+| IGN | news | 165 | 6 | 0 | 6 | 3.3 |
 | NASA | gov | 33 | 6 | 0 | 6 | 3.3 |
 | Universe Today | news | 20 | 6 | 0 | 5 | 4.2 |
-| Google Developers Blog | eng | 12 | 5 | 0 | 6 | 3.3 |
+| Google Developers Blog | eng | 12 | 5 | 0 | 5 | 3.2 |
 | Variety | news | 162 | 4 | 0 | 4 | 3.3 |
 | Foreign Affairs | mag | 8 | 4 | 0 | 4 | 4.5 |
 | Game Developer | news | 7 | 4 | 0 | 4 | 3.0 |
@@ -35,7 +35,7 @@ Updated 2026-12-25 14:55 UTC. Seen: new articles in the source's feed. Written: 
 | CNBC | news | 5 | 2 | 0 | 2 | 3.5 |
 | In the Pipeline | nl | 3 | 2 | 0 | 1 | 4.0 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 2 | 4.0 |
-| Deadline | news | 159 | 1 | 0 | 1 | 3.0 |
+| Deadline | news | 161 | 1 | 0 | 1 | 3.0 |
 | Pinkvilla | news | 44 | 1 | 0 | 1 | 5.0 |
 | IndieWire | news | 37 | 1 | 0 | 1 | 3.0 |
 | Canary Media | news | 13 | 1 | 0 | 1 | 3.0 |
