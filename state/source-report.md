@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-25 20:51 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-25 21:48 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -9,26 +9,26 @@ Updated 2026-12-25 20:51 UTC. Seen: new articles in the source's feed. Written: 
 | YourStory | news | 97 | 20 | 0 | 20 | 3.4 |
 | The Verge | news | 60 | 20 | 0 | 20 | 3.9 |
 | BleepingComputer | news | 38 | 18 | 0 | 19 | 3.9 |
-| Billboard | news | 141 | 15 | 0 | 16 | 3.3 |
-| The Hollywood Reporter | news | 150 | 14 | 0 | 14 | 3.6 |
-| Investing.com | news | 922 | 12 | 0 | 11 | 3.5 |
-| NDTV | news | 621 | 12 | 0 | 12 | 3.4 |
-| Ars Technica | news | 42 | 12 | 0 | 13 | 4.2 |
-| The Better India | news | 36 | 9 | 0 | 8 | 3.8 |
+| Billboard | news | 141 | 15 | 0 | 15 | 3.3 |
+| The Hollywood Reporter | news | 152 | 14 | 0 | 14 | 3.6 |
+| Investing.com | news | 925 | 12 | 0 | 11 | 3.5 |
+| NDTV | news | 622 | 12 | 0 | 12 | 3.4 |
+| Ars Technica | news | 42 | 12 | 0 | 12 | 4.3 |
+| The Better India | news | 41 | 10 | 0 | 9 | 3.8 |
+| Mongabay | news | 66 | 8 | 0 | 8 | 3.8 |
 | The Record | news | 20 | 8 | 0 | 8 | 4.0 |
 | arXiv cs.AI | preprint | 2366 | 7 | 0 | 7 | 4.0 |
-| Mongabay | news | 58 | 7 | 0 | 7 | 3.7 |
 | IGN | news | 165 | 6 | 0 | 6 | 3.3 |
 | NASA | gov | 33 | 6 | 0 | 6 | 3.3 |
 | Universe Today | news | 20 | 6 | 0 | 5 | 4.2 |
 | Google Developers Blog | eng | 12 | 5 | 0 | 5 | 3.2 |
-| Variety | news | 165 | 4 | 0 | 4 | 3.3 |
+| Variety | news | 167 | 4 | 0 | 4 | 3.3 |
 | Foreign Affairs | mag | 8 | 4 | 0 | 4 | 4.5 |
 | Game Developer | news | 7 | 4 | 0 | 3 | 3.0 |
 | MarketWatch | news | 105 | 3 | 0 | 3 | 3.0 |
 | Dezeen | mag | 34 | 3 | 0 | 3 | 3.0 |
-| Inside Climate News | news | 23 | 3 | 0 | 2 | 4.0 |
-| Deadline | news | 168 | 2 | 0 | 2 | 3.0 |
+| Inside Climate News | news | 24 | 3 | 0 | 2 | 4.0 |
+| Deadline | news | 169 | 2 | 0 | 2 | 3.0 |
 | PC Gamer | news | 93 | 2 | 0 | 2 | 3.5 |
 | Kotaku | news | 75 | 2 | 0 | 2 | 3.0 |
 | Stereogum | mag | 45 | 2 | 0 | 2 | 3.0 |
@@ -55,14 +55,14 @@ Candidates to replace, or sources whose feed failed.
 | Nature | journal | 52 | 0 | 0 | 0 | – |
 | STAT | news | 43 | 0 | 0 | 0 | – |
 | InfoQ | news | 32 | 0 | 0 | 0 | – |
-| designboom | mag | 29 | 0 | 0 | 0 | – |
-| Artnet News | news | 26 | 0 | 0 | 0 | – |
+| designboom | mag | 31 | 0 | 0 | 0 | – |
+| Artnet News | news | 28 | 0 | 0 | 0 | – |
 | LWN.net | news | 25 | 0 | 0 | 0 | – |
 | The Art Newspaper | news | 24 | 0 | 0 | 0 | – |
 | Sifted | news | 21 | 0 | 0 | 0 | – |
 | Simon Willison | nl | 20 | 0 | 0 | 0 | – |
+| NPR Music | news | 14 | 0 | 0 | 0 | – |
 | MIT Technology Review | mag | 13 | 0 | 0 | 0 | – |
-| NPR Music | news | 13 | 0 | 0 | 0 | – |
 | EFF | nl | 9 | 0 | 0 | 0 | – |
 | Science News | news | 8 | 0 | 0 | 0 | – |
 | ServeTheHome | news | 7 | 0 | 0 | 0 | – |
