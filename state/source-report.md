@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-25 10:56 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-25 11:51 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -8,20 +8,20 @@ Updated 2026-12-25 10:56 UTC. Seen: new articles in the source's feed. Written: 
 | TechCrunch | news | 51 | 21 | 0 | 22 | 3.8 |
 | YourStory | news | 97 | 20 | 0 | 20 | 3.4 |
 | The Verge | news | 57 | 19 | 0 | 21 | 3.9 |
-| BleepingComputer | news | 37 | 17 | 0 | 19 | 3.9 |
+| BleepingComputer | news | 37 | 17 | 0 | 18 | 3.9 |
 | Billboard | news | 136 | 15 | 0 | 18 | 3.3 |
 | The Hollywood Reporter | news | 144 | 13 | 0 | 15 | 3.7 |
-| Investing.com | news | 911 | 12 | 0 | 11 | 3.5 |
+| Investing.com | news | 915 | 12 | 0 | 11 | 3.5 |
 | NDTV | news | 582 | 12 | 0 | 12 | 3.4 |
-| Ars Technica | news | 41 | 11 | 0 | 15 | 4.2 |
+| Ars Technica | news | 42 | 12 | 0 | 16 | 4.2 |
 | The Better India | news | 36 | 9 | 0 | 9 | 3.8 |
 | The Record | news | 20 | 8 | 0 | 9 | 4.0 |
 | Mongabay | news | 58 | 7 | 0 | 7 | 3.7 |
+| IGN | news | 163 | 6 | 0 | 6 | 3.3 |
 | Universe Today | news | 20 | 6 | 0 | 6 | 4.2 |
 | arXiv cs.AI | preprint | 2030 | 5 | 0 | 5 | 4.0 |
-| IGN | news | 162 | 5 | 0 | 5 | 3.2 |
 | NASA | gov | 32 | 5 | 0 | 5 | 3.4 |
-| Variety | news | 161 | 4 | 0 | 4 | 3.3 |
+| Variety | news | 162 | 4 | 0 | 4 | 3.3 |
 | Google Developers Blog | eng | 11 | 4 | 0 | 5 | 3.4 |
 | Game Developer | news | 7 | 4 | 0 | 4 | 3.0 |
 | MarketWatch | news | 105 | 3 | 0 | 3 | 3.0 |
@@ -30,9 +30,9 @@ Updated 2026-12-25 10:56 UTC. Seen: new articles in the source's feed. Written: 
 | Foreign Affairs | mag | 7 | 3 | 0 | 3 | 4.3 |
 | Kotaku | news | 74 | 2 | 0 | 2 | 3.0 |
 | Stereogum | mag | 44 | 2 | 0 | 2 | 3.0 |
-| OpenAI | lab | 12 | 2 | 0 | 3 | 4.0 |
+| OpenAI | lab | 12 | 2 | 0 | 2 | 4.0 |
 | CNBC | news | 5 | 2 | 0 | 2 | 3.5 |
-| In the Pipeline | nl | 3 | 2 | 0 | 2 | 3.5 |
+| In the Pipeline | nl | 3 | 2 | 0 | 1 | 4.0 |
 | Netflix TechBlog | eng | 2 | 2 | 0 | 2 | 4.0 |
 | Deadline | news | 159 | 1 | 0 | 1 | 3.0 |
 | PC Gamer | news | 83 | 1 | 0 | 1 | 4.0 |
@@ -51,7 +51,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1403 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 358 | 0 | 0 | 0 | – |
-| Koimoi | news | 61 | 0 | 0 | 0 | – |
+| Koimoi | news | 62 | 0 | 0 | 0 | – |
 | Nature | journal | 52 | 0 | 0 | 0 | – |
 | STAT | news | 43 | 0 | 0 | 0 | – |
 | designboom | mag | 29 | 0 | 0 | 0 | – |
