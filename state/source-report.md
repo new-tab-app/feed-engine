@@ -1,18 +1,18 @@
 # Sources, last 7 days
 
-Updated 2026-12-25 09:57 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-25 10:56 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 91 | 25 | 0 | 25 | 3.4 |
+| Inc42 | news | 92 | 26 | 0 | 26 | 3.4 |
 | TechCrunch | news | 51 | 21 | 0 | 22 | 3.8 |
 | YourStory | news | 97 | 20 | 0 | 20 | 3.4 |
 | The Verge | news | 57 | 19 | 0 | 21 | 3.9 |
-| BleepingComputer | news | 37 | 17 | 0 | 20 | 3.9 |
+| BleepingComputer | news | 37 | 17 | 0 | 19 | 3.9 |
 | Billboard | news | 136 | 15 | 0 | 18 | 3.3 |
 | The Hollywood Reporter | news | 144 | 13 | 0 | 15 | 3.7 |
-| Investing.com | news | 909 | 12 | 0 | 11 | 3.5 |
-| NDTV | news | 580 | 12 | 0 | 12 | 3.4 |
+| Investing.com | news | 911 | 12 | 0 | 11 | 3.5 |
+| NDTV | news | 582 | 12 | 0 | 12 | 3.4 |
 | Ars Technica | news | 41 | 11 | 0 | 15 | 4.2 |
 | The Better India | news | 36 | 9 | 0 | 9 | 3.8 |
 | The Record | news | 20 | 8 | 0 | 9 | 4.0 |
@@ -24,7 +24,7 @@ Updated 2026-12-25 09:57 UTC. Seen: new articles in the source's feed. Written: 
 | Variety | news | 161 | 4 | 0 | 4 | 3.3 |
 | Google Developers Blog | eng | 11 | 4 | 0 | 5 | 3.4 |
 | Game Developer | news | 7 | 4 | 0 | 4 | 3.0 |
-| MarketWatch | news | 104 | 3 | 0 | 3 | 3.0 |
+| MarketWatch | news | 105 | 3 | 0 | 3 | 3.0 |
 | Dezeen | mag | 32 | 3 | 0 | 3 | 3.0 |
 | Inside Climate News | news | 23 | 3 | 0 | 3 | 4.0 |
 | Foreign Affairs | mag | 7 | 3 | 0 | 3 | 4.3 |
@@ -36,7 +36,7 @@ Updated 2026-12-25 09:57 UTC. Seen: new articles in the source's feed. Written: 
 | Netflix TechBlog | eng | 2 | 2 | 0 | 2 | 4.0 |
 | Deadline | news | 159 | 1 | 0 | 1 | 3.0 |
 | PC Gamer | news | 83 | 1 | 0 | 1 | 4.0 |
-| Pinkvilla | news | 42 | 1 | 0 | 1 | 5.0 |
+| Pinkvilla | news | 43 | 1 | 0 | 1 | 5.0 |
 | IndieWire | news | 35 | 1 | 0 | 1 | 3.0 |
 | Canary Media | news | 13 | 1 | 0 | 1 | 3.0 |
 | IEEE Spectrum | mag | 9 | 1 | 0 | 1 | 4.0 |
