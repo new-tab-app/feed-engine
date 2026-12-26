@@ -1,10 +1,10 @@
 # Sources, last 7 days
 
-Updated 2026-12-26 08:54 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-26 09:50 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 85 | 22 | 0 | 25 | 3.4 |
+| Inc42 | news | 87 | 22 | 0 | 25 | 3.4 |
 | TechCrunch | news | 45 | 20 | 0 | 21 | 3.8 |
 | The Verge | news | 55 | 18 | 0 | 19 | 3.8 |
 | YourStory | news | 91 | 16 | 0 | 17 | 3.4 |
@@ -13,37 +13,38 @@ Updated 2026-12-26 08:54 UTC. Seen: new articles in the source's feed. Written: 
 | Investing.com | news | 805 | 13 | 0 | 12 | 3.5 |
 | Ars Technica | news | 40 | 12 | 0 | 12 | 4.3 |
 | The Hollywood Reporter | news | 141 | 10 | 0 | 13 | 3.7 |
-| NDTV | news | 562 | 8 | 0 | 8 | 3.4 |
+| NDTV | news | 567 | 8 | 0 | 8 | 3.4 |
 | The Better India | news | 33 | 8 | 0 | 8 | 3.8 |
 | The Record | news | 20 | 8 | 0 | 8 | 4.0 |
 | arXiv cs.AI | preprint | 2366 | 7 | 0 | 7 | 4.0 |
 | Mongabay | news | 51 | 7 | 0 | 8 | 3.8 |
 | IGN | news | 151 | 6 | 0 | 6 | 3.3 |
-| NASA | gov | 24 | 5 | 0 | 5 | 3.4 |
+| NASA | gov | 25 | 5 | 0 | 5 | 3.4 |
 | Variety | news | 158 | 4 | 0 | 4 | 3.3 |
 | Universe Today | news | 14 | 4 | 0 | 5 | 4.2 |
 | Google Developers Blog | eng | 9 | 4 | 0 | 5 | 3.2 |
 | Foreign Affairs | mag | 8 | 4 | 0 | 4 | 4.5 |
 | Deadline | news | 160 | 3 | 0 | 3 | 3.0 |
 | MarketWatch | news | 98 | 3 | 0 | 3 | 3.0 |
+| Kotaku | news | 64 | 3 | 0 | 3 | 3.3 |
 | Game Developer | news | 3 | 3 | 0 | 3 | 3.0 |
 | PC Gamer | news | 82 | 2 | 0 | 2 | 3.5 |
-| Kotaku | news | 62 | 2 | 0 | 2 | 3.0 |
-| Stereogum | mag | 35 | 2 | 0 | 2 | 3.0 |
-| Dezeen | mag | 29 | 2 | 0 | 3 | 3.0 |
+| Stereogum | mag | 39 | 2 | 0 | 2 | 3.0 |
+| IndieWire | news | 38 | 2 | 0 | 2 | 3.0 |
+| Dezeen | mag | 30 | 2 | 0 | 3 | 3.0 |
 | Inside Climate News | news | 19 | 2 | 0 | 2 | 4.0 |
 | OpenAI | lab | 10 | 2 | 0 | 2 | 4.0 |
-| Pinkvilla | news | 41 | 1 | 0 | 1 | 5.0 |
-| IndieWire | news | 33 | 1 | 0 | 1 | 3.0 |
+| Pinkvilla | news | 42 | 1 | 0 | 1 | 5.0 |
 | Canary Media | news | 11 | 1 | 0 | 1 | 3.0 |
-| IEEE Spectrum | mag | 8 | 1 | 0 | 1 | 4.0 |
+| IEEE Spectrum | mag | 9 | 1 | 0 | 1 | 4.0 |
+| EFF | nl | 8 | 1 | 0 | 1 | 3.0 |
 | Colossal | mag | 8 | 1 | 0 | 1 | 3.0 |
 | CNBC | news | 4 | 1 | 0 | 1 | 3.0 |
 | Kubernetes Blog | eng | 3 | 1 | 0 | 1 | 3.0 |
 | In the Pipeline | nl | 2 | 1 | 0 | 1 | 4.0 |
 | Netflix TechBlog | eng | 1 | 1 | 0 | 2 | 4.0 |
 
-## Nothing written (86)
+## Nothing written (85)
 
 Candidates to replace, or sources whose feed failed.
 
@@ -51,26 +52,25 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1628 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 434 | 0 | 0 | 0 | – |
-| Koimoi | news | 62 | 0 | 0 | 0 | – |
+| Koimoi | news | 64 | 0 | 0 | 0 | – |
 | Nature | journal | 46 | 0 | 0 | 0 | – |
 | STAT | news | 42 | 0 | 0 | 0 | – |
-| InfoQ | news | 30 | 0 | 0 | 0 | – |
-| LWN.net | news | 24 | 0 | 0 | 0 | – |
+| InfoQ | news | 32 | 0 | 0 | 0 | – |
+| LWN.net | news | 27 | 0 | 0 | 0 | – |
 | Artnet News | news | 22 | 0 | 0 | 0 | – |
 | designboom | mag | 22 | 0 | 0 | 0 | – |
 | Sifted | news | 19 | 0 | 0 | 0 | – |
-| Simon Willison | nl | 15 | 0 | 0 | 0 | – |
+| Simon Willison | nl | 17 | 0 | 0 | 0 | – |
 | The Art Newspaper | news | 14 | 0 | 0 | 0 | – |
 | MIT Technology Review | mag | 13 | 0 | 0 | 0 | – |
 | NPR Music | news | 10 | 0 | 0 | 0 | – |
-| EFF | nl | 7 | 0 | 0 | 0 | – |
-| ServeTheHome | news | 6 | 0 | 0 | 0 | – |
+| ServeTheHome | news | 7 | 0 | 0 | 0 | – |
 | Science News | news | 6 | 0 | 0 | 0 | – |
 | Cloudflare Blog | eng | 5 | 0 | 0 | 0 | – |
 | Spaceflight Now | news | 5 | 0 | 0 | 0 | – |
+| Schneier on Security | nl | 4 | 0 | 0 | 0 | – |
 | NASASpaceFlight | news | 4 | 0 | 0 | 0 | – |
 | GitHub Blog | eng | 3 | 0 | 0 | 0 | – |
-| Schneier on Security | nl | 3 | 0 | 0 | 0 | – |
 | Yale Environment 360 | mag | 3 | 0 | 0 | 0 | – |
 | The Pragmatic Engineer | nl | 2 | 0 | 0 | 0 | – |
 | Google Research | lab | 2 | 0 | 0 | 0 | – |
