@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-26 21:45 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-26 22:45 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -9,8 +9,8 @@ Updated 2026-12-26 21:45 UTC. Seen: new articles in the source's feed. Written: 
 | The Verge | news | 57 | 20 | 0 | 20 | 3.9 |
 | BleepingComputer | news | 38 | 18 | 0 | 18 | 3.8 |
 | YourStory | news | 91 | 16 | 0 | 16 | 3.3 |
-| Billboard | news | 133 | 14 | 0 | 14 | 3.3 |
-| Investing.com | news | 818 | 13 | 0 | 12 | 3.5 |
+| Billboard | news | 134 | 14 | 0 | 14 | 3.3 |
+| Investing.com | news | 819 | 13 | 0 | 12 | 3.5 |
 | Ars Technica | news | 40 | 12 | 0 | 12 | 4.3 |
 | The Hollywood Reporter | news | 145 | 11 | 0 | 11 | 3.5 |
 | NDTV | news | 600 | 9 | 0 | 9 | 3.3 |
@@ -20,7 +20,7 @@ Updated 2026-12-26 21:45 UTC. Seen: new articles in the source's feed. Written: 
 | Mongabay | news | 51 | 7 | 0 | 7 | 3.9 |
 | IGN | news | 153 | 6 | 0 | 6 | 3.3 |
 | NASA | gov | 25 | 5 | 0 | 5 | 3.4 |
-| Variety | news | 163 | 4 | 0 | 4 | 3.3 |
+| Variety | news | 165 | 4 | 0 | 4 | 3.3 |
 | Universe Today | news | 15 | 4 | 0 | 4 | 4.3 |
 | Google Developers Blog | eng | 9 | 4 | 0 | 4 | 3.0 |
 | Foreign Affairs | mag | 8 | 4 | 0 | 4 | 4.5 |
@@ -42,9 +42,10 @@ Updated 2026-12-26 21:45 UTC. Seen: new articles in the source's feed. Written: 
 | CNBC | news | 4 | 1 | 0 | 1 | 3.0 |
 | Kubernetes Blog | eng | 3 | 1 | 0 | 1 | 3.0 |
 | In the Pipeline | nl | 2 | 1 | 0 | 1 | 4.0 |
+| Nielsen Norman Group | mag | 2 | 1 | 0 | 1 | 3.0 |
 | Netflix TechBlog | eng | 1 | 1 | 0 | 1 | 4.0 |
 
-## Nothing written (85)
+## Nothing written (84)
 
 Candidates to replace, or sources whose feed failed.
 
@@ -92,7 +93,6 @@ Candidates to replace, or sources whose feed failed.
 | PortSwigger Research | lab | 1 | 0 | 0 | 0 | – |
 | Chips and Cheese | mag | 1 | 0 | 0 | 0 | – |
 | The Conversation | mag | 1 | 0 | 0 | 0 | – |
-| Nielsen Norman Group | mag | 1 | 0 | 0 | 0 | – |
 | Smashing Magazine | mag | 1 | 0 | 0 | 0 | – |
 | AWS News Blog | eng | 0 | 0 | 0 | 0 | – |
 | Discord Blog | eng | 0 | 0 | 0 | 0 | – |
