@@ -1,30 +1,30 @@
 # Sources, last 7 days
 
-Updated 2026-12-26 17:43 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-26 18:56 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 91 | 23 | 0 | 23 | 3.4 |
+| Inc42 | news | 93 | 23 | 0 | 23 | 3.4 |
 | The Verge | news | 57 | 20 | 0 | 20 | 3.9 |
-| TechCrunch | news | 47 | 20 | 0 | 21 | 3.8 |
+| TechCrunch | news | 48 | 20 | 0 | 21 | 3.8 |
 | BleepingComputer | news | 38 | 18 | 0 | 18 | 3.8 |
 | YourStory | news | 91 | 16 | 0 | 16 | 3.3 |
-| Billboard | news | 130 | 14 | 0 | 14 | 3.3 |
+| Billboard | news | 131 | 14 | 0 | 14 | 3.3 |
 | Investing.com | news | 816 | 13 | 0 | 12 | 3.5 |
 | Ars Technica | news | 40 | 12 | 0 | 12 | 4.3 |
-| The Hollywood Reporter | news | 143 | 11 | 0 | 11 | 3.5 |
-| NDTV | news | 591 | 9 | 0 | 9 | 3.3 |
-| The Better India | news | 33 | 8 | 0 | 8 | 3.8 |
+| The Hollywood Reporter | news | 144 | 11 | 0 | 11 | 3.5 |
+| NDTV | news | 600 | 9 | 0 | 9 | 3.3 |
+| The Better India | news | 36 | 9 | 0 | 9 | 3.8 |
 | The Record | news | 20 | 8 | 0 | 8 | 4.0 |
 | arXiv cs.AI | preprint | 2366 | 7 | 0 | 7 | 4.0 |
 | Mongabay | news | 51 | 7 | 0 | 7 | 3.9 |
 | IGN | news | 152 | 6 | 0 | 6 | 3.3 |
 | NASA | gov | 25 | 5 | 0 | 5 | 3.4 |
-| Variety | news | 159 | 4 | 0 | 4 | 3.3 |
-| Universe Today | news | 14 | 4 | 0 | 4 | 4.3 |
+| Variety | news | 160 | 4 | 0 | 4 | 3.3 |
+| Universe Today | news | 15 | 4 | 0 | 4 | 4.3 |
 | Google Developers Blog | eng | 9 | 4 | 0 | 4 | 3.0 |
 | Foreign Affairs | mag | 8 | 4 | 0 | 4 | 4.5 |
-| Deadline | news | 162 | 3 | 0 | 3 | 3.0 |
+| Deadline | news | 163 | 3 | 0 | 3 | 3.0 |
 | MarketWatch | news | 99 | 3 | 0 | 3 | 3.0 |
 | Kotaku | news | 64 | 3 | 0 | 3 | 3.3 |
 | Game Developer | news | 3 | 3 | 0 | 3 | 3.0 |
@@ -32,9 +32,9 @@ Updated 2026-12-26 17:43 UTC. Seen: new articles in the source's feed. Written: 
 | Stereogum | mag | 39 | 2 | 0 | 2 | 3.0 |
 | IndieWire | news | 38 | 2 | 0 | 2 | 3.0 |
 | Dezeen | mag | 30 | 2 | 0 | 2 | 3.0 |
-| Inside Climate News | news | 19 | 2 | 0 | 2 | 4.0 |
+| Inside Climate News | news | 21 | 2 | 0 | 2 | 4.0 |
 | OpenAI | lab | 10 | 2 | 0 | 2 | 4.0 |
-| Pinkvilla | news | 45 | 1 | 0 | 1 | 5.0 |
+| Pinkvilla | news | 46 | 1 | 0 | 1 | 5.0 |
 | Canary Media | news | 11 | 1 | 0 | 1 | 3.0 |
 | IEEE Spectrum | mag | 9 | 1 | 0 | 0 | – |
 | EFF | nl | 8 | 1 | 0 | 1 | 3.0 |
@@ -57,13 +57,13 @@ Candidates to replace, or sources whose feed failed.
 | STAT | news | 42 | 0 | 0 | 0 | – |
 | InfoQ | news | 32 | 0 | 0 | 0 | – |
 | LWN.net | news | 27 | 0 | 0 | 0 | – |
+| designboom | mag | 24 | 0 | 0 | 0 | – |
 | Artnet News | news | 22 | 0 | 0 | 0 | – |
-| designboom | mag | 22 | 0 | 0 | 0 | – |
 | Sifted | news | 19 | 0 | 0 | 0 | – |
 | Simon Willison | nl | 17 | 0 | 0 | 0 | – |
 | The Art Newspaper | news | 14 | 0 | 0 | 0 | – |
 | MIT Technology Review | mag | 13 | 0 | 0 | 0 | – |
-| NPR Music | news | 10 | 0 | 0 | 0 | – |
+| NPR Music | news | 11 | 0 | 0 | 0 | – |
 | ServeTheHome | news | 7 | 0 | 0 | 0 | – |
 | Science News | news | 6 | 0 | 0 | 0 | – |
 | Cloudflare Blog | eng | 5 | 0 | 0 | 0 | – |
