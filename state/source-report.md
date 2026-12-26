@@ -1,16 +1,16 @@
 # Sources, last 7 days
 
-Updated 2026-12-26 19:45 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-26 20:48 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 93 | 23 | 0 | 23 | 3.4 |
 | The Verge | news | 57 | 20 | 0 | 20 | 3.9 |
-| TechCrunch | news | 48 | 20 | 0 | 21 | 3.8 |
+| TechCrunch | news | 48 | 20 | 0 | 19 | 3.8 |
 | BleepingComputer | news | 38 | 18 | 0 | 18 | 3.8 |
 | YourStory | news | 91 | 16 | 0 | 16 | 3.3 |
-| Billboard | news | 131 | 14 | 0 | 14 | 3.3 |
-| Investing.com | news | 816 | 13 | 0 | 12 | 3.5 |
+| Billboard | news | 133 | 14 | 0 | 14 | 3.3 |
+| Investing.com | news | 817 | 13 | 0 | 12 | 3.5 |
 | Ars Technica | news | 40 | 12 | 0 | 12 | 4.3 |
 | The Hollywood Reporter | news | 144 | 11 | 0 | 11 | 3.5 |
 | NDTV | news | 600 | 9 | 0 | 9 | 3.3 |
@@ -18,13 +18,13 @@ Updated 2026-12-26 19:45 UTC. Seen: new articles in the source's feed. Written: 
 | The Record | news | 20 | 8 | 0 | 8 | 4.0 |
 | arXiv cs.AI | preprint | 2366 | 7 | 0 | 7 | 4.0 |
 | Mongabay | news | 51 | 7 | 0 | 7 | 3.9 |
-| IGN | news | 152 | 6 | 0 | 6 | 3.3 |
+| IGN | news | 153 | 6 | 0 | 6 | 3.3 |
 | NASA | gov | 25 | 5 | 0 | 5 | 3.4 |
-| Variety | news | 160 | 4 | 0 | 4 | 3.3 |
+| Variety | news | 163 | 4 | 0 | 4 | 3.3 |
 | Universe Today | news | 15 | 4 | 0 | 4 | 4.3 |
 | Google Developers Blog | eng | 9 | 4 | 0 | 4 | 3.0 |
 | Foreign Affairs | mag | 8 | 4 | 0 | 4 | 4.5 |
-| Deadline | news | 163 | 3 | 0 | 3 | 3.0 |
+| Deadline | news | 164 | 3 | 0 | 3 | 3.0 |
 | MarketWatch | news | 99 | 3 | 0 | 3 | 3.0 |
 | Kotaku | news | 64 | 3 | 0 | 3 | 3.3 |
 | Game Developer | news | 3 | 3 | 0 | 3 | 3.0 |
@@ -34,7 +34,7 @@ Updated 2026-12-26 19:45 UTC. Seen: new articles in the source's feed. Written: 
 | Dezeen | mag | 30 | 2 | 0 | 2 | 3.0 |
 | Inside Climate News | news | 21 | 2 | 0 | 2 | 4.0 |
 | OpenAI | lab | 10 | 2 | 0 | 2 | 4.0 |
-| Pinkvilla | news | 46 | 1 | 0 | 1 | 5.0 |
+| Pinkvilla | news | 49 | 1 | 0 | 1 | 5.0 |
 | Canary Media | news | 11 | 1 | 0 | 1 | 3.0 |
 | IEEE Spectrum | mag | 9 | 1 | 0 | 0 | – |
 | EFF | nl | 8 | 1 | 0 | 1 | 3.0 |
@@ -52,7 +52,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1628 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 434 | 0 | 0 | 0 | – |
-| Koimoi | news | 68 | 0 | 0 | 0 | – |
+| Koimoi | news | 69 | 0 | 0 | 0 | – |
 | Nature | journal | 46 | 0 | 0 | 0 | – |
 | STAT | news | 42 | 0 | 0 | 0 | – |
 | InfoQ | news | 32 | 0 | 0 | 0 | – |
