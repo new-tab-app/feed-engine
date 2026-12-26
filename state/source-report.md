@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-26 07:12 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-26 08:03 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -10,10 +10,10 @@ Updated 2026-12-26 07:12 UTC. Seen: new articles in the source's feed. Written: 
 | YourStory | news | 91 | 16 | 0 | 17 | 3.4 |
 | BleepingComputer | news | 35 | 16 | 0 | 18 | 3.9 |
 | Billboard | news | 129 | 14 | 0 | 14 | 3.3 |
-| Investing.com | news | 802 | 12 | 0 | 11 | 3.5 |
+| Investing.com | news | 803 | 12 | 0 | 11 | 3.5 |
 | Ars Technica | news | 40 | 12 | 0 | 12 | 4.3 |
-| The Hollywood Reporter | news | 140 | 10 | 0 | 13 | 3.7 |
-| NDTV | news | 553 | 8 | 0 | 8 | 3.4 |
+| The Hollywood Reporter | news | 141 | 10 | 0 | 13 | 3.7 |
+| NDTV | news | 556 | 8 | 0 | 8 | 3.4 |
 | The Better India | news | 33 | 8 | 0 | 8 | 3.8 |
 | The Record | news | 20 | 8 | 0 | 8 | 4.0 |
 | arXiv cs.AI | preprint | 2366 | 7 | 0 | 7 | 4.0 |
@@ -33,7 +33,7 @@ Updated 2026-12-26 07:12 UTC. Seen: new articles in the source's feed. Written: 
 | Dezeen | mag | 29 | 2 | 0 | 3 | 3.0 |
 | Inside Climate News | news | 19 | 2 | 0 | 2 | 4.0 |
 | OpenAI | lab | 10 | 2 | 0 | 2 | 4.0 |
-| Pinkvilla | news | 40 | 1 | 0 | 1 | 5.0 |
+| Pinkvilla | news | 41 | 1 | 0 | 1 | 5.0 |
 | IndieWire | news | 33 | 1 | 0 | 1 | 3.0 |
 | Canary Media | news | 11 | 1 | 0 | 1 | 3.0 |
 | IEEE Spectrum | mag | 8 | 1 | 0 | 1 | 4.0 |
@@ -51,7 +51,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1628 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 434 | 0 | 0 | 0 | – |
-| Koimoi | news | 61 | 0 | 0 | 0 | – |
+| Koimoi | news | 62 | 0 | 0 | 0 | – |
 | Nature | journal | 46 | 0 | 0 | 0 | – |
 | STAT | news | 42 | 0 | 0 | 0 | – |
 | InfoQ | news | 30 | 0 | 0 | 0 | – |
