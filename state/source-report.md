@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-26 22:45 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-26 23:43 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -10,7 +10,7 @@ Updated 2026-12-26 22:45 UTC. Seen: new articles in the source's feed. Written: 
 | BleepingComputer | news | 38 | 18 | 0 | 18 | 3.8 |
 | YourStory | news | 91 | 16 | 0 | 16 | 3.3 |
 | Billboard | news | 134 | 14 | 0 | 14 | 3.3 |
-| Investing.com | news | 819 | 13 | 0 | 12 | 3.5 |
+| Investing.com | news | 820 | 13 | 0 | 12 | 3.5 |
 | Ars Technica | news | 40 | 12 | 0 | 12 | 4.3 |
 | The Hollywood Reporter | news | 145 | 11 | 0 | 11 | 3.5 |
 | NDTV | news | 600 | 9 | 0 | 9 | 3.3 |
@@ -24,7 +24,7 @@ Updated 2026-12-26 22:45 UTC. Seen: new articles in the source's feed. Written: 
 | Universe Today | news | 15 | 4 | 0 | 4 | 4.3 |
 | Google Developers Blog | eng | 9 | 4 | 0 | 4 | 3.0 |
 | Foreign Affairs | mag | 8 | 4 | 0 | 4 | 4.5 |
-| Deadline | news | 165 | 3 | 0 | 3 | 3.0 |
+| Deadline | news | 166 | 3 | 0 | 3 | 3.0 |
 | MarketWatch | news | 99 | 3 | 0 | 3 | 3.0 |
 | Kotaku | news | 64 | 3 | 0 | 3 | 3.3 |
 | Game Developer | news | 3 | 3 | 0 | 3 | 3.0 |
@@ -53,7 +53,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1628 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 434 | 0 | 0 | 0 | – |
-| Koimoi | news | 69 | 0 | 0 | 0 | – |
+| Koimoi | news | 71 | 0 | 0 | 0 | – |
 | Nature | journal | 46 | 0 | 0 | 0 | – |
 | STAT | news | 42 | 0 | 0 | 0 | – |
 | InfoQ | news | 32 | 0 | 0 | 0 | – |
