@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-26 18:56 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-26 19:45 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -29,7 +29,7 @@ Updated 2026-12-26 18:56 UTC. Seen: new articles in the source's feed. Written: 
 | Kotaku | news | 64 | 3 | 0 | 3 | 3.3 |
 | Game Developer | news | 3 | 3 | 0 | 3 | 3.0 |
 | PC Gamer | news | 82 | 2 | 0 | 2 | 3.5 |
-| Stereogum | mag | 39 | 2 | 0 | 2 | 3.0 |
+| Stereogum | mag | 39 | 2 | 0 | 1 | 3.0 |
 | IndieWire | news | 38 | 2 | 0 | 2 | 3.0 |
 | Dezeen | mag | 30 | 2 | 0 | 2 | 3.0 |
 | Inside Climate News | news | 21 | 2 | 0 | 2 | 4.0 |
