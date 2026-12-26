@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-26 01:17 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-26 02:09 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -10,9 +10,9 @@ Updated 2026-12-26 01:17 UTC. Seen: new articles in the source's feed. Written: 
 | YourStory | news | 87 | 16 | 0 | 20 | 3.4 |
 | BleepingComputer | news | 35 | 16 | 0 | 18 | 3.9 |
 | Billboard | news | 129 | 14 | 0 | 14 | 3.3 |
-| Investing.com | news | 797 | 12 | 0 | 11 | 3.5 |
+| Investing.com | news | 798 | 12 | 0 | 11 | 3.5 |
 | Ars Technica | news | 40 | 12 | 0 | 12 | 4.3 |
-| The Hollywood Reporter | news | 139 | 10 | 0 | 14 | 3.6 |
+| The Hollywood Reporter | news | 139 | 10 | 0 | 13 | 3.7 |
 | NDTV | news | 534 | 8 | 0 | 12 | 3.4 |
 | The Better India | news | 33 | 8 | 0 | 9 | 3.8 |
 | The Record | news | 20 | 8 | 0 | 8 | 4.0 |
@@ -24,9 +24,9 @@ Updated 2026-12-26 01:17 UTC. Seen: new articles in the source's feed. Written: 
 | Universe Today | news | 14 | 4 | 0 | 5 | 4.2 |
 | Google Developers Blog | eng | 9 | 4 | 0 | 5 | 3.2 |
 | Foreign Affairs | mag | 8 | 4 | 0 | 4 | 4.5 |
+| Deadline | news | 159 | 3 | 0 | 3 | 3.0 |
 | MarketWatch | news | 98 | 3 | 0 | 3 | 3.0 |
 | Game Developer | news | 3 | 3 | 0 | 3 | 3.0 |
-| Deadline | news | 158 | 2 | 0 | 2 | 3.0 |
 | PC Gamer | news | 82 | 2 | 0 | 2 | 3.5 |
 | Kotaku | news | 62 | 2 | 0 | 2 | 3.0 |
 | Stereogum | mag | 35 | 2 | 0 | 2 | 3.0 |
