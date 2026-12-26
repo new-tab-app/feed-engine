@@ -1,25 +1,25 @@
 # Sources, last 7 days
 
-Updated 2026-12-26 04:57 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-26 05:52 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 83 | 22 | 0 | 25 | 3.4 |
 | TechCrunch | news | 45 | 20 | 0 | 21 | 3.8 |
 | The Verge | news | 55 | 18 | 0 | 19 | 3.8 |
-| YourStory | news | 89 | 16 | 0 | 20 | 3.4 |
+| YourStory | news | 89 | 16 | 0 | 18 | 3.3 |
 | BleepingComputer | news | 35 | 16 | 0 | 18 | 3.9 |
 | Billboard | news | 129 | 14 | 0 | 14 | 3.3 |
 | Investing.com | news | 802 | 12 | 0 | 11 | 3.5 |
 | Ars Technica | news | 40 | 12 | 0 | 12 | 4.3 |
 | The Hollywood Reporter | news | 140 | 10 | 0 | 13 | 3.7 |
-| NDTV | news | 542 | 8 | 0 | 8 | 3.4 |
+| NDTV | news | 547 | 8 | 0 | 8 | 3.4 |
 | The Better India | news | 33 | 8 | 0 | 9 | 3.8 |
 | The Record | news | 20 | 8 | 0 | 8 | 4.0 |
 | arXiv cs.AI | preprint | 2366 | 7 | 0 | 7 | 4.0 |
 | Mongabay | news | 51 | 7 | 0 | 8 | 3.8 |
 | IGN | news | 151 | 6 | 0 | 6 | 3.3 |
-| NASA | gov | 24 | 5 | 0 | 6 | 3.3 |
+| NASA | gov | 24 | 5 | 0 | 5 | 3.4 |
 | Variety | news | 158 | 4 | 0 | 4 | 3.3 |
 | Universe Today | news | 14 | 4 | 0 | 5 | 4.2 |
 | Google Developers Blog | eng | 9 | 4 | 0 | 5 | 3.2 |
