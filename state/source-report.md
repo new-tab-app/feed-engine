@@ -1,19 +1,19 @@
 # Sources, last 7 days
 
-Updated 2026-12-26 13:00 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-26 13:52 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 89 | 22 | 0 | 22 | 3.4 |
+| The Verge | news | 57 | 20 | 0 | 21 | 3.9 |
 | TechCrunch | news | 45 | 20 | 0 | 21 | 3.8 |
-| The Verge | news | 56 | 19 | 0 | 20 | 3.9 |
 | YourStory | news | 91 | 16 | 0 | 16 | 3.3 |
 | BleepingComputer | news | 35 | 16 | 0 | 18 | 3.9 |
 | Billboard | news | 129 | 14 | 0 | 14 | 3.3 |
-| Investing.com | news | 810 | 13 | 0 | 12 | 3.5 |
+| Investing.com | news | 811 | 13 | 0 | 12 | 3.5 |
 | Ars Technica | news | 40 | 12 | 0 | 12 | 4.3 |
-| The Hollywood Reporter | news | 141 | 10 | 0 | 12 | 3.7 |
-| NDTV | news | 571 | 8 | 0 | 8 | 3.4 |
+| The Hollywood Reporter | news | 141 | 10 | 0 | 11 | 3.6 |
+| NDTV | news | 576 | 8 | 0 | 8 | 3.4 |
 | The Better India | news | 33 | 8 | 0 | 8 | 3.8 |
 | The Record | news | 20 | 8 | 0 | 8 | 4.0 |
 | arXiv cs.AI | preprint | 2366 | 7 | 0 | 7 | 4.0 |
@@ -25,7 +25,7 @@ Updated 2026-12-26 13:00 UTC. Seen: new articles in the source's feed. Written: 
 | Google Developers Blog | eng | 9 | 4 | 0 | 4 | 3.0 |
 | Foreign Affairs | mag | 8 | 4 | 0 | 4 | 4.5 |
 | Deadline | news | 160 | 3 | 0 | 3 | 3.0 |
-| MarketWatch | news | 98 | 3 | 0 | 3 | 3.0 |
+| MarketWatch | news | 99 | 3 | 0 | 3 | 3.0 |
 | Kotaku | news | 64 | 3 | 0 | 3 | 3.3 |
 | Game Developer | news | 3 | 3 | 0 | 3 | 3.0 |
 | PC Gamer | news | 82 | 2 | 0 | 2 | 3.5 |
@@ -68,8 +68,8 @@ Candidates to replace, or sources whose feed failed.
 | Science News | news | 6 | 0 | 0 | 0 | – |
 | Cloudflare Blog | eng | 5 | 0 | 0 | 0 | – |
 | Spaceflight Now | news | 5 | 0 | 0 | 0 | – |
+| NASASpaceFlight | news | 5 | 0 | 0 | 0 | – |
 | Schneier on Security | nl | 4 | 0 | 0 | 0 | – |
-| NASASpaceFlight | news | 4 | 0 | 0 | 0 | – |
 | GitHub Blog | eng | 3 | 0 | 0 | 0 | – |
 | Yale Environment 360 | mag | 3 | 0 | 0 | 0 | – |
 | The Pragmatic Engineer | nl | 2 | 0 | 0 | 0 | – |
