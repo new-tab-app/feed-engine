@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-27 10:47 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-27 11:49 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -12,8 +12,8 @@ Updated 2026-12-27 10:47 UTC. Seen: new articles in the source's feed. Written: 
 | Billboard | news | 131 | 13 | 0 | 13 | 3.3 |
 | The Hollywood Reporter | news | 134 | 12 | 0 | 13 | 3.5 |
 | Ars Technica | news | 39 | 12 | 0 | 12 | 4.3 |
-| Investing.com | news | 700 | 11 | 0 | 11 | 3.5 |
-| NDTV | news | 560 | 8 | 0 | 9 | 3.3 |
+| Investing.com | news | 704 | 11 | 0 | 11 | 3.5 |
+| NDTV | news | 563 | 8 | 0 | 8 | 3.3 |
 | The Better India | news | 33 | 8 | 0 | 8 | 3.8 |
 | arXiv cs.AI | preprint | 2366 | 7 | 0 | 7 | 4.0 |
 | Mongabay | news | 51 | 7 | 0 | 7 | 3.9 |
