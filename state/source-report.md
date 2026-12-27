@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-27 17:43 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-27 18:56 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -9,23 +9,23 @@ Updated 2026-12-27 17:43 UTC. Seen: new articles in the source's feed. Written: 
 | The Verge | news | 56 | 19 | 0 | 19 | 3.9 |
 | BleepingComputer | news | 39 | 18 | 0 | 18 | 3.8 |
 | YourStory | news | 87 | 16 | 0 | 16 | 3.3 |
-| Billboard | news | 131 | 13 | 0 | 13 | 3.3 |
-| The Hollywood Reporter | news | 134 | 12 | 0 | 12 | 3.5 |
+| Billboard | news | 133 | 14 | 0 | 14 | 3.4 |
+| The Hollywood Reporter | news | 135 | 12 | 0 | 12 | 3.5 |
 | Ars Technica | news | 39 | 12 | 0 | 12 | 4.3 |
-| Investing.com | news | 713 | 11 | 0 | 11 | 3.5 |
+| Investing.com | news | 714 | 11 | 0 | 11 | 3.5 |
 | The Better India | news | 36 | 9 | 0 | 9 | 3.8 |
-| NDTV | news | 580 | 8 | 0 | 8 | 3.3 |
+| NDTV | news | 589 | 8 | 0 | 8 | 3.3 |
 | arXiv cs.AI | preprint | 2366 | 7 | 0 | 7 | 4.0 |
 | Mongabay | news | 51 | 7 | 0 | 7 | 3.9 |
 | Universe Today | news | 18 | 7 | 0 | 7 | 3.9 |
 | The Record | news | 18 | 6 | 0 | 6 | 4.0 |
+| IGN | news | 147 | 5 | 0 | 5 | 3.6 |
 | NASA | gov | 24 | 5 | 0 | 5 | 3.4 |
-| Variety | news | 154 | 4 | 0 | 4 | 3.3 |
-| IGN | news | 146 | 4 | 0 | 4 | 3.5 |
+| Variety | news | 155 | 4 | 0 | 4 | 3.3 |
 | Kotaku | news | 66 | 4 | 0 | 4 | 3.3 |
 | Google Developers Blog | eng | 9 | 4 | 0 | 4 | 3.0 |
 | Foreign Affairs | mag | 8 | 4 | 0 | 4 | 4.5 |
-| Deadline | news | 159 | 3 | 0 | 3 | 3.0 |
+| Deadline | news | 160 | 3 | 0 | 3 | 3.0 |
 | MarketWatch | news | 99 | 3 | 0 | 3 | 3.0 |
 | Game Developer | news | 3 | 3 | 0 | 3 | 3.0 |
 | PC Gamer | news | 81 | 2 | 0 | 2 | 3.5 |
