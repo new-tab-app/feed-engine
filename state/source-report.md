@@ -1,10 +1,10 @@
 # Sources, last 7 days
 
-Updated 2026-12-27 01:16 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-27 02:10 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 89 | 21 | 0 | 23 | 3.4 |
+| Inc42 | news | 90 | 22 | 0 | 24 | 3.4 |
 | The Verge | news | 54 | 19 | 0 | 20 | 3.9 |
 | TechCrunch | news | 44 | 19 | 0 | 21 | 3.8 |
 | BleepingComputer | news | 37 | 17 | 0 | 18 | 3.8 |
@@ -12,7 +12,7 @@ Updated 2026-12-27 01:16 UTC. Seen: new articles in the source's feed. Written: 
 | Billboard | news | 130 | 13 | 0 | 14 | 3.3 |
 | Ars Technica | news | 39 | 12 | 0 | 12 | 4.3 |
 | The Hollywood Reporter | news | 133 | 11 | 0 | 12 | 3.6 |
-| Investing.com | news | 690 | 10 | 0 | 12 | 3.5 |
+| Investing.com | news | 691 | 10 | 0 | 12 | 3.5 |
 | NDTV | news | 530 | 8 | 0 | 9 | 3.3 |
 | The Better India | news | 33 | 8 | 0 | 9 | 3.8 |
 | arXiv cs.AI | preprint | 2366 | 7 | 0 | 7 | 4.0 |
