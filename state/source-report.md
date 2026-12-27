@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-27 22:47 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-27 23:44 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -9,8 +9,8 @@ Updated 2026-12-27 22:47 UTC. Seen: new articles in the source's feed. Written: 
 | The Verge | news | 56 | 19 | 0 | 19 | 3.9 |
 | BleepingComputer | news | 39 | 18 | 0 | 18 | 3.8 |
 | YourStory | news | 87 | 16 | 0 | 16 | 3.3 |
-| Billboard | news | 135 | 14 | 0 | 14 | 3.4 |
-| The Hollywood Reporter | news | 136 | 12 | 0 | 12 | 3.5 |
+| Billboard | news | 137 | 14 | 0 | 14 | 3.4 |
+| The Hollywood Reporter | news | 137 | 12 | 0 | 12 | 3.5 |
 | Ars Technica | news | 39 | 12 | 0 | 12 | 4.3 |
 | Investing.com | news | 720 | 11 | 0 | 11 | 3.5 |
 | NDTV | news | 595 | 9 | 0 | 9 | 3.2 |
