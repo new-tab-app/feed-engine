@@ -1,10 +1,10 @@
 # Sources, last 7 days
 
-Updated 2026-12-27 13:02 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-27 13:54 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 92 | 24 | 0 | 24 | 3.5 |
+| Inc42 | news | 93 | 24 | 0 | 24 | 3.5 |
 | The Verge | news | 55 | 19 | 0 | 19 | 3.9 |
 | TechCrunch | news | 44 | 19 | 0 | 21 | 3.8 |
 | BleepingComputer | news | 37 | 17 | 0 | 18 | 3.8 |
@@ -12,7 +12,7 @@ Updated 2026-12-27 13:02 UTC. Seen: new articles in the source's feed. Written: 
 | Billboard | news | 131 | 13 | 0 | 13 | 3.3 |
 | The Hollywood Reporter | news | 134 | 12 | 0 | 13 | 3.5 |
 | Ars Technica | news | 39 | 12 | 0 | 12 | 4.3 |
-| Investing.com | news | 705 | 11 | 0 | 11 | 3.5 |
+| Investing.com | news | 708 | 11 | 0 | 11 | 3.5 |
 | NDTV | news | 570 | 8 | 0 | 8 | 3.3 |
 | The Better India | news | 33 | 8 | 0 | 8 | 3.8 |
 | arXiv cs.AI | preprint | 2366 | 7 | 0 | 7 | 4.0 |
@@ -26,7 +26,7 @@ Updated 2026-12-27 13:02 UTC. Seen: new articles in the source's feed. Written: 
 | Google Developers Blog | eng | 9 | 4 | 0 | 4 | 3.0 |
 | Foreign Affairs | mag | 8 | 4 | 0 | 4 | 4.5 |
 | Deadline | news | 155 | 3 | 0 | 3 | 3.0 |
-| MarketWatch | news | 96 | 3 | 0 | 3 | 3.0 |
+| MarketWatch | news | 97 | 3 | 0 | 3 | 3.0 |
 | Game Developer | news | 3 | 3 | 0 | 3 | 3.0 |
 | PC Gamer | news | 81 | 2 | 0 | 2 | 3.5 |
 | IndieWire | news | 37 | 2 | 0 | 2 | 3.0 |
@@ -53,7 +53,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1628 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 434 | 0 | 0 | 0 | – |
-| Koimoi | news | 60 | 0 | 0 | 0 | – |
+| Koimoi | news | 61 | 0 | 0 | 0 | – |
 | Nature | journal | 45 | 0 | 0 | 0 | – |
 | STAT | news | 41 | 0 | 0 | 0 | – |
 | LWN.net | news | 26 | 0 | 0 | 0 | – |
