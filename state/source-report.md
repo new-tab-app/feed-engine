@@ -1,18 +1,18 @@
 # Sources, last 7 days
 
-Updated 2026-12-28 19:56 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-28 20:54 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 91 | 25 | 0 | 25 | 3.5 |
-| TechCrunch | news | 41 | 20 | 0 | 20 | 3.7 |
+| TechCrunch | news | 43 | 22 | 0 | 22 | 3.7 |
 | The Verge | news | 52 | 17 | 0 | 18 | 4.0 |
 | YourStory | news | 83 | 16 | 0 | 16 | 3.4 |
-| The Hollywood Reporter | news | 120 | 14 | 0 | 14 | 3.4 |
-| BleepingComputer | news | 34 | 14 | 0 | 15 | 3.9 |
+| BleepingComputer | news | 35 | 15 | 0 | 16 | 3.9 |
+| The Hollywood Reporter | news | 122 | 14 | 0 | 14 | 3.4 |
+| Billboard | news | 116 | 14 | 0 | 14 | 3.3 |
 | Ars Technica | news | 34 | 13 | 0 | 13 | 4.1 |
-| Billboard | news | 114 | 12 | 0 | 12 | 3.3 |
-| Investing.com | news | 672 | 9 | 0 | 9 | 3.4 |
+| Investing.com | news | 678 | 9 | 0 | 9 | 3.4 |
 | The Better India | news | 35 | 9 | 0 | 9 | 3.8 |
 | NDTV | news | 583 | 8 | 0 | 8 | 3.1 |
 | Mongabay | news | 52 | 8 | 0 | 8 | 3.9 |
@@ -20,11 +20,11 @@ Updated 2026-12-28 19:56 UTC. Seen: new articles in the source's feed. Written: 
 | Universe Today | news | 19 | 7 | 0 | 7 | 3.9 |
 | NASA | gov | 24 | 6 | 0 | 6 | 3.3 |
 | arXiv cs.AI | preprint | 2003 | 5 | 0 | 5 | 4.0 |
-| Deadline | news | 141 | 4 | 0 | 4 | 3.0 |
-| IGN | news | 99 | 4 | 0 | 4 | 3.8 |
+| Deadline | news | 144 | 4 | 0 | 4 | 3.0 |
+| Variety | news | 136 | 4 | 0 | 4 | 3.5 |
+| IGN | news | 103 | 4 | 0 | 4 | 3.8 |
 | Google Developers Blog | eng | 9 | 4 | 0 | 4 | 3.0 |
 | Foreign Affairs | mag | 8 | 4 | 0 | 3 | 4.7 |
-| Variety | news | 134 | 3 | 0 | 3 | 3.7 |
 | Game Developer | news | 3 | 3 | 0 | 3 | 3.0 |
 | MarketWatch | news | 91 | 2 | 0 | 2 | 3.0 |
 | PC Gamer | news | 78 | 2 | 0 | 2 | 3.5 |
