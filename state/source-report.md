@@ -1,32 +1,32 @@
 # Sources, last 7 days
 
-Updated 2026-12-28 11:57 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-28 13:20 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 87 | 24 | 0 | 25 | 3.5 |
+| Inc42 | news | 89 | 25 | 0 | 25 | 3.5 |
 | TechCrunch | news | 36 | 19 | 0 | 21 | 3.7 |
-| YourStory | news | 80 | 16 | 0 | 16 | 3.4 |
-| The Verge | news | 44 | 15 | 0 | 19 | 3.9 |
-| BleepingComputer | news | 29 | 14 | 0 | 16 | 3.9 |
+| YourStory | news | 82 | 16 | 0 | 16 | 3.4 |
+| The Verge | news | 48 | 16 | 0 | 19 | 4.0 |
+| BleepingComputer | news | 30 | 14 | 0 | 15 | 3.9 |
 | The Hollywood Reporter | news | 111 | 12 | 0 | 12 | 3.5 |
-| Billboard | news | 102 | 11 | 0 | 13 | 3.3 |
-| Ars Technica | news | 28 | 10 | 0 | 12 | 4.3 |
-| Investing.com | news | 617 | 9 | 0 | 10 | 3.5 |
+| Ars Technica | news | 30 | 12 | 0 | 14 | 4.1 |
+| Billboard | news | 103 | 11 | 0 | 12 | 3.3 |
+| Investing.com | news | 625 | 9 | 0 | 10 | 3.5 |
 | The Better India | news | 35 | 9 | 0 | 10 | 3.7 |
 | Mongabay | news | 52 | 8 | 0 | 8 | 3.9 |
-| NDTV | news | 540 | 7 | 0 | 8 | 3.3 |
+| NDTV | news | 548 | 7 | 0 | 8 | 3.3 |
 | Universe Today | news | 19 | 7 | 0 | 7 | 3.9 |
 | NASA | gov | 24 | 6 | 0 | 6 | 3.3 |
+| The Record | news | 15 | 6 | 0 | 7 | 4.0 |
 | arXiv cs.AI | preprint | 2003 | 5 | 0 | 5 | 4.0 |
-| The Record | news | 14 | 5 | 0 | 6 | 4.0 |
 | Deadline | news | 132 | 4 | 0 | 4 | 3.0 |
 | IGN | news | 96 | 4 | 0 | 4 | 3.8 |
 | Google Developers Blog | eng | 9 | 4 | 0 | 4 | 3.0 |
 | Foreign Affairs | mag | 8 | 4 | 0 | 4 | 4.5 |
-| Variety | news | 127 | 3 | 0 | 4 | 3.5 |
+| Variety | news | 129 | 3 | 0 | 3 | 3.7 |
 | Game Developer | news | 3 | 3 | 0 | 3 | 3.0 |
-| MarketWatch | news | 79 | 2 | 0 | 2 | 3.0 |
+| MarketWatch | news | 81 | 2 | 0 | 2 | 3.0 |
 | PC Gamer | news | 78 | 2 | 0 | 2 | 3.5 |
 | Kotaku | news | 66 | 2 | 0 | 2 | 3.5 |
 | InfoQ | news | 36 | 2 | 0 | 2 | 4.0 |
@@ -56,7 +56,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1347 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 381 | 0 | 0 | 0 | – |
-| Koimoi | news | 60 | 0 | 0 | 0 | – |
+| Koimoi | news | 62 | 0 | 0 | 0 | – |
 | Nature | journal | 45 | 0 | 0 | 0 | – |
 | STAT | news | 36 | 0 | 0 | 0 | – |
 | designboom | mag | 26 | 0 | 0 | 0 | – |
