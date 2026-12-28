@@ -1,33 +1,33 @@
 # Sources, last 7 days
 
-Updated 2026-12-28 03:00 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-28 04:12 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 81 | 21 | 0 | 24 | 3.5 |
+| Inc42 | news | 82 | 22 | 0 | 25 | 3.5 |
 | TechCrunch | news | 36 | 19 | 0 | 21 | 3.7 |
 | The Verge | news | 44 | 15 | 0 | 19 | 3.9 |
 | YourStory | news | 72 | 14 | 0 | 15 | 3.3 |
-| BleepingComputer | news | 29 | 14 | 0 | 18 | 3.8 |
-| The Hollywood Reporter | news | 109 | 12 | 0 | 12 | 3.5 |
-| Billboard | news | 101 | 11 | 0 | 14 | 3.4 |
+| BleepingComputer | news | 29 | 14 | 0 | 17 | 3.8 |
+| The Hollywood Reporter | news | 110 | 12 | 0 | 12 | 3.5 |
+| Billboard | news | 102 | 11 | 0 | 14 | 3.4 |
 | Ars Technica | news | 28 | 10 | 0 | 12 | 4.3 |
-| Investing.com | news | 575 | 9 | 0 | 11 | 3.5 |
+| Investing.com | news | 581 | 9 | 0 | 10 | 3.5 |
 | The Better India | news | 30 | 8 | 0 | 9 | 3.8 |
-| NDTV | news | 511 | 7 | 0 | 9 | 3.2 |
+| NDTV | news | 514 | 7 | 0 | 8 | 3.3 |
 | Mongabay | news | 48 | 7 | 0 | 7 | 3.9 |
 | Universe Today | news | 17 | 7 | 0 | 7 | 3.9 |
 | NASA | gov | 24 | 6 | 0 | 6 | 3.3 |
 | arXiv cs.AI | preprint | 2003 | 5 | 0 | 7 | 4.0 |
 | The Record | news | 14 | 5 | 0 | 6 | 4.0 |
-| Deadline | news | 129 | 4 | 0 | 4 | 3.0 |
+| Deadline | news | 130 | 4 | 0 | 4 | 3.0 |
 | IGN | news | 95 | 4 | 0 | 5 | 3.6 |
 | Google Developers Blog | eng | 9 | 4 | 0 | 4 | 3.0 |
 | Foreign Affairs | mag | 8 | 4 | 0 | 4 | 4.5 |
-| Variety | news | 123 | 3 | 0 | 5 | 3.4 |
+| Variety | news | 124 | 3 | 0 | 5 | 3.4 |
 | Game Developer | news | 3 | 3 | 0 | 3 | 3.0 |
 | PC Gamer | news | 78 | 2 | 0 | 2 | 3.5 |
-| MarketWatch | news | 76 | 2 | 0 | 3 | 3.0 |
+| MarketWatch | news | 76 | 2 | 0 | 2 | 3.0 |
 | Kotaku | news | 66 | 2 | 0 | 3 | 3.3 |
 | InfoQ | news | 36 | 2 | 0 | 2 | 4.0 |
 | IndieWire | news | 36 | 2 | 0 | 2 | 3.0 |
