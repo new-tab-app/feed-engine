@@ -1,32 +1,32 @@
 # Sources, last 7 days
 
-Updated 2026-12-28 15:00 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-28 15:59 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 91 | 25 | 0 | 25 | 3.5 |
 | TechCrunch | news | 38 | 19 | 0 | 21 | 3.7 |
+| The Verge | news | 51 | 17 | 0 | 20 | 4.0 |
 | YourStory | news | 82 | 16 | 0 | 16 | 3.4 |
-| The Verge | news | 49 | 16 | 0 | 19 | 4.0 |
-| BleepingComputer | news | 32 | 14 | 0 | 15 | 3.9 |
-| The Hollywood Reporter | news | 112 | 13 | 0 | 13 | 3.5 |
-| Ars Technica | news | 31 | 12 | 0 | 14 | 4.1 |
-| Billboard | news | 105 | 11 | 0 | 12 | 3.3 |
-| Investing.com | news | 633 | 9 | 0 | 10 | 3.5 |
+| BleepingComputer | news | 34 | 14 | 0 | 15 | 3.9 |
+| The Hollywood Reporter | news | 114 | 13 | 0 | 13 | 3.5 |
+| Ars Technica | news | 32 | 12 | 0 | 14 | 4.1 |
+| Billboard | news | 107 | 11 | 0 | 12 | 3.3 |
+| Investing.com | news | 642 | 9 | 0 | 10 | 3.5 |
 | The Better India | news | 35 | 9 | 0 | 9 | 3.8 |
 | Mongabay | news | 52 | 8 | 0 | 8 | 3.9 |
-| NDTV | news | 552 | 7 | 0 | 8 | 3.3 |
+| NDTV | news | 562 | 7 | 0 | 8 | 3.3 |
 | Universe Today | news | 19 | 7 | 0 | 7 | 3.9 |
 | NASA | gov | 24 | 6 | 0 | 6 | 3.3 |
 | The Record | news | 16 | 6 | 0 | 7 | 4.0 |
 | arXiv cs.AI | preprint | 2003 | 5 | 0 | 5 | 4.0 |
-| Deadline | news | 133 | 4 | 0 | 4 | 3.0 |
+| Deadline | news | 134 | 4 | 0 | 4 | 3.0 |
 | IGN | news | 96 | 4 | 0 | 4 | 3.8 |
 | Google Developers Blog | eng | 9 | 4 | 0 | 4 | 3.0 |
 | Foreign Affairs | mag | 8 | 4 | 0 | 3 | 4.7 |
-| Variety | news | 131 | 3 | 0 | 3 | 3.7 |
+| Variety | news | 132 | 3 | 0 | 3 | 3.7 |
 | Game Developer | news | 3 | 3 | 0 | 3 | 3.0 |
-| MarketWatch | news | 82 | 2 | 0 | 2 | 3.0 |
+| MarketWatch | news | 86 | 2 | 0 | 2 | 3.0 |
 | PC Gamer | news | 78 | 2 | 0 | 2 | 3.5 |
 | Kotaku | news | 66 | 2 | 0 | 2 | 3.5 |
 | InfoQ | news | 36 | 2 | 0 | 2 | 4.0 |
@@ -35,7 +35,7 @@ Updated 2026-12-28 15:00 UTC. Seen: new articles in the source's feed. Written: 
 | EFF | nl | 10 | 2 | 0 | 2 | 3.0 |
 | OpenAI | lab | 6 | 2 | 0 | 2 | 4.0 |
 | CNBC | news | 4 | 2 | 0 | 2 | 3.5 |
-| Pinkvilla | news | 40 | 1 | 0 | 1 | 5.0 |
+| Pinkvilla | news | 41 | 1 | 0 | 1 | 5.0 |
 | Stereogum | mag | 35 | 1 | 0 | 1 | 3.0 |
 | Inside Climate News | news | 20 | 1 | 0 | 1 | 4.0 |
 | Simon Willison | nl | 18 | 1 | 0 | 1 | 3.0 |
