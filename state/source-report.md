@@ -1,21 +1,21 @@
 # Sources, last 7 days
 
-Updated 2026-12-29 05:59 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-29 07:35 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 70 | 21 | 0 | 23 | 3.5 |
+| Inc42 | news | 76 | 23 | 0 | 23 | 3.6 |
 | TechCrunch | news | 36 | 19 | 0 | 22 | 3.7 |
-| YourStory | news | 68 | 14 | 0 | 17 | 3.4 |
+| YourStory | news | 71 | 15 | 0 | 16 | 3.5 |
 | The Verge | news | 38 | 13 | 0 | 16 | 3.9 |
 | BleepingComputer | news | 28 | 13 | 0 | 17 | 3.9 |
 | Billboard | news | 92 | 11 | 0 | 13 | 3.2 |
 | The Hollywood Reporter | news | 94 | 10 | 0 | 14 | 3.4 |
 | Ars Technica | news | 25 | 10 | 0 | 13 | 4.1 |
 | Mongabay | news | 40 | 8 | 0 | 8 | 3.9 |
-| The Better India | news | 30 | 8 | 0 | 9 | 3.8 |
-| NDTV | news | 489 | 7 | 0 | 7 | 3.1 |
-| Investing.com | news | 542 | 6 | 0 | 8 | 3.4 |
+| The Better India | news | 30 | 8 | 0 | 8 | 3.8 |
+| NDTV | news | 499 | 7 | 0 | 7 | 3.1 |
+| Investing.com | news | 552 | 6 | 0 | 8 | 3.4 |
 | Universe Today | news | 14 | 6 | 0 | 6 | 3.8 |
 | arXiv cs.AI | preprint | 1182 | 4 | 0 | 4 | 4.0 |
 | Deadline | news | 118 | 4 | 0 | 4 | 3.0 |
@@ -34,7 +34,7 @@ Updated 2026-12-29 05:59 UTC. Seen: new articles in the source's feed. Written: 
 | EFF | nl | 7 | 2 | 0 | 2 | 3.0 |
 | CNBC | news | 3 | 2 | 0 | 2 | 3.5 |
 | MarketWatch | news | 68 | 1 | 0 | 2 | 3.0 |
-| Pinkvilla | news | 33 | 1 | 0 | 1 | 5.0 |
+| Pinkvilla | news | 34 | 1 | 0 | 1 | 5.0 |
 | Simon Willison | nl | 15 | 1 | 0 | 1 | 3.0 |
 | MIT Technology Review | mag | 9 | 1 | 0 | 1 | 4.0 |
 | Canary Media | news | 6 | 1 | 0 | 1 | 3.0 |
@@ -56,7 +56,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 760 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 221 | 0 | 0 | 0 | – |
-| Koimoi | news | 62 | 0 | 0 | 0 | – |
+| Koimoi | news | 63 | 0 | 0 | 0 | – |
 | Nature | journal | 36 | 0 | 0 | 0 | – |
 | designboom | mag | 22 | 0 | 0 | 0 | – |
 | STAT | news | 20 | 0 | 0 | 0 | – |
