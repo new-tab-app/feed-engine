@@ -1,30 +1,30 @@
 # Sources, last 7 days
 
-Updated 2026-12-29 20:56 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-29 21:53 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 86 | 25 | 0 | 25 | 3.6 |
 | TechCrunch | news | 43 | 21 | 0 | 20 | 3.7 |
 | The Verge | news | 47 | 17 | 0 | 17 | 3.8 |
-| BleepingComputer | news | 37 | 16 | 0 | 17 | 3.9 |
+| BleepingComputer | news | 37 | 16 | 0 | 16 | 3.9 |
 | YourStory | news | 77 | 15 | 0 | 15 | 3.5 |
-| The Hollywood Reporter | news | 107 | 13 | 0 | 15 | 3.5 |
-| Billboard | news | 106 | 12 | 0 | 12 | 3.3 |
+| The Hollywood Reporter | news | 111 | 13 | 0 | 14 | 3.5 |
+| Billboard | news | 108 | 12 | 0 | 12 | 3.3 |
 | Ars Technica | news | 29 | 11 | 0 | 11 | 4.0 |
 | The Better India | news | 35 | 9 | 0 | 9 | 3.7 |
 | Mongabay | news | 53 | 8 | 0 | 8 | 3.9 |
-| Universe Today | news | 19 | 8 | 0 | 8 | 3.9 |
-| Investing.com | news | 656 | 7 | 0 | 8 | 3.4 |
+| Universe Today | news | 19 | 8 | 0 | 7 | 3.7 |
+| Investing.com | news | 666 | 7 | 0 | 8 | 3.4 |
 | NDTV | news | 573 | 7 | 0 | 7 | 3.1 |
 | arXiv cs.AI | preprint | 1972 | 5 | 0 | 5 | 4.0 |
+| The Record | news | 20 | 5 | 0 | 5 | 3.8 |
 | NASA | gov | 18 | 5 | 0 | 7 | 3.3 |
 | Google Developers Blog | eng | 8 | 5 | 0 | 5 | 3.2 |
-| Deadline | news | 130 | 4 | 0 | 4 | 3.0 |
-| IGN | news | 92 | 4 | 0 | 4 | 3.8 |
-| The Record | news | 19 | 4 | 0 | 4 | 3.8 |
+| Deadline | news | 131 | 4 | 0 | 4 | 3.0 |
+| Variety | news | 125 | 4 | 0 | 4 | 3.8 |
+| IGN | news | 93 | 4 | 0 | 4 | 3.8 |
 | Foreign Affairs | mag | 9 | 4 | 0 | 4 | 4.8 |
-| Variety | news | 123 | 3 | 0 | 4 | 3.5 |
 | Kotaku | news | 53 | 3 | 0 | 3 | 3.7 |
 | Dezeen | mag | 26 | 3 | 0 | 3 | 3.0 |
 | PC Gamer | news | 62 | 2 | 0 | 2 | 3.5 |
