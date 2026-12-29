@@ -1,13 +1,13 @@
 # Sources, last 7 days
 
-Updated 2026-12-29 10:01 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-29 11:00 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 76 | 23 | 0 | 23 | 3.6 |
 | TechCrunch | news | 36 | 19 | 0 | 22 | 3.7 |
-| YourStory | news | 73 | 15 | 0 | 16 | 3.5 |
-| BleepingComputer | news | 30 | 15 | 0 | 19 | 3.9 |
+| YourStory | news | 74 | 15 | 0 | 15 | 3.5 |
+| BleepingComputer | news | 31 | 15 | 0 | 18 | 3.9 |
 | The Verge | news | 38 | 13 | 0 | 16 | 3.9 |
 | The Hollywood Reporter | news | 95 | 11 | 0 | 14 | 3.4 |
 | Billboard | news | 92 | 11 | 0 | 13 | 3.2 |
@@ -15,14 +15,14 @@ Updated 2026-12-29 10:01 UTC. Seen: new articles in the source's feed. Written: 
 | The Better India | news | 35 | 9 | 0 | 9 | 3.7 |
 | Mongabay | news | 53 | 8 | 0 | 8 | 3.9 |
 | Universe Today | news | 19 | 8 | 0 | 8 | 3.9 |
-| Investing.com | news | 570 | 7 | 0 | 9 | 3.4 |
-| NDTV | news | 510 | 7 | 0 | 7 | 3.1 |
+| Investing.com | news | 580 | 7 | 0 | 9 | 3.4 |
+| NDTV | news | 522 | 7 | 0 | 7 | 3.1 |
 | arXiv cs.AI | preprint | 1182 | 4 | 0 | 4 | 4.0 |
-| Deadline | news | 118 | 4 | 0 | 4 | 3.0 |
-| IGN | news | 76 | 4 | 0 | 4 | 3.8 |
+| Deadline | news | 120 | 4 | 0 | 4 | 3.0 |
+| IGN | news | 78 | 4 | 0 | 4 | 3.8 |
 | NASA | gov | 15 | 4 | 0 | 6 | 3.3 |
 | Google Developers Blog | eng | 6 | 4 | 0 | 4 | 3.0 |
-| Variety | news | 106 | 3 | 0 | 4 | 3.5 |
+| Variety | news | 107 | 3 | 0 | 4 | 3.5 |
 | Kotaku | news | 45 | 3 | 0 | 3 | 3.7 |
 | The Record | news | 13 | 3 | 0 | 7 | 3.9 |
 | Foreign Affairs | mag | 8 | 3 | 0 | 3 | 4.7 |
@@ -33,7 +33,7 @@ Updated 2026-12-29 10:01 UTC. Seen: new articles in the source's feed. Written: 
 | IEEE Spectrum | mag | 7 | 2 | 0 | 2 | 4.0 |
 | EFF | nl | 7 | 2 | 0 | 2 | 3.0 |
 | CNBC | news | 3 | 2 | 0 | 2 | 3.5 |
-| MarketWatch | news | 68 | 1 | 0 | 2 | 3.0 |
+| MarketWatch | news | 70 | 1 | 0 | 2 | 3.0 |
 | Pinkvilla | news | 36 | 1 | 0 | 1 | 5.0 |
 | Simon Willison | nl | 15 | 1 | 0 | 1 | 3.0 |
 | MIT Technology Review | mag | 9 | 1 | 0 | 1 | 4.0 |
@@ -55,7 +55,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 760 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 221 | 0 | 0 | 0 | – |
-| Koimoi | news | 63 | 0 | 0 | 0 | – |
+| Koimoi | news | 64 | 0 | 0 | 0 | – |
 | Nature | journal | 36 | 0 | 0 | 0 | – |
 | designboom | mag | 25 | 0 | 0 | 0 | – |
 | STAT | news | 23 | 0 | 0 | 0 | – |
