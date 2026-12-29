@@ -1,12 +1,12 @@
 # Sources, last 7 days
 
-Updated 2026-12-29 04:10 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-29 05:59 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 70 | 21 | 0 | 24 | 3.5 |
+| Inc42 | news | 70 | 21 | 0 | 23 | 3.5 |
 | TechCrunch | news | 36 | 19 | 0 | 22 | 3.7 |
-| YourStory | news | 67 | 13 | 0 | 16 | 3.4 |
+| YourStory | news | 68 | 14 | 0 | 17 | 3.4 |
 | The Verge | news | 38 | 13 | 0 | 16 | 3.9 |
 | BleepingComputer | news | 28 | 13 | 0 | 17 | 3.9 |
 | Billboard | news | 92 | 11 | 0 | 13 | 3.2 |
@@ -14,15 +14,15 @@ Updated 2026-12-29 04:10 UTC. Seen: new articles in the source's feed. Written: 
 | Ars Technica | news | 25 | 10 | 0 | 13 | 4.1 |
 | Mongabay | news | 40 | 8 | 0 | 8 | 3.9 |
 | The Better India | news | 30 | 8 | 0 | 9 | 3.8 |
-| NDTV | news | 476 | 7 | 0 | 7 | 3.1 |
-| Investing.com | news | 534 | 6 | 0 | 8 | 3.4 |
+| NDTV | news | 489 | 7 | 0 | 7 | 3.1 |
+| Investing.com | news | 542 | 6 | 0 | 8 | 3.4 |
 | Universe Today | news | 14 | 6 | 0 | 6 | 3.8 |
-| arXiv cs.AI | preprint | 1182 | 4 | 0 | 5 | 4.0 |
+| arXiv cs.AI | preprint | 1182 | 4 | 0 | 4 | 4.0 |
 | Deadline | news | 118 | 4 | 0 | 4 | 3.0 |
 | IGN | news | 76 | 4 | 0 | 4 | 3.8 |
 | NASA | gov | 15 | 4 | 0 | 6 | 3.3 |
 | Google Developers Blog | eng | 6 | 4 | 0 | 4 | 3.0 |
-| Variety | news | 102 | 3 | 0 | 4 | 3.5 |
+| Variety | news | 104 | 3 | 0 | 4 | 3.5 |
 | Kotaku | news | 45 | 3 | 0 | 3 | 3.7 |
 | The Record | news | 13 | 3 | 0 | 7 | 3.9 |
 | Foreign Affairs | mag | 8 | 3 | 0 | 4 | 4.5 |
@@ -59,7 +59,7 @@ Candidates to replace, or sources whose feed failed.
 | Koimoi | news | 62 | 0 | 0 | 0 | – |
 | Nature | journal | 36 | 0 | 0 | 0 | – |
 | designboom | mag | 22 | 0 | 0 | 0 | – |
-| STAT | news | 19 | 0 | 0 | 0 | – |
+| STAT | news | 20 | 0 | 0 | 0 | – |
 | LWN.net | news | 17 | 0 | 0 | 0 | – |
 | Artnet News | news | 17 | 0 | 0 | 0 | – |
 | Sifted | news | 9 | 0 | 0 | 0 | – |
