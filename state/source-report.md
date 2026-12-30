@@ -1,12 +1,12 @@
 # Sources, last 7 days
 
-Updated 2026-12-30 09:00 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-30 09:58 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 75 | 23 | 0 | 23 | 3.7 |
+| Inc42 | news | 76 | 23 | 0 | 23 | 3.7 |
 | TechCrunch | news | 39 | 19 | 0 | 21 | 3.7 |
-| BleepingComputer | news | 29 | 14 | 0 | 16 | 3.9 |
+| BleepingComputer | news | 30 | 15 | 0 | 17 | 3.9 |
 | The Verge | news | 34 | 13 | 0 | 17 | 3.8 |
 | The Hollywood Reporter | news | 84 | 12 | 0 | 12 | 3.5 |
 | YourStory | news | 60 | 12 | 0 | 14 | 3.4 |
@@ -17,7 +17,7 @@ Updated 2026-12-30 09:00 UTC. Seen: new articles in the source's feed. Written: 
 | Ars Technica | news | 16 | 7 | 0 | 11 | 4.0 |
 | NDTV | news | 512 | 6 | 0 | 8 | 3.1 |
 | arXiv cs.AI | preprint | 1531 | 5 | 0 | 5 | 4.0 |
-| Investing.com | news | 582 | 5 | 0 | 4 | 3.5 |
+| Investing.com | news | 587 | 5 | 0 | 4 | 3.5 |
 | NASA | gov | 14 | 5 | 0 | 5 | 3.4 |
 | Deadline | news | 109 | 4 | 0 | 4 | 3.0 |
 | IGN | news | 56 | 4 | 0 | 4 | 3.8 |
@@ -54,13 +54,13 @@ Candidates to replace, or sources whose feed failed.
 | arXiv cs.LG | preprint | 1060 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 318 | 0 | 0 | 0 | – |
 | Koimoi | news | 63 | 0 | 0 | 0 | – |
-| Pinkvilla | news | 30 | 0 | 0 | 0 | – |
+| Pinkvilla | news | 31 | 0 | 0 | 0 | – |
 | designboom | mag | 24 | 0 | 0 | 0 | – |
 | Stereogum | mag | 23 | 0 | 0 | 0 | – |
 | Artnet News | news | 18 | 0 | 0 | 0 | – |
+| STAT | news | 17 | 0 | 0 | 0 | – |
 | Inside Climate News | news | 17 | 0 | 0 | 0 | – |
 | LWN.net | news | 14 | 0 | 0 | 0 | – |
-| STAT | news | 13 | 0 | 0 | 0 | – |
 | NPR Music | news | 9 | 0 | 0 | 0 | – |
 | ServeTheHome | news | 6 | 0 | 0 | 0 | – |
 | Spaceflight Now | news | 6 | 0 | 0 | 0 | – |
