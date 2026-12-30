@@ -1,30 +1,30 @@
 # Sources, last 7 days
 
-Updated 2026-12-30 21:53 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-30 22:52 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 83 | 25 | 0 | 25 | 3.6 |
-| TechCrunch | news | 45 | 20 | 0 | 20 | 3.7 |
-| BleepingComputer | news | 34 | 16 | 0 | 16 | 3.9 |
+| TechCrunch | news | 45 | 20 | 0 | 19 | 3.7 |
+| BleepingComputer | news | 35 | 17 | 0 | 17 | 4.0 |
 | The Verge | news | 41 | 15 | 0 | 15 | 3.9 |
-| The Hollywood Reporter | news | 107 | 13 | 0 | 13 | 3.5 |
+| The Hollywood Reporter | news | 109 | 13 | 0 | 13 | 3.5 |
 | YourStory | news | 68 | 13 | 0 | 13 | 3.5 |
-| Billboard | news | 91 | 12 | 0 | 13 | 3.2 |
+| Billboard | news | 92 | 12 | 0 | 12 | 3.2 |
 | Mongabay | news | 54 | 9 | 0 | 8 | 4.0 |
 | Ars Technica | news | 20 | 9 | 0 | 9 | 4.0 |
 | The Better India | news | 33 | 8 | 0 | 8 | 3.5 |
-| Universe Today | news | 20 | 7 | 0 | 7 | 3.7 |
-| The Record | news | 19 | 7 | 0 | 7 | 3.7 |
+| The Record | news | 20 | 8 | 0 | 8 | 3.8 |
+| Universe Today | news | 20 | 7 | 0 | 6 | 3.7 |
 | arXiv cs.AI | preprint | 1847 | 6 | 0 | 6 | 4.0 |
 | NDTV | news | 576 | 6 | 0 | 6 | 3.0 |
-| Investing.com | news | 684 | 5 | 0 | 4 | 3.5 |
-| Variety | news | 110 | 5 | 0 | 5 | 3.6 |
-| IGN | news | 70 | 5 | 0 | 5 | 3.8 |
+| Investing.com | news | 693 | 5 | 0 | 4 | 3.5 |
+| Variety | news | 114 | 5 | 0 | 5 | 3.6 |
+| IGN | news | 72 | 5 | 0 | 5 | 3.8 |
 | NASA | gov | 17 | 5 | 0 | 5 | 3.4 |
 | Foreign Affairs | mag | 9 | 5 | 0 | 5 | 4.8 |
-| Deadline | news | 118 | 4 | 0 | 4 | 3.0 |
-| MarketWatch | news | 77 | 3 | 0 | 3 | 3.7 |
+| Deadline | news | 122 | 4 | 0 | 4 | 3.0 |
+| MarketWatch | news | 78 | 3 | 0 | 3 | 3.7 |
 | Kotaku | news | 54 | 3 | 0 | 3 | 3.7 |
 | Google Developers Blog | eng | 6 | 3 | 0 | 3 | 3.3 |
 | InfoQ | news | 32 | 2 | 0 | 2 | 4.0 |
