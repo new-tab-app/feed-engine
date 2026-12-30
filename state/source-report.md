@@ -1,29 +1,29 @@
 # Sources, last 7 days
 
-Updated 2026-12-30 16:58 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-30 17:54 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 82 | 25 | 0 | 25 | 3.6 |
-| TechCrunch | news | 43 | 19 | 0 | 20 | 3.7 |
-| BleepingComputer | news | 34 | 16 | 0 | 17 | 3.9 |
+| TechCrunch | news | 44 | 20 | 0 | 21 | 3.7 |
+| BleepingComputer | news | 34 | 16 | 0 | 16 | 3.9 |
 | The Verge | news | 40 | 14 | 0 | 15 | 3.9 |
-| The Hollywood Reporter | news | 92 | 13 | 0 | 13 | 3.5 |
+| The Hollywood Reporter | news | 93 | 13 | 0 | 13 | 3.5 |
 | YourStory | news | 66 | 13 | 0 | 13 | 3.5 |
-| Billboard | news | 81 | 9 | 0 | 11 | 3.2 |
+| Billboard | news | 85 | 11 | 0 | 13 | 3.2 |
 | Mongabay | news | 54 | 9 | 0 | 8 | 4.0 |
 | The Better India | news | 33 | 8 | 0 | 8 | 3.5 |
 | Ars Technica | news | 18 | 8 | 0 | 9 | 4.0 |
 | Universe Today | news | 20 | 7 | 0 | 7 | 3.7 |
 | arXiv cs.AI | preprint | 1847 | 6 | 0 | 6 | 4.0 |
-| NDTV | news | 557 | 6 | 0 | 7 | 3.1 |
+| NDTV | news | 563 | 6 | 0 | 7 | 3.1 |
 | The Record | news | 17 | 6 | 0 | 7 | 3.7 |
-| Investing.com | news | 640 | 5 | 0 | 4 | 3.5 |
-| Variety | news | 100 | 5 | 0 | 5 | 3.6 |
+| Investing.com | news | 648 | 5 | 0 | 4 | 3.5 |
+| Variety | news | 101 | 5 | 0 | 5 | 3.6 |
 | IGN | news | 65 | 5 | 0 | 5 | 3.8 |
 | NASA | gov | 17 | 5 | 0 | 5 | 3.4 |
 | Foreign Affairs | mag | 9 | 5 | 0 | 5 | 4.8 |
-| Deadline | news | 114 | 4 | 0 | 4 | 3.0 |
+| Deadline | news | 115 | 4 | 0 | 4 | 3.0 |
 | Kotaku | news | 54 | 3 | 0 | 3 | 3.7 |
 | Google Developers Blog | eng | 6 | 3 | 0 | 5 | 3.2 |
 | MarketWatch | news | 71 | 2 | 0 | 2 | 3.5 |
@@ -39,7 +39,7 @@ Updated 2026-12-30 16:58 UTC. Seen: new articles in the source's feed. Written: 
 | MIT Technology Review | mag | 9 | 1 | 0 | 1 | 4.0 |
 | Game Developer | news | 3 | 1 | 0 | 1 | 3.0 |
 | Rest of World | news | 2 | 1 | 0 | 1 | 4.0 |
-| Colossal | mag | 2 | 1 | 0 | 1 | 3.0 |
+| Colossal | mag | 2 | 1 | 0 | 0 | – |
 | Netflix TechBlog | eng | 1 | 1 | 0 | 1 | 4.0 |
 | OpenAI | lab | 1 | 1 | 0 | 0 | – |
 | Google DeepMind | lab | 1 | 1 | 0 | 1 | 4.0 |
@@ -53,7 +53,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1301 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 396 | 0 | 0 | 0 | – |
-| Koimoi | news | 66 | 0 | 0 | 0 | – |
+| Koimoi | news | 67 | 0 | 0 | 0 | – |
 | Pinkvilla | news | 36 | 0 | 0 | 0 | – |
 | Stereogum | mag | 26 | 0 | 0 | 0 | – |
 | designboom | mag | 24 | 0 | 0 | 0 | – |
