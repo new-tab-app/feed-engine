@@ -1,34 +1,34 @@
 # Sources, last 7 days
 
-Updated 2026-12-30 17:54 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-30 19:04 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 82 | 25 | 0 | 25 | 3.6 |
-| TechCrunch | news | 44 | 20 | 0 | 21 | 3.7 |
+| TechCrunch | news | 45 | 20 | 0 | 21 | 3.7 |
 | BleepingComputer | news | 34 | 16 | 0 | 16 | 3.9 |
-| The Verge | news | 40 | 14 | 0 | 15 | 3.9 |
-| The Hollywood Reporter | news | 93 | 13 | 0 | 13 | 3.5 |
-| YourStory | news | 66 | 13 | 0 | 13 | 3.5 |
-| Billboard | news | 85 | 11 | 0 | 13 | 3.2 |
+| The Verge | news | 41 | 15 | 0 | 16 | 3.9 |
+| The Hollywood Reporter | news | 98 | 13 | 0 | 13 | 3.5 |
+| YourStory | news | 68 | 13 | 0 | 13 | 3.5 |
+| Billboard | news | 87 | 12 | 0 | 14 | 3.1 |
 | Mongabay | news | 54 | 9 | 0 | 8 | 4.0 |
 | The Better India | news | 33 | 8 | 0 | 8 | 3.5 |
-| Ars Technica | news | 18 | 8 | 0 | 9 | 4.0 |
+| Ars Technica | news | 18 | 8 | 0 | 8 | 4.0 |
 | Universe Today | news | 20 | 7 | 0 | 7 | 3.7 |
+| The Record | news | 18 | 7 | 0 | 8 | 3.8 |
 | arXiv cs.AI | preprint | 1847 | 6 | 0 | 6 | 4.0 |
-| NDTV | news | 563 | 6 | 0 | 7 | 3.1 |
-| The Record | news | 17 | 6 | 0 | 7 | 3.7 |
-| Investing.com | news | 648 | 5 | 0 | 4 | 3.5 |
-| Variety | news | 101 | 5 | 0 | 5 | 3.6 |
-| IGN | news | 65 | 5 | 0 | 5 | 3.8 |
+| NDTV | news | 572 | 6 | 0 | 6 | 3.0 |
+| Investing.com | news | 655 | 5 | 0 | 4 | 3.5 |
+| Variety | news | 106 | 5 | 0 | 5 | 3.6 |
+| IGN | news | 66 | 5 | 0 | 5 | 3.8 |
 | NASA | gov | 17 | 5 | 0 | 5 | 3.4 |
 | Foreign Affairs | mag | 9 | 5 | 0 | 5 | 4.8 |
-| Deadline | news | 115 | 4 | 0 | 4 | 3.0 |
+| Deadline | news | 116 | 4 | 0 | 4 | 3.0 |
 | Kotaku | news | 54 | 3 | 0 | 3 | 3.7 |
 | Google Developers Blog | eng | 6 | 3 | 0 | 5 | 3.2 |
-| MarketWatch | news | 71 | 2 | 0 | 2 | 3.5 |
+| MarketWatch | news | 73 | 2 | 0 | 2 | 3.5 |
 | InfoQ | news | 32 | 2 | 0 | 2 | 4.0 |
-| Dezeen | mag | 23 | 2 | 0 | 3 | 3.0 |
+| Dezeen | mag | 23 | 2 | 0 | 2 | 3.0 |
 | IEEE Spectrum | mag | 9 | 2 | 0 | 2 | 4.0 |
 | EFF | nl | 8 | 2 | 0 | 2 | 3.0 |
 | CNBC | news | 4 | 2 | 0 | 2 | 3.5 |
