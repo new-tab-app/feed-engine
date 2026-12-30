@@ -1,29 +1,29 @@
 # Sources, last 7 days
 
-Updated 2026-12-30 07:23 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-30 09:00 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 74 | 23 | 0 | 23 | 3.7 |
+| Inc42 | news | 75 | 23 | 0 | 23 | 3.7 |
 | TechCrunch | news | 39 | 19 | 0 | 21 | 3.7 |
+| BleepingComputer | news | 29 | 14 | 0 | 16 | 3.9 |
 | The Verge | news | 34 | 13 | 0 | 17 | 3.8 |
-| BleepingComputer | news | 28 | 13 | 0 | 16 | 3.9 |
 | The Hollywood Reporter | news | 84 | 12 | 0 | 12 | 3.5 |
 | YourStory | news | 60 | 12 | 0 | 14 | 3.4 |
 | Billboard | news | 77 | 9 | 0 | 11 | 3.2 |
 | Mongabay | news | 54 | 9 | 0 | 9 | 3.9 |
-| The Better India | news | 33 | 8 | 0 | 9 | 3.6 |
+| The Better India | news | 33 | 8 | 0 | 8 | 3.5 |
 | Universe Today | news | 20 | 7 | 0 | 7 | 3.7 |
 | Ars Technica | news | 16 | 7 | 0 | 11 | 4.0 |
-| NDTV | news | 499 | 6 | 0 | 8 | 3.1 |
+| NDTV | news | 512 | 6 | 0 | 8 | 3.1 |
 | arXiv cs.AI | preprint | 1531 | 5 | 0 | 5 | 4.0 |
-| Investing.com | news | 572 | 5 | 0 | 4 | 3.5 |
+| Investing.com | news | 582 | 5 | 0 | 4 | 3.5 |
 | NASA | gov | 14 | 5 | 0 | 5 | 3.4 |
 | Deadline | news | 109 | 4 | 0 | 4 | 3.0 |
-| IGN | news | 55 | 4 | 0 | 4 | 3.8 |
+| IGN | news | 56 | 4 | 0 | 4 | 3.8 |
 | The Record | news | 15 | 4 | 0 | 5 | 3.8 |
 | Foreign Affairs | mag | 7 | 4 | 0 | 4 | 4.8 |
-| Variety | news | 90 | 3 | 0 | 3 | 3.7 |
+| Variety | news | 92 | 3 | 0 | 3 | 3.7 |
 | Kotaku | news | 43 | 3 | 0 | 3 | 3.7 |
 | Google Developers Blog | eng | 5 | 3 | 0 | 5 | 3.2 |
 | MarketWatch | news | 60 | 2 | 0 | 2 | 3.5 |
@@ -44,9 +44,8 @@ Updated 2026-12-30 07:23 UTC. Seen: new articles in the source's feed. Written: 
 | Google DeepMind | lab | 1 | 1 | 0 | 1 | 4.0 |
 | Rest of World | news | 1 | 1 | 0 | 1 | 4.0 |
 | Nielsen Norman Group | mag | 1 | 1 | 0 | 1 | 3.0 |
-| Canary Media | news | 5 | 0 | 0 | 1 | 3.0 |
 
-## Nothing written (83)
+## Nothing written (84)
 
 Candidates to replace, or sources whose feed failed.
 
@@ -54,7 +53,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1060 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 318 | 0 | 0 | 0 | – |
-| Koimoi | news | 61 | 0 | 0 | 0 | – |
+| Koimoi | news | 63 | 0 | 0 | 0 | – |
 | Pinkvilla | news | 30 | 0 | 0 | 0 | – |
 | designboom | mag | 24 | 0 | 0 | 0 | – |
 | Stereogum | mag | 23 | 0 | 0 | 0 | – |
@@ -65,6 +64,7 @@ Candidates to replace, or sources whose feed failed.
 | NPR Music | news | 9 | 0 | 0 | 0 | – |
 | ServeTheHome | news | 6 | 0 | 0 | 0 | – |
 | Spaceflight Now | news | 6 | 0 | 0 | 0 | – |
+| Canary Media | news | 5 | 0 | 0 | 0 | – |
 | Schneier on Security | nl | 4 | 0 | 0 | 0 | – |
 | Sifted | news | 4 | 0 | 0 | 0 | – |
 | Science News | news | 3 | 0 | 0 | 0 | – |
