@@ -1,14 +1,14 @@
 # Sources, last 7 days
 
-Updated 2026-12-30 22:52 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-30 23:47 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 83 | 25 | 0 | 25 | 3.6 |
 | TechCrunch | news | 45 | 20 | 0 | 19 | 3.7 |
 | BleepingComputer | news | 35 | 17 | 0 | 17 | 4.0 |
-| The Verge | news | 41 | 15 | 0 | 15 | 3.9 |
-| The Hollywood Reporter | news | 109 | 13 | 0 | 13 | 3.5 |
+| The Verge | news | 42 | 16 | 0 | 16 | 3.9 |
+| The Hollywood Reporter | news | 110 | 13 | 0 | 13 | 3.5 |
 | YourStory | news | 68 | 13 | 0 | 13 | 3.5 |
 | Billboard | news | 92 | 12 | 0 | 12 | 3.2 |
 | Mongabay | news | 54 | 9 | 0 | 8 | 4.0 |
@@ -17,21 +17,21 @@ Updated 2026-12-30 22:52 UTC. Seen: new articles in the source's feed. Written: 
 | The Record | news | 20 | 8 | 0 | 8 | 3.8 |
 | Universe Today | news | 20 | 7 | 0 | 6 | 3.7 |
 | arXiv cs.AI | preprint | 1847 | 6 | 0 | 6 | 4.0 |
-| NDTV | news | 576 | 6 | 0 | 6 | 3.0 |
-| Investing.com | news | 693 | 5 | 0 | 4 | 3.5 |
-| Variety | news | 114 | 5 | 0 | 5 | 3.6 |
+| NDTV | news | 578 | 6 | 0 | 6 | 3.0 |
+| Investing.com | news | 703 | 5 | 0 | 4 | 3.5 |
+| Variety | news | 117 | 5 | 0 | 5 | 3.6 |
 | IGN | news | 72 | 5 | 0 | 5 | 3.8 |
 | NASA | gov | 17 | 5 | 0 | 5 | 3.4 |
 | Foreign Affairs | mag | 9 | 5 | 0 | 5 | 4.8 |
-| Deadline | news | 122 | 4 | 0 | 4 | 3.0 |
+| Deadline | news | 123 | 4 | 0 | 4 | 3.0 |
 | MarketWatch | news | 78 | 3 | 0 | 3 | 3.7 |
 | Kotaku | news | 54 | 3 | 0 | 3 | 3.7 |
+| CNBC | news | 7 | 3 | 0 | 3 | 3.7 |
 | Google Developers Blog | eng | 6 | 3 | 0 | 3 | 3.3 |
 | InfoQ | news | 32 | 2 | 0 | 2 | 4.0 |
 | Dezeen | mag | 23 | 2 | 0 | 2 | 3.0 |
 | IEEE Spectrum | mag | 9 | 2 | 0 | 2 | 4.0 |
 | EFF | nl | 8 | 2 | 0 | 2 | 3.0 |
-| CNBC | news | 6 | 2 | 0 | 2 | 3.5 |
 | PC Gamer | news | 60 | 1 | 0 | 1 | 3.0 |
 | IndieWire | news | 23 | 1 | 0 | 1 | 3.0 |
 | Simon Willison | nl | 12 | 1 | 0 | 1 | 3.0 |
