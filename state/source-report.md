@@ -1,50 +1,50 @@
 # Sources, last 7 days
 
-Updated 2026-12-29 23:48 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-30 01:16 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 86 | 25 | 0 | 25 | 3.6 |
-| TechCrunch | news | 44 | 21 | 0 | 20 | 3.7 |
-| The Verge | news | 49 | 17 | 0 | 17 | 3.8 |
-| BleepingComputer | news | 37 | 16 | 0 | 16 | 3.9 |
-| YourStory | news | 77 | 15 | 0 | 15 | 3.5 |
-| The Hollywood Reporter | news | 116 | 13 | 0 | 13 | 3.5 |
-| Billboard | news | 109 | 12 | 0 | 12 | 3.3 |
-| Ars Technica | news | 29 | 11 | 0 | 11 | 4.0 |
-| The Better India | news | 35 | 9 | 0 | 9 | 3.7 |
-| Mongabay | news | 53 | 8 | 0 | 8 | 3.9 |
-| Universe Today | news | 19 | 8 | 0 | 7 | 3.7 |
-| Investing.com | news | 684 | 7 | 0 | 6 | 3.3 |
-| NDTV | news | 573 | 7 | 0 | 7 | 3.1 |
-| arXiv cs.AI | preprint | 1972 | 5 | 0 | 5 | 4.0 |
-| The Record | news | 20 | 5 | 0 | 5 | 3.8 |
-| NASA | gov | 18 | 5 | 0 | 5 | 3.4 |
-| Google Developers Blog | eng | 8 | 5 | 0 | 5 | 3.2 |
-| Deadline | news | 136 | 4 | 0 | 4 | 3.0 |
-| Variety | news | 126 | 4 | 0 | 4 | 3.8 |
-| IGN | news | 94 | 4 | 0 | 4 | 3.8 |
-| Foreign Affairs | mag | 9 | 4 | 0 | 4 | 4.8 |
-| Kotaku | news | 53 | 3 | 0 | 3 | 3.7 |
-| Dezeen | mag | 26 | 3 | 0 | 3 | 3.0 |
-| MarketWatch | news | 86 | 2 | 0 | 2 | 3.5 |
-| PC Gamer | news | 62 | 2 | 0 | 2 | 3.5 |
-| InfoQ | news | 33 | 2 | 0 | 2 | 4.0 |
-| IndieWire | news | 28 | 2 | 0 | 2 | 3.0 |
-| EFF | nl | 9 | 2 | 0 | 2 | 3.0 |
-| IEEE Spectrum | mag | 8 | 2 | 0 | 2 | 4.0 |
+| Inc42 | news | 70 | 21 | 0 | 24 | 3.6 |
+| TechCrunch | news | 39 | 19 | 0 | 21 | 3.7 |
+| The Verge | news | 34 | 13 | 0 | 17 | 3.8 |
+| BleepingComputer | news | 28 | 13 | 0 | 16 | 3.9 |
+| The Hollywood Reporter | news | 82 | 12 | 0 | 13 | 3.5 |
+| YourStory | news | 58 | 12 | 0 | 15 | 3.5 |
+| Billboard | news | 74 | 9 | 0 | 12 | 3.3 |
+| Mongabay | news | 42 | 7 | 0 | 8 | 3.9 |
+| The Better India | news | 30 | 7 | 0 | 9 | 3.7 |
+| Ars Technica | news | 16 | 7 | 0 | 11 | 4.0 |
+| Universe Today | news | 15 | 7 | 0 | 7 | 3.7 |
+| NDTV | news | 479 | 6 | 0 | 8 | 3.1 |
+| arXiv cs.AI | preprint | 1531 | 5 | 0 | 5 | 4.0 |
+| Investing.com | news | 534 | 5 | 0 | 6 | 3.3 |
+| NASA | gov | 14 | 5 | 0 | 5 | 3.4 |
+| Deadline | news | 108 | 4 | 0 | 4 | 3.0 |
+| IGN | news | 55 | 4 | 0 | 4 | 3.8 |
+| The Record | news | 15 | 4 | 0 | 5 | 3.8 |
+| Foreign Affairs | mag | 7 | 4 | 0 | 4 | 4.8 |
+| Variety | news | 88 | 3 | 0 | 4 | 3.8 |
+| Kotaku | news | 43 | 3 | 0 | 3 | 3.7 |
+| Google Developers Blog | eng | 5 | 3 | 0 | 5 | 3.2 |
+| MarketWatch | news | 60 | 2 | 0 | 2 | 3.5 |
+| InfoQ | news | 28 | 2 | 0 | 2 | 4.0 |
+| Dezeen | mag | 20 | 2 | 0 | 3 | 3.0 |
+| EFF | nl | 7 | 2 | 0 | 2 | 3.0 |
+| IEEE Spectrum | mag | 6 | 2 | 0 | 2 | 4.0 |
 | CNBC | news | 4 | 2 | 0 | 2 | 3.5 |
-| Pinkvilla | news | 38 | 1 | 0 | 1 | 5.0 |
-| Simon Willison | nl | 15 | 1 | 0 | 1 | 3.0 |
-| MIT Technology Review | mag | 11 | 1 | 0 | 1 | 4.0 |
-| Canary Media | news | 8 | 1 | 0 | 1 | 3.0 |
-| Colossal | mag | 5 | 1 | 0 | 1 | 3.0 |
-| OpenAI | lab | 2 | 1 | 0 | 1 | 5.0 |
-| Rest of World | news | 2 | 1 | 0 | 1 | 4.0 |
+| PC Gamer | news | 51 | 1 | 0 | 2 | 3.5 |
+| IndieWire | news | 20 | 1 | 0 | 2 | 3.0 |
+| Simon Willison | nl | 9 | 1 | 0 | 1 | 3.0 |
+| MIT Technology Review | mag | 6 | 1 | 0 | 1 | 4.0 |
 | Game Developer | news | 2 | 1 | 0 | 1 | 3.0 |
+| Colossal | mag | 2 | 1 | 0 | 1 | 3.0 |
 | Netflix TechBlog | eng | 1 | 1 | 0 | 1 | 4.0 |
+| OpenAI | lab | 1 | 1 | 0 | 0 | – |
 | Google DeepMind | lab | 1 | 1 | 0 | 1 | 4.0 |
+| Rest of World | news | 1 | 1 | 0 | 1 | 4.0 |
 | Nielsen Norman Group | mag | 1 | 1 | 0 | 1 | 3.0 |
+| Pinkvilla | news | 29 | 0 | 0 | 1 | 5.0 |
+| Canary Media | news | 5 | 0 | 0 | 1 | 3.0 |
 
 ## Nothing written (83)
 
@@ -52,38 +52,33 @@ Candidates to replace, or sources whose feed failed.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| arXiv cs.LG | preprint | 1341 | 0 | 0 | 0 | – |
-| arXiv cs.CL | preprint | 381 | 0 | 0 | 0 | – |
-| Koimoi | news | 69 | 0 | 0 | 0 | – |
-| Nature | journal | 36 | 0 | 0 | 0 | – |
-| Stereogum | mag | 26 | 0 | 0 | 0 | – |
-| designboom | mag | 25 | 0 | 0 | 0 | – |
-| STAT | news | 23 | 0 | 0 | 0 | – |
-| LWN.net | news | 19 | 0 | 0 | 0 | – |
-| Artnet News | news | 17 | 0 | 0 | 0 | – |
-| Inside Climate News | news | 16 | 0 | 0 | 0 | – |
-| Sifted | news | 10 | 0 | 0 | 0 | – |
-| The Art Newspaper | news | 10 | 0 | 0 | 0 | – |
-| NPR Music | news | 8 | 0 | 0 | 0 | – |
-| ServeTheHome | news | 7 | 0 | 0 | 0 | – |
+| arXiv cs.LG | preprint | 1060 | 0 | 0 | 0 | – |
+| arXiv cs.CL | preprint | 318 | 0 | 0 | 0 | – |
+| Koimoi | news | 61 | 0 | 0 | 0 | – |
+| Stereogum | mag | 23 | 0 | 0 | 0 | – |
+| designboom | mag | 21 | 0 | 0 | 0 | – |
+| Inside Climate News | news | 15 | 0 | 0 | 0 | – |
+| LWN.net | news | 14 | 0 | 0 | 0 | – |
+| STAT | news | 13 | 0 | 0 | 0 | – |
+| Artnet News | news | 12 | 0 | 0 | 0 | – |
+| The Art Newspaper | news | 8 | 0 | 0 | 0 | – |
+| NPR Music | news | 7 | 0 | 0 | 0 | – |
+| ServeTheHome | news | 6 | 0 | 0 | 0 | – |
 | Spaceflight Now | news | 6 | 0 | 0 | 0 | – |
-| Schneier on Security | nl | 5 | 0 | 0 | 0 | – |
-| Science News | news | 4 | 0 | 0 | 0 | – |
-| NASASpaceFlight | news | 4 | 0 | 0 | 0 | – |
+| Schneier on Security | nl | 4 | 0 | 0 | 0 | – |
+| Sifted | news | 4 | 0 | 0 | 0 | – |
+| Science News | news | 3 | 0 | 0 | 0 | – |
+| NASASpaceFlight | news | 3 | 0 | 0 | 0 | – |
 | GitHub Blog | eng | 2 | 0 | 0 | 0 | – |
-| Kubernetes Blog | eng | 2 | 0 | 0 | 0 | – |
-| In the Pipeline | nl | 2 | 0 | 0 | 0 | – |
-| Yale Environment 360 | mag | 2 | 0 | 0 | 0 | – |
 | Meta Engineering | eng | 1 | 0 | 0 | 0 | – |
 | Cloudflare Blog | eng | 1 | 0 | 0 | 0 | – |
 | Android Developers Blog | eng | 1 | 0 | 0 | 0 | – |
 | Rust Blog | eng | 1 | 0 | 0 | 0 | – |
-| The Pragmatic Engineer | nl | 1 | 0 | 0 | 0 | – |
-| Google Research | lab | 1 | 0 | 0 | 0 | – |
-| Quanta Magazine | mag | 1 | 0 | 0 | 0 | – |
-| Knowable Magazine | mag | 1 | 0 | 0 | 0 | – |
+| Kubernetes Blog | eng | 1 | 0 | 0 | 0 | – |
 | The Conversation | mag | 1 | 0 | 0 | 0 | – |
+| In the Pipeline | nl | 1 | 0 | 0 | 0 | – |
 | Smashing Magazine | mag | 1 | 0 | 0 | 0 | – |
+| Yale Environment 360 | mag | 1 | 0 | 0 | 0 | – |
 | AWS News Blog | eng | 0 | 0 | 0 | 0 | – |
 | Stripe Blog | eng | 0 | 0 | 0 | 0 | – |
 | Figma Blog | eng | 0 | 0 | 0 | 0 | – |
@@ -94,6 +89,8 @@ Candidates to replace, or sources whose feed failed.
 | Go Blog | eng | 0 | 0 | 0 | 0 | – |
 | Martin Fowler | nl | 0 | 0 | 0 | 0 | – |
 | Julia Evans | nl | 0 | 0 | 0 | 0 | – |
+| The Pragmatic Engineer | nl | 0 | 0 | 0 | 0 | – |
+| Google Research | lab | 0 | 0 | 0 | 0 | – |
 | Microsoft Research | lab | 0 | 0 | 0 | 0 | – |
 | NVIDIA Technical Blog | lab | 0 | 0 | 0 | 0 | – |
 | Hugging Face | lab | 0 | 0 | 0 | 0 | – |
@@ -107,6 +104,9 @@ Candidates to replace, or sources whose feed failed.
 | PortSwigger Research | lab | 0 | 0 | 0 | 0 | – |
 | SemiAnalysis | nl | 0 | 0 | 0 | 0 | – |
 | Chips and Cheese | mag | 0 | 0 | 0 | 0 | – |
+| Quanta Magazine | mag | 0 | 0 | 0 | 0 | – |
+| Nature | journal | 0 | 0 | 0 | 0 | – |
+| Knowable Magazine | mag | 0 | 0 | 0 | 0 | – |
 | SpaceNews | news | 0 | 0 | 0 | 0 | – |
 | World Health Organization | gov | 0 | 0 | 0 | 0 | – |
 | Carbon Brief | news | 0 | 0 | 0 | 0 | – |
