@@ -1,23 +1,23 @@
 # Sources, last 7 days
 
-Updated 2026-12-30 06:02 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-30 07:23 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 73 | 22 | 0 | 23 | 3.6 |
+| Inc42 | news | 74 | 23 | 0 | 23 | 3.7 |
 | TechCrunch | news | 39 | 19 | 0 | 21 | 3.7 |
 | The Verge | news | 34 | 13 | 0 | 17 | 3.8 |
 | BleepingComputer | news | 28 | 13 | 0 | 16 | 3.9 |
 | The Hollywood Reporter | news | 84 | 12 | 0 | 12 | 3.5 |
 | YourStory | news | 60 | 12 | 0 | 14 | 3.4 |
-| Billboard | news | 76 | 9 | 0 | 11 | 3.2 |
+| Billboard | news | 77 | 9 | 0 | 11 | 3.2 |
 | Mongabay | news | 54 | 9 | 0 | 9 | 3.9 |
-| The Better India | news | 33 | 8 | 0 | 10 | 3.6 |
+| The Better India | news | 33 | 8 | 0 | 9 | 3.6 |
 | Universe Today | news | 20 | 7 | 0 | 7 | 3.7 |
 | Ars Technica | news | 16 | 7 | 0 | 11 | 4.0 |
-| NDTV | news | 495 | 6 | 0 | 8 | 3.1 |
+| NDTV | news | 499 | 6 | 0 | 8 | 3.1 |
 | arXiv cs.AI | preprint | 1531 | 5 | 0 | 5 | 4.0 |
-| Investing.com | news | 564 | 5 | 0 | 4 | 3.5 |
+| Investing.com | news | 572 | 5 | 0 | 4 | 3.5 |
 | NASA | gov | 14 | 5 | 0 | 5 | 3.4 |
 | Deadline | news | 109 | 4 | 0 | 4 | 3.0 |
 | IGN | news | 55 | 4 | 0 | 4 | 3.8 |
@@ -55,7 +55,7 @@ Candidates to replace, or sources whose feed failed.
 | arXiv cs.LG | preprint | 1060 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 318 | 0 | 0 | 0 | – |
 | Koimoi | news | 61 | 0 | 0 | 0 | – |
-| Pinkvilla | news | 29 | 0 | 0 | 0 | – |
+| Pinkvilla | news | 30 | 0 | 0 | 0 | – |
 | designboom | mag | 24 | 0 | 0 | 0 | – |
 | Stereogum | mag | 23 | 0 | 0 | 0 | – |
 | Artnet News | news | 18 | 0 | 0 | 0 | – |
