@@ -1,29 +1,29 @@
 # Sources, last 7 days
 
-Updated 2026-12-31 20:52 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-31 21:50 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 77 | 25 | 0 | 25 | 3.7 |
 | TechCrunch | news | 44 | 19 | 0 | 19 | 3.8 |
-| BleepingComputer | news | 34 | 16 | 0 | 16 | 4.0 |
-| The Hollywood Reporter | news | 115 | 13 | 0 | 13 | 3.5 |
+| BleepingComputer | news | 35 | 17 | 0 | 17 | 4.0 |
+| The Hollywood Reporter | news | 118 | 13 | 0 | 13 | 3.5 |
 | The Verge | news | 38 | 13 | 0 | 13 | 3.8 |
 | The Record | news | 22 | 12 | 0 | 12 | 3.8 |
-| Billboard | news | 88 | 10 | 0 | 11 | 3.2 |
+| Billboard | news | 91 | 10 | 0 | 11 | 3.2 |
+| Mongabay | news | 71 | 10 | 0 | 8 | 4.0 |
 | YourStory | news | 55 | 9 | 0 | 9 | 3.7 |
-| Mongabay | news | 59 | 8 | 0 | 7 | 4.1 |
+| Universe Today | news | 22 | 9 | 0 | 9 | 3.7 |
 | Ars Technica | news | 18 | 8 | 0 | 8 | 4.0 |
-| Investing.com | news | 716 | 7 | 0 | 7 | 3.4 |
-| Variety | news | 129 | 7 | 0 | 7 | 3.4 |
-| The Better India | news | 35 | 7 | 0 | 6 | 3.5 |
-| Universe Today | news | 18 | 7 | 0 | 7 | 3.7 |
-| NDTV | news | 570 | 5 | 0 | 6 | 3.0 |
+| Investing.com | news | 726 | 7 | 0 | 7 | 3.4 |
+| Variety | news | 131 | 7 | 0 | 7 | 3.4 |
+| The Better India | news | 40 | 7 | 0 | 6 | 3.5 |
+| NDTV | news | 571 | 5 | 0 | 6 | 3.0 |
 | NASA | gov | 20 | 5 | 0 | 5 | 3.2 |
 | Foreign Affairs | mag | 8 | 5 | 0 | 5 | 4.8 |
 | arXiv cs.AI | preprint | 1736 | 4 | 0 | 4 | 4.0 |
-| IGN | news | 74 | 4 | 0 | 4 | 4.0 |
-| Deadline | news | 111 | 3 | 0 | 3 | 3.0 |
+| IGN | news | 76 | 4 | 0 | 4 | 4.0 |
+| Deadline | news | 113 | 3 | 0 | 3 | 3.0 |
 | Kotaku | news | 55 | 3 | 0 | 3 | 3.7 |
 | Google Developers Blog | eng | 6 | 3 | 0 | 3 | 3.7 |
 | MarketWatch | news | 79 | 2 | 0 | 2 | 4.0 |
@@ -34,7 +34,7 @@ Updated 2026-12-31 20:52 UTC. Seen: new articles in the source's feed. Written: 
 | PC Gamer | news | 60 | 1 | 0 | 1 | 3.0 |
 | IndieWire | news | 25 | 1 | 0 | 1 | 3.0 |
 | Dezeen | mag | 22 | 1 | 0 | 1 | 3.0 |
-| The Art Newspaper | news | 13 | 1 | 0 | 1 | 4.0 |
+| The Art Newspaper | news | 16 | 1 | 0 | 1 | 4.0 |
 | Simon Willison | nl | 11 | 1 | 0 | 1 | 3.0 |
 | MIT Technology Review | mag | 9 | 1 | 0 | 1 | 4.0 |
 | NASASpaceFlight | news | 5 | 1 | 0 | 1 | 3.0 |
@@ -53,22 +53,22 @@ Candidates to replace, or sources whose feed failed.
 | arXiv cs.CL | preprint | 414 | 0 | 0 | 0 | – |
 | Koimoi | news | 60 | 0 | 0 | 0 | – |
 | Pinkvilla | news | 36 | 0 | 0 | 0 | – |
+| designboom | mag | 28 | 0 | 0 | 0 | – |
 | Stereogum | mag | 27 | 0 | 0 | 0 | – |
-| designboom | mag | 25 | 0 | 0 | 0 | – |
+| Artnet News | news | 19 | 0 | 0 | 0 | – |
 | STAT | news | 17 | 0 | 0 | 0 | – |
-| Artnet News | news | 17 | 0 | 0 | 0 | – |
-| Inside Climate News | news | 15 | 0 | 0 | 0 | – |
+| Inside Climate News | news | 16 | 0 | 0 | 0 | – |
 | LWN.net | news | 13 | 0 | 0 | 0 | – |
-| NPR Music | news | 10 | 0 | 0 | 0 | – |
+| NPR Music | news | 12 | 0 | 0 | 0 | – |
 | ServeTheHome | news | 7 | 0 | 0 | 0 | – |
 | Canary Media | news | 7 | 0 | 0 | 0 | – |
 | Spaceflight Now | news | 6 | 0 | 0 | 0 | – |
 | Science News | news | 4 | 0 | 0 | 0 | – |
+| Sifted | news | 4 | 0 | 0 | 0 | – |
 | GitHub Blog | eng | 3 | 0 | 0 | 0 | – |
 | Schneier on Security | nl | 3 | 0 | 0 | 0 | – |
 | Game Developer | news | 2 | 0 | 0 | 0 | – |
 | Yale Environment 360 | mag | 2 | 0 | 0 | 0 | – |
-| Sifted | news | 2 | 0 | 0 | 0 | – |
 | Meta Engineering | eng | 1 | 0 | 0 | 0 | – |
 | Android Developers Blog | eng | 1 | 0 | 0 | 0 | – |
 | Kubernetes Blog | eng | 1 | 0 | 0 | 0 | – |
