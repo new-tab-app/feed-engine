@@ -1,38 +1,38 @@
 # Sources, last 7 days
 
-Updated 2026-12-31 10:58 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-31 11:54 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 72 | 24 | 0 | 25 | 3.6 |
+| Inc42 | news | 75 | 25 | 0 | 26 | 3.7 |
 | TechCrunch | news | 39 | 16 | 0 | 19 | 3.7 |
 | BleepingComputer | news | 31 | 15 | 0 | 17 | 4.0 |
-| The Verge | news | 34 | 12 | 0 | 15 | 3.9 |
+| The Verge | news | 34 | 12 | 0 | 14 | 3.9 |
 | The Hollywood Reporter | news | 101 | 11 | 0 | 12 | 3.5 |
 | Billboard | news | 81 | 9 | 0 | 13 | 3.2 |
-| YourStory | news | 54 | 9 | 0 | 12 | 3.5 |
+| YourStory | news | 55 | 9 | 0 | 12 | 3.5 |
 | The Record | news | 19 | 9 | 0 | 9 | 3.9 |
 | Mongabay | news | 59 | 8 | 0 | 8 | 4.1 |
 | Ars Technica | news | 16 | 8 | 0 | 9 | 4.0 |
+| Variety | news | 112 | 7 | 0 | 7 | 3.4 |
 | The Better India | news | 35 | 7 | 0 | 7 | 3.6 |
 | Universe Today | news | 18 | 7 | 0 | 7 | 3.7 |
-| Investing.com | news | 638 | 6 | 0 | 6 | 3.5 |
-| Variety | news | 110 | 6 | 0 | 6 | 3.5 |
-| NDTV | news | 538 | 5 | 0 | 6 | 3.0 |
+| Investing.com | news | 647 | 6 | 0 | 6 | 3.5 |
+| NDTV | news | 543 | 5 | 0 | 6 | 3.0 |
 | arXiv cs.AI | preprint | 1442 | 4 | 0 | 4 | 4.0 |
 | NASA | gov | 14 | 4 | 0 | 4 | 3.3 |
 | Foreign Affairs | mag | 7 | 4 | 0 | 4 | 4.8 |
 | Deadline | news | 104 | 3 | 0 | 4 | 3.0 |
-| IGN | news | 64 | 3 | 0 | 4 | 4.0 |
+| IGN | news | 67 | 3 | 0 | 4 | 4.0 |
 | Kotaku | news | 45 | 3 | 0 | 3 | 3.7 |
-| MarketWatch | news | 63 | 2 | 0 | 3 | 3.7 |
+| MarketWatch | news | 64 | 2 | 0 | 3 | 3.7 |
 | InfoQ | news | 25 | 2 | 0 | 2 | 4.0 |
 | IEEE Spectrum | mag | 8 | 2 | 0 | 2 | 4.0 |
 | EFF | nl | 8 | 2 | 0 | 2 | 3.0 |
 | CNBC | news | 6 | 2 | 0 | 3 | 3.7 |
 | Google Developers Blog | eng | 4 | 2 | 0 | 3 | 3.3 |
 | PC Gamer | news | 57 | 1 | 0 | 1 | 3.0 |
-| Dezeen | mag | 19 | 1 | 0 | 2 | 3.0 |
+| Dezeen | mag | 19 | 1 | 0 | 1 | 3.0 |
 | IndieWire | news | 19 | 1 | 0 | 1 | 3.0 |
 | The Art Newspaper | news | 13 | 1 | 0 | 1 | 4.0 |
 | Simon Willison | nl | 11 | 1 | 0 | 1 | 3.0 |
@@ -52,8 +52,8 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1047 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 314 | 0 | 0 | 0 | – |
-| Koimoi | news | 57 | 0 | 0 | 0 | – |
-| Pinkvilla | news | 34 | 0 | 0 | 0 | – |
+| Koimoi | news | 58 | 0 | 0 | 0 | – |
+| Pinkvilla | news | 35 | 0 | 0 | 0 | – |
 | designboom | mag | 25 | 0 | 0 | 0 | – |
 | Stereogum | mag | 22 | 0 | 0 | 0 | – |
 | STAT | news | 17 | 0 | 0 | 0 | – |
