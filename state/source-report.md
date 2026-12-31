@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2026-12-31 02:11 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-31 03:01 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -14,7 +14,7 @@ Updated 2026-12-31 02:11 UTC. Seen: new articles in the source's feed. Written: 
 | Mongabay | news | 59 | 8 | 0 | 8 | 4.1 |
 | The Record | news | 18 | 8 | 0 | 8 | 3.8 |
 | Ars Technica | news | 16 | 8 | 0 | 9 | 4.0 |
-| The Better India | news | 35 | 7 | 0 | 8 | 3.5 |
+| The Better India | news | 35 | 7 | 0 | 7 | 3.6 |
 | Universe Today | news | 18 | 7 | 0 | 7 | 3.7 |
 | NDTV | news | 494 | 5 | 0 | 6 | 3.0 |
 | Variety | news | 105 | 5 | 0 | 5 | 3.6 |
