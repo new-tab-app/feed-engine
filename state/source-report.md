@@ -1,31 +1,31 @@
 # Sources, last 7 days
 
-Updated 2026-12-31 09:59 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-31 10:58 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 71 | 23 | 0 | 25 | 3.7 |
+| Inc42 | news | 72 | 24 | 0 | 25 | 3.6 |
 | TechCrunch | news | 39 | 16 | 0 | 19 | 3.7 |
 | BleepingComputer | news | 31 | 15 | 0 | 17 | 4.0 |
-| The Verge | news | 34 | 12 | 0 | 16 | 3.9 |
+| The Verge | news | 34 | 12 | 0 | 15 | 3.9 |
 | The Hollywood Reporter | news | 101 | 11 | 0 | 12 | 3.5 |
 | Billboard | news | 81 | 9 | 0 | 13 | 3.2 |
 | YourStory | news | 54 | 9 | 0 | 12 | 3.5 |
+| The Record | news | 19 | 9 | 0 | 9 | 3.9 |
 | Mongabay | news | 59 | 8 | 0 | 8 | 4.1 |
-| The Record | news | 18 | 8 | 0 | 8 | 3.8 |
 | Ars Technica | news | 16 | 8 | 0 | 9 | 4.0 |
 | The Better India | news | 35 | 7 | 0 | 7 | 3.6 |
 | Universe Today | news | 18 | 7 | 0 | 7 | 3.7 |
-| Investing.com | news | 629 | 6 | 0 | 6 | 3.5 |
+| Investing.com | news | 638 | 6 | 0 | 6 | 3.5 |
 | Variety | news | 110 | 6 | 0 | 6 | 3.5 |
-| NDTV | news | 536 | 5 | 0 | 6 | 3.0 |
+| NDTV | news | 538 | 5 | 0 | 6 | 3.0 |
 | arXiv cs.AI | preprint | 1442 | 4 | 0 | 4 | 4.0 |
-| NASA | gov | 14 | 4 | 0 | 5 | 3.4 |
+| NASA | gov | 14 | 4 | 0 | 4 | 3.3 |
 | Foreign Affairs | mag | 7 | 4 | 0 | 4 | 4.8 |
 | Deadline | news | 104 | 3 | 0 | 4 | 3.0 |
 | IGN | news | 64 | 3 | 0 | 4 | 4.0 |
 | Kotaku | news | 45 | 3 | 0 | 3 | 3.7 |
-| MarketWatch | news | 61 | 2 | 0 | 3 | 3.7 |
+| MarketWatch | news | 63 | 2 | 0 | 3 | 3.7 |
 | InfoQ | news | 25 | 2 | 0 | 2 | 4.0 |
 | IEEE Spectrum | mag | 8 | 2 | 0 | 2 | 4.0 |
 | EFF | nl | 8 | 2 | 0 | 2 | 3.0 |
@@ -52,7 +52,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1047 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 314 | 0 | 0 | 0 | – |
-| Koimoi | news | 56 | 0 | 0 | 0 | – |
+| Koimoi | news | 57 | 0 | 0 | 0 | – |
 | Pinkvilla | news | 34 | 0 | 0 | 0 | – |
 | designboom | mag | 25 | 0 | 0 | 0 | – |
 | Stereogum | mag | 22 | 0 | 0 | 0 | – |
