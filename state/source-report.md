@@ -1,28 +1,28 @@
 # Sources, last 7 days
 
-Updated 2026-12-31 08:59 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-31 09:59 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 71 | 23 | 0 | 25 | 3.7 |
 | TechCrunch | news | 39 | 16 | 0 | 19 | 3.7 |
-| BleepingComputer | news | 31 | 15 | 0 | 18 | 4.0 |
+| BleepingComputer | news | 31 | 15 | 0 | 17 | 4.0 |
 | The Verge | news | 34 | 12 | 0 | 16 | 3.9 |
 | The Hollywood Reporter | news | 101 | 11 | 0 | 12 | 3.5 |
 | Billboard | news | 81 | 9 | 0 | 13 | 3.2 |
-| YourStory | news | 53 | 9 | 0 | 12 | 3.5 |
+| YourStory | news | 54 | 9 | 0 | 12 | 3.5 |
 | Mongabay | news | 59 | 8 | 0 | 8 | 4.1 |
 | The Record | news | 18 | 8 | 0 | 8 | 3.8 |
 | Ars Technica | news | 16 | 8 | 0 | 9 | 4.0 |
 | The Better India | news | 35 | 7 | 0 | 7 | 3.6 |
 | Universe Today | news | 18 | 7 | 0 | 7 | 3.7 |
-| Investing.com | news | 622 | 6 | 0 | 6 | 3.5 |
-| Variety | news | 108 | 6 | 0 | 6 | 3.5 |
-| NDTV | news | 528 | 5 | 0 | 6 | 3.0 |
+| Investing.com | news | 629 | 6 | 0 | 6 | 3.5 |
+| Variety | news | 110 | 6 | 0 | 6 | 3.5 |
+| NDTV | news | 536 | 5 | 0 | 6 | 3.0 |
 | arXiv cs.AI | preprint | 1442 | 4 | 0 | 4 | 4.0 |
 | NASA | gov | 14 | 4 | 0 | 5 | 3.4 |
-| Foreign Affairs | mag | 7 | 4 | 0 | 5 | 4.8 |
-| Deadline | news | 102 | 3 | 0 | 4 | 3.0 |
+| Foreign Affairs | mag | 7 | 4 | 0 | 4 | 4.8 |
+| Deadline | news | 104 | 3 | 0 | 4 | 3.0 |
 | IGN | news | 64 | 3 | 0 | 4 | 4.0 |
 | Kotaku | news | 45 | 3 | 0 | 3 | 3.7 |
 | MarketWatch | news | 61 | 2 | 0 | 3 | 3.7 |
@@ -52,14 +52,14 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1047 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 314 | 0 | 0 | 0 | – |
-| Koimoi | news | 55 | 0 | 0 | 0 | – |
+| Koimoi | news | 56 | 0 | 0 | 0 | – |
 | Pinkvilla | news | 34 | 0 | 0 | 0 | – |
 | designboom | mag | 25 | 0 | 0 | 0 | – |
 | Stereogum | mag | 22 | 0 | 0 | 0 | – |
+| STAT | news | 17 | 0 | 0 | 0 | – |
 | Artnet News | news | 17 | 0 | 0 | 0 | – |
 | Inside Climate News | news | 15 | 0 | 0 | 0 | – |
 | LWN.net | news | 13 | 0 | 0 | 0 | – |
-| STAT | news | 13 | 0 | 0 | 0 | – |
 | NPR Music | news | 10 | 0 | 0 | 0 | – |
 | ServeTheHome | news | 6 | 0 | 0 | 0 | – |
 | Spaceflight Now | news | 6 | 0 | 0 | 0 | – |
