@@ -1,42 +1,42 @@
 # Sources, last 7 days
 
-Updated 2026-12-31 11:54 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-31 13:09 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 75 | 25 | 0 | 26 | 3.7 |
+| Inc42 | news | 76 | 25 | 0 | 26 | 3.7 |
 | TechCrunch | news | 39 | 16 | 0 | 19 | 3.7 |
-| BleepingComputer | news | 31 | 15 | 0 | 17 | 4.0 |
-| The Verge | news | 34 | 12 | 0 | 14 | 3.9 |
+| BleepingComputer | news | 31 | 15 | 0 | 16 | 4.0 |
+| The Verge | news | 37 | 12 | 0 | 13 | 3.8 |
 | The Hollywood Reporter | news | 101 | 11 | 0 | 12 | 3.5 |
 | Billboard | news | 81 | 9 | 0 | 13 | 3.2 |
-| YourStory | news | 55 | 9 | 0 | 12 | 3.5 |
+| YourStory | news | 55 | 9 | 0 | 11 | 3.5 |
 | The Record | news | 19 | 9 | 0 | 9 | 3.9 |
 | Mongabay | news | 59 | 8 | 0 | 8 | 4.1 |
-| Ars Technica | news | 16 | 8 | 0 | 9 | 4.0 |
+| Ars Technica | news | 18 | 8 | 0 | 8 | 4.0 |
 | Variety | news | 112 | 7 | 0 | 7 | 3.4 |
 | The Better India | news | 35 | 7 | 0 | 7 | 3.6 |
 | Universe Today | news | 18 | 7 | 0 | 7 | 3.7 |
-| Investing.com | news | 647 | 6 | 0 | 6 | 3.5 |
-| NDTV | news | 543 | 5 | 0 | 6 | 3.0 |
-| arXiv cs.AI | preprint | 1442 | 4 | 0 | 4 | 4.0 |
-| NASA | gov | 14 | 4 | 0 | 4 | 3.3 |
-| Foreign Affairs | mag | 7 | 4 | 0 | 4 | 4.8 |
+| Investing.com | news | 656 | 6 | 0 | 6 | 3.5 |
+| NDTV | news | 546 | 5 | 0 | 6 | 3.0 |
+| NASA | gov | 20 | 5 | 0 | 5 | 3.2 |
+| Foreign Affairs | mag | 8 | 5 | 0 | 5 | 4.8 |
+| arXiv cs.AI | preprint | 1736 | 4 | 0 | 4 | 4.0 |
 | Deadline | news | 104 | 3 | 0 | 4 | 3.0 |
-| IGN | news | 67 | 3 | 0 | 4 | 4.0 |
-| Kotaku | news | 45 | 3 | 0 | 3 | 3.7 |
-| MarketWatch | news | 64 | 2 | 0 | 3 | 3.7 |
-| InfoQ | news | 25 | 2 | 0 | 2 | 4.0 |
-| IEEE Spectrum | mag | 8 | 2 | 0 | 2 | 4.0 |
+| IGN | news | 67 | 3 | 0 | 3 | 4.0 |
+| Kotaku | news | 55 | 3 | 0 | 3 | 3.7 |
+| Google Developers Blog | eng | 6 | 3 | 0 | 4 | 3.5 |
+| MarketWatch | news | 68 | 2 | 0 | 3 | 3.7 |
+| InfoQ | news | 31 | 2 | 0 | 2 | 4.0 |
+| IEEE Spectrum | mag | 9 | 2 | 0 | 2 | 4.0 |
 | EFF | nl | 8 | 2 | 0 | 2 | 3.0 |
 | CNBC | news | 6 | 2 | 0 | 3 | 3.7 |
-| Google Developers Blog | eng | 4 | 2 | 0 | 3 | 3.3 |
-| PC Gamer | news | 57 | 1 | 0 | 1 | 3.0 |
-| Dezeen | mag | 19 | 1 | 0 | 1 | 3.0 |
-| IndieWire | news | 19 | 1 | 0 | 1 | 3.0 |
+| PC Gamer | news | 60 | 1 | 0 | 1 | 3.0 |
+| IndieWire | news | 25 | 1 | 0 | 1 | 3.0 |
+| Dezeen | mag | 22 | 1 | 0 | 1 | 3.0 |
 | The Art Newspaper | news | 13 | 1 | 0 | 1 | 4.0 |
 | Simon Willison | nl | 11 | 1 | 0 | 1 | 3.0 |
-| MIT Technology Review | mag | 8 | 1 | 0 | 1 | 4.0 |
+| MIT Technology Review | mag | 9 | 1 | 0 | 1 | 4.0 |
 | NASASpaceFlight | news | 5 | 1 | 0 | 1 | 3.0 |
 | Rest of World | news | 2 | 1 | 0 | 1 | 4.0 |
 | Netflix TechBlog | eng | 1 | 1 | 0 | 1 | 4.0 |
@@ -50,20 +50,20 @@ Candidates to replace, or sources whose feed failed.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| arXiv cs.LG | preprint | 1047 | 0 | 0 | 0 | – |
-| arXiv cs.CL | preprint | 314 | 0 | 0 | 0 | – |
+| arXiv cs.LG | preprint | 1297 | 0 | 0 | 0 | – |
+| arXiv cs.CL | preprint | 414 | 0 | 0 | 0 | – |
 | Koimoi | news | 58 | 0 | 0 | 0 | – |
 | Pinkvilla | news | 35 | 0 | 0 | 0 | – |
+| Stereogum | mag | 27 | 0 | 0 | 0 | – |
 | designboom | mag | 25 | 0 | 0 | 0 | – |
-| Stereogum | mag | 22 | 0 | 0 | 0 | – |
 | STAT | news | 17 | 0 | 0 | 0 | – |
 | Artnet News | news | 17 | 0 | 0 | 0 | – |
 | Inside Climate News | news | 15 | 0 | 0 | 0 | – |
 | LWN.net | news | 13 | 0 | 0 | 0 | – |
 | NPR Music | news | 10 | 0 | 0 | 0 | – |
-| ServeTheHome | news | 6 | 0 | 0 | 0 | – |
+| ServeTheHome | news | 7 | 0 | 0 | 0 | – |
+| Canary Media | news | 7 | 0 | 0 | 0 | – |
 | Spaceflight Now | news | 6 | 0 | 0 | 0 | – |
-| Canary Media | news | 6 | 0 | 0 | 0 | – |
 | Science News | news | 4 | 0 | 0 | 0 | – |
 | GitHub Blog | eng | 3 | 0 | 0 | 0 | – |
 | Schneier on Security | nl | 3 | 0 | 0 | 0 | – |
