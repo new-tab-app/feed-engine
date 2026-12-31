@@ -1,32 +1,32 @@
 # Sources, last 7 days
 
-Updated 2026-12-31 18:58 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2026-12-31 19:53 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 77 | 25 | 0 | 25 | 3.7 |
-| TechCrunch | news | 43 | 19 | 0 | 19 | 3.8 |
+| TechCrunch | news | 44 | 19 | 0 | 19 | 3.8 |
 | BleepingComputer | news | 34 | 16 | 0 | 16 | 4.0 |
-| The Hollywood Reporter | news | 108 | 13 | 0 | 13 | 3.5 |
-| The Verge | news | 37 | 12 | 0 | 12 | 3.9 |
+| The Hollywood Reporter | news | 111 | 13 | 0 | 13 | 3.5 |
+| The Verge | news | 38 | 13 | 0 | 13 | 3.8 |
 | The Record | news | 22 | 12 | 0 | 12 | 3.8 |
-| Billboard | news | 84 | 9 | 0 | 12 | 3.1 |
+| Billboard | news | 87 | 10 | 0 | 12 | 3.2 |
 | YourStory | news | 55 | 9 | 0 | 9 | 3.7 |
 | Mongabay | news | 59 | 8 | 0 | 7 | 4.1 |
 | Ars Technica | news | 18 | 8 | 0 | 8 | 4.0 |
-| Investing.com | news | 704 | 7 | 0 | 7 | 3.4 |
-| Variety | news | 123 | 7 | 0 | 7 | 3.4 |
+| Investing.com | news | 711 | 7 | 0 | 7 | 3.4 |
+| Variety | news | 126 | 7 | 0 | 7 | 3.4 |
 | The Better India | news | 35 | 7 | 0 | 6 | 3.5 |
 | Universe Today | news | 18 | 7 | 0 | 7 | 3.7 |
-| NDTV | news | 567 | 5 | 0 | 6 | 3.0 |
+| NDTV | news | 568 | 5 | 0 | 6 | 3.0 |
 | NASA | gov | 20 | 5 | 0 | 5 | 3.2 |
 | Foreign Affairs | mag | 8 | 5 | 0 | 5 | 4.8 |
 | arXiv cs.AI | preprint | 1736 | 4 | 0 | 4 | 4.0 |
-| IGN | news | 73 | 4 | 0 | 4 | 4.0 |
+| IGN | news | 74 | 4 | 0 | 4 | 4.0 |
 | Deadline | news | 111 | 3 | 0 | 3 | 3.0 |
 | Kotaku | news | 55 | 3 | 0 | 3 | 3.7 |
 | Google Developers Blog | eng | 6 | 3 | 0 | 3 | 3.7 |
-| MarketWatch | news | 77 | 2 | 0 | 2 | 4.0 |
+| MarketWatch | news | 78 | 2 | 0 | 2 | 4.0 |
 | InfoQ | news | 31 | 2 | 0 | 2 | 4.0 |
 | IEEE Spectrum | mag | 9 | 2 | 0 | 2 | 4.0 |
 | EFF | nl | 8 | 2 | 0 | 2 | 3.0 |
@@ -51,7 +51,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1297 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 414 | 0 | 0 | 0 | – |
-| Koimoi | news | 59 | 0 | 0 | 0 | – |
+| Koimoi | news | 60 | 0 | 0 | 0 | – |
 | Pinkvilla | news | 36 | 0 | 0 | 0 | – |
 | Stereogum | mag | 27 | 0 | 0 | 0 | – |
 | designboom | mag | 25 | 0 | 0 | 0 | – |
