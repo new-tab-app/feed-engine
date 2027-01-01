@@ -1,10 +1,10 @@
 # Sources, last 7 days
 
-Updated 2027-01-01 06:07 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2027-01-01 07:28 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 71 | 22 | 0 | 24 | 3.7 |
+| Inc42 | news | 71 | 22 | 0 | 23 | 3.7 |
 | TechCrunch | news | 44 | 19 | 0 | 20 | 3.8 |
 | BleepingComputer | news | 34 | 16 | 0 | 17 | 4.0 |
 | The Hollywood Reporter | news | 117 | 14 | 0 | 15 | 3.4 |
@@ -12,12 +12,12 @@ Updated 2027-01-01 06:07 UTC. Seen: new articles in the source's feed. Written: 
 | The Record | news | 22 | 12 | 0 | 12 | 3.8 |
 | Billboard | news | 94 | 11 | 0 | 11 | 3.3 |
 | Universe Today | news | 22 | 9 | 0 | 9 | 3.7 |
-| YourStory | news | 48 | 8 | 0 | 8 | 3.8 |
+| YourStory | news | 50 | 8 | 0 | 8 | 3.8 |
 | Variety | news | 133 | 7 | 0 | 7 | 3.4 |
 | Ars Technica | news | 17 | 7 | 0 | 8 | 4.0 |
 | Investing.com | news | 727 | 6 | 0 | 7 | 3.4 |
 | Mongabay | news | 53 | 6 | 0 | 7 | 4.0 |
-| NDTV | news | 501 | 5 | 0 | 5 | 3.0 |
+| NDTV | news | 508 | 5 | 0 | 5 | 3.0 |
 | The Better India | news | 29 | 5 | 0 | 6 | 3.5 |
 | NASA | gov | 19 | 4 | 0 | 4 | 3.3 |
 | Foreign Affairs | mag | 7 | 4 | 0 | 5 | 4.8 |
@@ -51,7 +51,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1072 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 338 | 0 | 0 | 0 | – |
-| Koimoi | news | 54 | 0 | 0 | 0 | – |
+| Koimoi | news | 55 | 0 | 0 | 0 | – |
 | Pinkvilla | news | 32 | 0 | 0 | 0 | – |
 | Stereogum | mag | 26 | 0 | 0 | 0 | – |
 | designboom | mag | 23 | 0 | 0 | 0 | – |
