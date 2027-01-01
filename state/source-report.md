@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2027-01-01 20:52 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2027-01-01 21:47 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -8,7 +8,7 @@ Updated 2027-01-01 20:52 UTC. Seen: new articles in the source's feed. Written: 
 | TechCrunch | news | 46 | 21 | 0 | 22 | 3.8 |
 | BleepingComputer | news | 35 | 16 | 0 | 16 | 4.0 |
 | The Hollywood Reporter | news | 125 | 15 | 0 | 15 | 3.4 |
-| The Verge | news | 40 | 14 | 0 | 14 | 3.9 |
+| The Verge | news | 41 | 15 | 0 | 15 | 3.9 |
 | The Record | news | 22 | 12 | 0 | 12 | 3.8 |
 | Billboard | news | 99 | 11 | 0 | 11 | 3.3 |
 | Ars Technica | news | 23 | 10 | 0 | 10 | 4.0 |
@@ -23,7 +23,7 @@ Updated 2027-01-01 20:52 UTC. Seen: new articles in the source's feed. Written: 
 | Foreign Affairs | mag | 7 | 4 | 0 | 4 | 4.8 |
 | arXiv cs.AI | preprint | 1688 | 3 | 0 | 3 | 4.0 |
 | IGN | news | 75 | 3 | 0 | 3 | 4.0 |
-| Kotaku | news | 60 | 3 | 0 | 3 | 3.7 |
+| Kotaku | news | 60 | 3 | 0 | 2 | 3.5 |
 | Deadline | news | 113 | 2 | 0 | 2 | 3.0 |
 | MarketWatch | news | 83 | 2 | 0 | 2 | 4.0 |
 | InfoQ | news | 31 | 2 | 0 | 2 | 4.0 |
@@ -52,7 +52,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1354 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 420 | 0 | 0 | 0 | – |
-| Koimoi | news | 62 | 0 | 0 | 0 | – |
+| Koimoi | news | 63 | 0 | 0 | 0 | – |
 | PC Gamer | news | 54 | 0 | 0 | 0 | – |
 | Stereogum | mag | 34 | 0 | 0 | 0 | – |
 | Pinkvilla | news | 34 | 0 | 0 | 0 | – |
