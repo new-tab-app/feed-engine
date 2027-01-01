@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2027-01-01 14:06 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2027-01-01 14:59 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -13,18 +13,18 @@ Updated 2027-01-01 14:06 UTC. Seen: new articles in the source's feed. Written: 
 | Billboard | news | 94 | 11 | 0 | 11 | 3.3 |
 | YourStory | news | 55 | 9 | 0 | 9 | 3.7 |
 | Universe Today | news | 22 | 9 | 0 | 9 | 3.7 |
-| Ars Technica | news | 19 | 9 | 0 | 9 | 4.0 |
+| Ars Technica | news | 20 | 9 | 0 | 9 | 4.0 |
 | Variety | news | 134 | 7 | 0 | 7 | 3.4 |
-| Investing.com | news | 743 | 6 | 0 | 6 | 3.3 |
-| Mongabay | news | 53 | 6 | 0 | 7 | 4.0 |
+| Investing.com | news | 744 | 6 | 0 | 6 | 3.3 |
+| Mongabay | news | 53 | 6 | 0 | 6 | 4.0 |
 | NASA | gov | 24 | 6 | 0 | 6 | 3.3 |
-| NDTV | news | 542 | 5 | 0 | 5 | 3.0 |
+| NDTV | news | 544 | 5 | 0 | 5 | 3.0 |
 | The Better India | news | 29 | 5 | 0 | 5 | 3.4 |
 | Foreign Affairs | mag | 7 | 4 | 0 | 4 | 4.8 |
 | arXiv cs.AI | preprint | 1688 | 3 | 0 | 3 | 4.0 |
 | IGN | news | 72 | 3 | 0 | 3 | 4.0 |
 | Kotaku | news | 60 | 3 | 0 | 3 | 3.7 |
-| Deadline | news | 106 | 2 | 0 | 3 | 3.0 |
+| Deadline | news | 107 | 2 | 0 | 3 | 3.0 |
 | MarketWatch | news | 78 | 2 | 0 | 2 | 4.0 |
 | InfoQ | news | 31 | 2 | 0 | 2 | 4.0 |
 | IEEE Spectrum | mag | 11 | 2 | 0 | 2 | 4.0 |
@@ -52,7 +52,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1354 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 420 | 0 | 0 | 0 | – |
-| Koimoi | news | 60 | 0 | 0 | 0 | – |
+| Koimoi | news | 62 | 0 | 0 | 0 | – |
 | PC Gamer | news | 54 | 0 | 0 | 0 | – |
 | Stereogum | mag | 34 | 0 | 0 | 0 | – |
 | Pinkvilla | news | 34 | 0 | 0 | 0 | – |
