@@ -1,47 +1,47 @@
 # Sources, last 7 days
 
-Updated 2026-12-31 23:47 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2027-01-01 01:22 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 77 | 25 | 0 | 25 | 3.7 |
-| TechCrunch | news | 44 | 19 | 0 | 19 | 3.8 |
-| BleepingComputer | news | 35 | 17 | 0 | 17 | 4.0 |
-| The Hollywood Reporter | news | 120 | 13 | 0 | 13 | 3.5 |
-| The Verge | news | 38 | 13 | 0 | 13 | 3.8 |
+| Inc42 | news | 68 | 21 | 0 | 24 | 3.7 |
+| TechCrunch | news | 44 | 19 | 0 | 20 | 3.8 |
+| BleepingComputer | news | 34 | 16 | 0 | 17 | 4.0 |
+| The Hollywood Reporter | news | 112 | 12 | 0 | 13 | 3.5 |
+| The Verge | news | 35 | 12 | 0 | 13 | 3.8 |
 | The Record | news | 22 | 12 | 0 | 12 | 3.8 |
-| Billboard | news | 95 | 10 | 0 | 10 | 3.2 |
-| Mongabay | news | 71 | 10 | 0 | 7 | 4.0 |
-| YourStory | news | 55 | 9 | 0 | 9 | 3.7 |
+| Billboard | news | 90 | 10 | 0 | 10 | 3.2 |
 | Universe Today | news | 22 | 9 | 0 | 9 | 3.7 |
-| Ars Technica | news | 18 | 8 | 0 | 8 | 4.0 |
-| Investing.com | news | 745 | 7 | 0 | 7 | 3.4 |
-| Variety | news | 132 | 7 | 0 | 7 | 3.4 |
-| The Better India | news | 40 | 7 | 0 | 6 | 3.5 |
-| NDTV | news | 571 | 5 | 0 | 5 | 3.0 |
-| NASA | gov | 20 | 5 | 0 | 5 | 3.2 |
-| Foreign Affairs | mag | 8 | 5 | 0 | 5 | 4.8 |
-| arXiv cs.AI | preprint | 1736 | 4 | 0 | 4 | 4.0 |
-| IGN | news | 77 | 4 | 0 | 4 | 4.0 |
-| Deadline | news | 115 | 3 | 0 | 3 | 3.0 |
-| Kotaku | news | 55 | 3 | 0 | 3 | 3.7 |
-| Google Developers Blog | eng | 6 | 3 | 0 | 3 | 3.7 |
-| MarketWatch | news | 79 | 2 | 0 | 2 | 4.0 |
-| InfoQ | news | 31 | 2 | 0 | 2 | 4.0 |
+| YourStory | news | 48 | 8 | 0 | 9 | 3.7 |
+| Variety | news | 127 | 7 | 0 | 7 | 3.4 |
+| Ars Technica | news | 17 | 7 | 0 | 8 | 4.0 |
+| Investing.com | news | 715 | 6 | 0 | 7 | 3.4 |
+| Mongabay | news | 53 | 6 | 0 | 7 | 4.0 |
+| The Better India | news | 29 | 5 | 0 | 6 | 3.5 |
+| NDTV | news | 484 | 4 | 0 | 5 | 3.0 |
+| NASA | gov | 19 | 4 | 0 | 5 | 3.2 |
+| Foreign Affairs | mag | 7 | 4 | 0 | 5 | 4.8 |
+| IGN | news | 72 | 3 | 0 | 4 | 4.0 |
+| Kotaku | news | 54 | 3 | 0 | 3 | 3.7 |
+| arXiv cs.AI | preprint | 1400 | 2 | 0 | 4 | 4.0 |
+| Deadline | news | 99 | 2 | 0 | 3 | 3.0 |
+| MarketWatch | news | 78 | 2 | 0 | 2 | 4.0 |
+| InfoQ | news | 27 | 2 | 0 | 2 | 4.0 |
 | IEEE Spectrum | mag | 9 | 2 | 0 | 2 | 4.0 |
-| EFF | nl | 8 | 2 | 0 | 2 | 3.0 |
+| EFF | nl | 7 | 2 | 0 | 2 | 3.0 |
 | CNBC | news | 6 | 2 | 0 | 2 | 4.0 |
-| PC Gamer | news | 60 | 1 | 0 | 1 | 3.0 |
-| IndieWire | news | 25 | 1 | 0 | 1 | 3.0 |
-| Dezeen | mag | 22 | 1 | 0 | 1 | 3.0 |
-| The Art Newspaper | news | 16 | 1 | 0 | 1 | 4.0 |
-| Simon Willison | nl | 11 | 1 | 0 | 1 | 3.0 |
-| MIT Technology Review | mag | 9 | 1 | 0 | 1 | 4.0 |
+| Google Developers Blog | eng | 5 | 2 | 0 | 3 | 3.7 |
+| IndieWire | news | 23 | 1 | 0 | 1 | 3.0 |
+| Dezeen | mag | 20 | 1 | 0 | 1 | 3.0 |
+| The Art Newspaper | news | 13 | 1 | 0 | 1 | 4.0 |
+| Simon Willison | nl | 9 | 1 | 0 | 1 | 3.0 |
+| MIT Technology Review | mag | 8 | 1 | 0 | 1 | 4.0 |
 | NASASpaceFlight | news | 5 | 1 | 0 | 1 | 3.0 |
 | Rest of World | news | 2 | 1 | 0 | 1 | 4.0 |
 | Netflix TechBlog | eng | 1 | 1 | 0 | 1 | 4.0 |
 | Google DeepMind | lab | 1 | 1 | 0 | 1 | 4.0 |
 | Nielsen Norman Group | mag | 1 | 1 | 0 | 1 | 3.0 |
+| PC Gamer | news | 50 | 0 | 0 | 1 | 3.0 |
 
 ## Nothing written (86)
 
@@ -49,24 +49,24 @@ Candidates to replace, or sources whose feed failed.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| arXiv cs.LG | preprint | 1297 | 0 | 0 | 0 | – |
-| arXiv cs.CL | preprint | 414 | 0 | 0 | 0 | – |
-| Koimoi | news | 62 | 0 | 0 | 0 | – |
-| Pinkvilla | news | 36 | 0 | 0 | 0 | – |
-| designboom | mag | 28 | 0 | 0 | 0 | – |
-| Stereogum | mag | 27 | 0 | 0 | 0 | – |
-| Artnet News | news | 19 | 0 | 0 | 0 | – |
+| arXiv cs.LG | preprint | 1072 | 0 | 0 | 0 | – |
+| arXiv cs.CL | preprint | 338 | 0 | 0 | 0 | – |
+| Koimoi | news | 53 | 0 | 0 | 0 | – |
+| Pinkvilla | news | 32 | 0 | 0 | 0 | – |
+| Stereogum | mag | 26 | 0 | 0 | 0 | – |
+| designboom | mag | 23 | 0 | 0 | 0 | – |
 | STAT | news | 17 | 0 | 0 | 0 | – |
-| Inside Climate News | news | 16 | 0 | 0 | 0 | – |
-| LWN.net | news | 13 | 0 | 0 | 0 | – |
-| NPR Music | news | 12 | 0 | 0 | 0 | – |
-| ServeTheHome | news | 7 | 0 | 0 | 0 | – |
+| Inside Climate News | news | 13 | 0 | 0 | 0 | – |
+| Artnet News | news | 13 | 0 | 0 | 0 | – |
+| LWN.net | news | 12 | 0 | 0 | 0 | – |
+| NPR Music | news | 8 | 0 | 0 | 0 | – |
 | Canary Media | news | 7 | 0 | 0 | 0 | – |
+| ServeTheHome | news | 6 | 0 | 0 | 0 | – |
 | Spaceflight Now | news | 6 | 0 | 0 | 0 | – |
-| Science News | news | 4 | 0 | 0 | 0 | – |
-| Sifted | news | 4 | 0 | 0 | 0 | – |
 | GitHub Blog | eng | 3 | 0 | 0 | 0 | – |
 | Schneier on Security | nl | 3 | 0 | 0 | 0 | – |
+| Science News | news | 3 | 0 | 0 | 0 | – |
+| Sifted | news | 3 | 0 | 0 | 0 | – |
 | Game Developer | news | 2 | 0 | 0 | 0 | – |
 | Yale Environment 360 | mag | 2 | 0 | 0 | 0 | – |
 | Meta Engineering | eng | 1 | 0 | 0 | 0 | – |
@@ -74,7 +74,6 @@ Candidates to replace, or sources whose feed failed.
 | Kubernetes Blog | eng | 1 | 0 | 0 | 0 | – |
 | The Pragmatic Engineer | nl | 1 | 0 | 0 | 0 | – |
 | Krebs on Security | news | 1 | 0 | 0 | 0 | – |
-| The Conversation | mag | 1 | 0 | 0 | 0 | – |
 | In the Pipeline | nl | 1 | 0 | 0 | 0 | – |
 | Smashing Magazine | mag | 1 | 0 | 0 | 0 | – |
 | Colossal | mag | 1 | 0 | 0 | 0 | – |
@@ -107,6 +106,7 @@ Candidates to replace, or sources whose feed failed.
 | Quanta Magazine | mag | 0 | 0 | 0 | 0 | – |
 | Nature | journal | 0 | 0 | 0 | 0 | – |
 | Knowable Magazine | mag | 0 | 0 | 0 | 0 | – |
+| The Conversation | mag | 0 | 0 | 0 | 0 | – |
 | SpaceNews | news | 0 | 0 | 0 | 0 | – |
 | World Health Organization | gov | 0 | 0 | 0 | 0 | – |
 | Carbon Brief | news | 0 | 0 | 0 | 0 | – |
