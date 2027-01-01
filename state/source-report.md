@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2027-01-01 10:57 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2027-01-01 11:52 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -11,14 +11,14 @@ Updated 2027-01-01 10:57 UTC. Seen: new articles in the source's feed. Written: 
 | The Verge | news | 35 | 12 | 0 | 13 | 3.8 |
 | The Record | news | 22 | 12 | 0 | 12 | 3.8 |
 | Billboard | news | 94 | 11 | 0 | 11 | 3.3 |
+| YourStory | news | 55 | 9 | 0 | 9 | 3.7 |
 | Universe Today | news | 22 | 9 | 0 | 9 | 3.7 |
-| YourStory | news | 54 | 8 | 0 | 8 | 3.8 |
 | Variety | news | 133 | 7 | 0 | 7 | 3.4 |
-| Ars Technica | news | 17 | 7 | 0 | 8 | 4.0 |
-| Investing.com | news | 731 | 6 | 0 | 6 | 3.3 |
+| Ars Technica | news | 17 | 7 | 0 | 7 | 4.0 |
+| Investing.com | news | 734 | 6 | 0 | 6 | 3.3 |
 | Mongabay | news | 53 | 6 | 0 | 7 | 4.0 |
 | NASA | gov | 24 | 6 | 0 | 6 | 3.3 |
-| NDTV | news | 530 | 5 | 0 | 5 | 3.0 |
+| NDTV | news | 534 | 5 | 0 | 5 | 3.0 |
 | The Better India | news | 29 | 5 | 0 | 5 | 3.4 |
 | Foreign Affairs | mag | 7 | 4 | 0 | 4 | 4.8 |
 | arXiv cs.AI | preprint | 1688 | 3 | 0 | 3 | 4.0 |
@@ -53,9 +53,9 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1354 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 420 | 0 | 0 | 0 | – |
-| Koimoi | news | 58 | 0 | 0 | 0 | – |
+| Koimoi | news | 59 | 0 | 0 | 0 | – |
 | Stereogum | mag | 34 | 0 | 0 | 0 | – |
-| Pinkvilla | news | 33 | 0 | 0 | 0 | – |
+| Pinkvilla | news | 34 | 0 | 0 | 0 | – |
 | designboom | mag | 23 | 0 | 0 | 0 | – |
 | STAT | news | 17 | 0 | 0 | 0 | – |
 | LWN.net | news | 14 | 0 | 0 | 0 | – |
