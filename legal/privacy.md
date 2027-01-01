@@ -1,6 +1,6 @@
 # Privacy Policy — New Tab
 
-_Last updated: 7 December 2026 (the feed is served by GitHub Pages; where story pictures come from)_
+_Last updated: 1 January 2027 (your own photos as wallpapers; where gallery pictures come from)_
 
 New Tab is a browser extension that replaces your browser's new tab page.
 This policy explains what it stores, what leaves your device, and why.
@@ -24,16 +24,19 @@ Premium (below), the developer never receives any of it.
 | Settings: which widgets are on, search engine, theme, Quick Links and their layout                                                                        | `chrome.storage.sync`. If you have turned on your browser's own sync, your browser copies these to your other devices through your browser account. New Tab has no sync service of its own. |
 | Quick Notes text                                                                                                                                          | `chrome.storage.local` (this device only)                                                                                                                                                   |
 | Background you choose (an image link, a colour or a gradient) and your recent background links                                                            | `chrome.storage.local` (this device only)                                                                                                                                                   |
+| Photos you upload as wallpapers, the cutout made from each, and the cutout model (below)                                                                  | the page's `IndexedDB` (this device only; never synced)                                                                                                                                     |
 | Small caches that make the page open faster (current background, last search engine, hints you have dismissed)                                            | the page's `localStorage` (this device only)                                                                                                                                                |
 | Feed: what it has learned (a weight per topic), articles you opened, liked, saved or hid, and the last copy of the feed and of up to 30 articles you read | `chrome.storage.local` (this device only)                                                                                                                                                   |
 
 **To download everything**, open Settings → Privacy & Data → Download my data.
-You get one JSON file with all of the above (it leaves out the Premium sign-in
-session, which is a password-like secret, not your data).
+You get one JSON file with all of the above, except the photos you uploaded
+(keep your originals) and the Premium sign-in session, which is a
+password-like secret, not your data.
 
 **To delete everything**, open Settings → Privacy & Data → Delete all data, or
 remove the extension: the browser then deletes all of the above. Notes and
-Quick Links can also be cleared one by one on the page.
+Quick Links can also be cleared one by one on the page, and uploaded photos
+one by one in the wallpaper gallery.
 
 ## What leaves your device
 
@@ -56,11 +59,21 @@ or tracking service. The page contacts other websites only in these cases:
    involved. If the site has no icon, the first letter of the name is shown.
 4. **Background images from a link.** If you set a background by entering an
    image link, your browser downloads the image from that address.
-5. **Wallpaper gallery.** Opening the gallery loads image previews directly
-   from Wikimedia Commons. Applying an online photo or starting an online
-   rotation downloads the current image from Commons when needed. The extension
-   saves the selected catalog ID and rotation preference, and your browser may
-   cache the images. Gallery search runs on your device.
+5. **Wallpaper gallery.** The list of online wallpapers and their pictures come
+   from the project's public website (`new-tab-app.github.io`, hosted by GitHub
+   Pages). If that list can't be reached, the pictures load directly from
+   Wikimedia Commons. The list is the same file for everyone and is downloaded
+   at most once a day; a picture is downloaded when the gallery shows it or
+   when it is your wallpaper. The list is
+   requested without cookies. Like any web server, GitHub or Wikimedia sees
+   your IP address and which picture was requested. The extension saves the wallpaper you chose and your rotation
+   preference, and your browser may cache the pictures. Gallery search runs on
+   your device.
+   **Your own photos** are never sent anywhere. When you upload one, its
+   subject is cut out on your device so the clock can stand behind it. The
+   first time, the page downloads the model that does this, one public file
+   (about 2 MB) from the same website, the same for everyone. It is requested without
+   cookies, and the request says nothing about your photo.
 6. **Opening a Quick Link.** Clicking a Quick Link opens that website, like
    any bookmark. Preloading is off by default. If you turn it on in
    Settings, hovering a link asks the browser to preload that page, and
@@ -91,12 +104,12 @@ browsers. Nothing here applies unless you sign in.
 
 **What is stored on our server**, and only while you have an account:
 
-| What                                                                     | Why                                       |
-| ------------------------------------------------------------------------ | ----------------------------------------- |
-| Your email address                                                       | To sign you in with an emailed code.      |
-| Your New Tab settings, Quick Links, Quick Notes text and background link | To sync them to your other devices.       |
-| Whether you bought Premium, and the order number                         | To unlock sync.                           |
-| When your data last changed                                              | To know which device has the newest copy. |
+| What                                                                                                                                                      | Why                                       |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- |
+| Your email address                                                                                                                                        | To sign you in with an emailed code.      |
+| Your New Tab settings, Quick Links, Quick Notes text and background link (for a photo you uploaded, only a short code that refers to it, never the photo) | To sync them to your other devices.       |
+| Whether you bought Premium, and the order number                                                                                                          | To unlock sync.                           |
+| When your data last changed                                                                                                                               | To know which device has the newest copy. |
 
 **Who handles it:**
 
@@ -176,7 +189,8 @@ and the database lets each account read only its own row.
   visit.
 - No selling of your data, and no sharing of it with anyone except the
   services that run Premium for you (above).
-- No remote code: all code ships inside the extension package.
+- No remote code: all code ships inside the extension package. The cutout model
+  is data (numbers), not code.
 
 ## Permissions
 
