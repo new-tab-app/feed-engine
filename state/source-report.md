@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2027-01-01 21:47 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2027-01-01 22:47 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -14,9 +14,9 @@ Updated 2027-01-01 21:47 UTC. Seen: new articles in the source's feed. Written: 
 | Ars Technica | news | 23 | 10 | 0 | 10 | 4.0 |
 | YourStory | news | 55 | 9 | 0 | 9 | 3.7 |
 | Universe Today | news | 26 | 9 | 0 | 9 | 3.7 |
-| Variety | news | 140 | 8 | 0 | 8 | 3.4 |
+| Variety | news | 141 | 8 | 0 | 8 | 3.4 |
 | Mongabay | news | 63 | 8 | 0 | 8 | 4.0 |
-| Investing.com | news | 752 | 6 | 0 | 6 | 3.3 |
+| Investing.com | news | 753 | 6 | 0 | 6 | 3.3 |
 | The Better India | news | 34 | 6 | 0 | 6 | 3.3 |
 | NASA | gov | 24 | 6 | 0 | 6 | 3.3 |
 | NDTV | news | 568 | 5 | 0 | 5 | 3.0 |
@@ -24,7 +24,7 @@ Updated 2027-01-01 21:47 UTC. Seen: new articles in the source's feed. Written: 
 | arXiv cs.AI | preprint | 1688 | 3 | 0 | 3 | 4.0 |
 | IGN | news | 75 | 3 | 0 | 3 | 4.0 |
 | Kotaku | news | 60 | 3 | 0 | 2 | 3.5 |
-| Deadline | news | 113 | 2 | 0 | 2 | 3.0 |
+| Deadline | news | 114 | 2 | 0 | 2 | 3.0 |
 | MarketWatch | news | 83 | 2 | 0 | 2 | 4.0 |
 | InfoQ | news | 31 | 2 | 0 | 2 | 4.0 |
 | IEEE Spectrum | mag | 11 | 2 | 0 | 2 | 4.0 |
@@ -52,7 +52,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1354 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 420 | 0 | 0 | 0 | – |
-| Koimoi | news | 63 | 0 | 0 | 0 | – |
+| Koimoi | news | 65 | 0 | 0 | 0 | – |
 | PC Gamer | news | 54 | 0 | 0 | 0 | – |
 | Stereogum | mag | 34 | 0 | 0 | 0 | – |
 | Pinkvilla | news | 34 | 0 | 0 | 0 | – |
