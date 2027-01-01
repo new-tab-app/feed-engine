@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2027-01-01 16:56 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2027-01-01 17:45 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -29,7 +29,7 @@ Updated 2027-01-01 16:56 UTC. Seen: new articles in the source's feed. Written: 
 | InfoQ | news | 31 | 2 | 0 | 2 | 4.0 |
 | IEEE Spectrum | mag | 11 | 2 | 0 | 2 | 4.0 |
 | Google Developers Blog | eng | 7 | 2 | 0 | 2 | 4.0 |
-| EFF | nl | 7 | 2 | 0 | 2 | 3.0 |
+| EFF | nl | 7 | 2 | 0 | 1 | 3.0 |
 | CNBC | news | 6 | 2 | 0 | 2 | 4.0 |
 | IndieWire | news | 27 | 1 | 0 | 1 | 3.0 |
 | Dezeen | mag | 20 | 1 | 0 | 1 | 3.0 |
