@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2027-01-02 08:55 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2027-01-02 09:51 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -19,7 +19,7 @@ Updated 2027-01-02 08:55 UTC. Seen: new articles in the source's feed. Written: 
 | arXiv cs.AI | preprint | 1691 | 6 | 0 | 6 | 4.0 |
 | NASA | gov | 24 | 6 | 0 | 6 | 3.3 |
 | Investing.com | news | 732 | 5 | 0 | 5 | 3.4 |
-| NDTV | news | 519 | 5 | 0 | 6 | 3.0 |
+| NDTV | news | 523 | 5 | 0 | 6 | 3.0 |
 | The Better India | news | 31 | 5 | 0 | 5 | 3.2 |
 | Foreign Affairs | mag | 7 | 4 | 0 | 4 | 4.8 |
 | IGN | news | 74 | 3 | 0 | 3 | 4.0 |
@@ -52,7 +52,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1354 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 420 | 0 | 0 | 0 | – |
-| Koimoi | news | 54 | 0 | 0 | 0 | – |
+| Koimoi | news | 55 | 0 | 0 | 0 | – |
 | Stereogum | mag | 39 | 0 | 0 | 0 | – |
 | Pinkvilla | news | 25 | 0 | 0 | 0 | – |
 | designboom | mag | 24 | 0 | 0 | 0 | – |
