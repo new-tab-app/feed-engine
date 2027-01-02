@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2027-01-02 01:13 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2027-01-02 02:06 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -11,15 +11,15 @@ Updated 2027-01-02 01:13 UTC. Seen: new articles in the source's feed. Written: 
 | The Verge | news | 39 | 13 | 0 | 15 | 3.9 |
 | The Record | news | 22 | 12 | 0 | 12 | 3.8 |
 | Billboard | news | 94 | 11 | 0 | 11 | 3.3 |
+| YourStory | news | 52 | 10 | 0 | 10 | 3.6 |
 | Ars Technica | news | 23 | 10 | 0 | 10 | 4.0 |
-| YourStory | news | 51 | 9 | 0 | 9 | 3.7 |
 | Universe Today | news | 25 | 9 | 0 | 9 | 3.7 |
 | Variety | news | 133 | 8 | 0 | 8 | 3.4 |
 | Mongabay | news | 63 | 8 | 0 | 8 | 4.0 |
 | NASA | gov | 23 | 6 | 0 | 6 | 3.3 |
-| Investing.com | news | 730 | 5 | 0 | 6 | 3.3 |
+| Investing.com | news | 731 | 5 | 0 | 6 | 3.3 |
 | The Better India | news | 31 | 5 | 0 | 6 | 3.3 |
-| NDTV | news | 502 | 4 | 0 | 5 | 3.0 |
+| NDTV | news | 503 | 4 | 0 | 5 | 3.0 |
 | Foreign Affairs | mag | 7 | 4 | 0 | 4 | 4.8 |
 | arXiv cs.AI | preprint | 1688 | 3 | 0 | 3 | 4.0 |
 | IGN | news | 73 | 3 | 0 | 3 | 4.0 |
@@ -29,7 +29,7 @@ Updated 2027-01-02 01:13 UTC. Seen: new articles in the source's feed. Written: 
 | IEEE Spectrum | mag | 10 | 2 | 0 | 2 | 4.0 |
 | Google Developers Blog | eng | 7 | 2 | 0 | 2 | 4.0 |
 | CNBC | news | 6 | 2 | 0 | 2 | 4.0 |
-| Deadline | news | 107 | 1 | 0 | 2 | 3.0 |
+| Deadline | news | 108 | 1 | 0 | 1 | 3.0 |
 | Dezeen | mag | 19 | 1 | 0 | 1 | 3.0 |
 | The Art Newspaper | news | 14 | 1 | 0 | 1 | 4.0 |
 | Simon Willison | nl | 9 | 1 | 0 | 1 | 3.0 |
@@ -41,9 +41,8 @@ Updated 2027-01-02 01:13 UTC. Seen: new articles in the source's feed. Written: 
 | Netflix TechBlog | eng | 1 | 1 | 0 | 1 | 4.0 |
 | Google DeepMind | lab | 1 | 1 | 0 | 1 | 4.0 |
 | Carbon Brief | news | 1 | 1 | 0 | 1 | 4.0 |
-| IndieWire | news | 22 | 0 | 0 | 1 | 3.0 |
 
-## Nothing written (86)
+## Nothing written (87)
 
 Candidates to replace, or sources whose feed failed.
 
@@ -56,6 +55,7 @@ Candidates to replace, or sources whose feed failed.
 | Stereogum | mag | 30 | 0 | 0 | 0 | – |
 | Pinkvilla | news | 25 | 0 | 0 | 0 | – |
 | designboom | mag | 24 | 0 | 0 | 0 | – |
+| IndieWire | news | 22 | 0 | 0 | 0 | – |
 | STAT | news | 17 | 0 | 0 | 0 | – |
 | Artnet News | news | 13 | 0 | 0 | 0 | – |
 | Inside Climate News | news | 12 | 0 | 0 | 0 | – |
