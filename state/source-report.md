@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2027-01-02 09:51 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2027-01-02 10:47 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -18,8 +18,8 @@ Updated 2027-01-02 09:51 UTC. Seen: new articles in the source's feed. Written: 
 | Mongabay | news | 63 | 8 | 0 | 8 | 4.0 |
 | arXiv cs.AI | preprint | 1691 | 6 | 0 | 6 | 4.0 |
 | NASA | gov | 24 | 6 | 0 | 6 | 3.3 |
-| Investing.com | news | 732 | 5 | 0 | 5 | 3.4 |
-| NDTV | news | 523 | 5 | 0 | 6 | 3.0 |
+| Investing.com | news | 733 | 5 | 0 | 5 | 3.4 |
+| NDTV | news | 530 | 5 | 0 | 6 | 3.0 |
 | The Better India | news | 31 | 5 | 0 | 5 | 3.2 |
 | Foreign Affairs | mag | 7 | 4 | 0 | 4 | 4.8 |
 | IGN | news | 74 | 3 | 0 | 3 | 4.0 |
@@ -42,9 +42,10 @@ Updated 2027-01-02 09:51 UTC. Seen: new articles in the source's feed. Written: 
 | Rest of World | news | 2 | 1 | 0 | 1 | 4.0 |
 | Netflix TechBlog | eng | 1 | 1 | 0 | 1 | 4.0 |
 | Google DeepMind | lab | 1 | 1 | 0 | 1 | 4.0 |
+| Chips and Cheese | mag | 1 | 1 | 0 | 1 | 4.0 |
 | Carbon Brief | news | 1 | 1 | 0 | 1 | 4.0 |
 
-## Nothing written (85)
+## Nothing written (84)
 
 Candidates to replace, or sources whose feed failed.
 
@@ -52,7 +53,7 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1354 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 420 | 0 | 0 | 0 | – |
-| Koimoi | news | 55 | 0 | 0 | 0 | – |
+| Koimoi | news | 56 | 0 | 0 | 0 | – |
 | Stereogum | mag | 39 | 0 | 0 | 0 | – |
 | Pinkvilla | news | 25 | 0 | 0 | 0 | – |
 | designboom | mag | 24 | 0 | 0 | 0 | – |
@@ -69,6 +70,7 @@ Candidates to replace, or sources whose feed failed.
 | Science News | news | 3 | 0 | 0 | 0 | – |
 | Sifted | news | 3 | 0 | 0 | 0 | – |
 | Kubernetes Blog | eng | 2 | 0 | 0 | 0 | – |
+| Ahead of AI | nl | 2 | 0 | 0 | 0 | – |
 | Smashing Magazine | mag | 2 | 0 | 0 | 0 | – |
 | Yale Environment 360 | mag | 2 | 0 | 0 | 0 | – |
 | Meta Engineering | eng | 1 | 0 | 0 | 0 | – |
@@ -77,6 +79,7 @@ Candidates to replace, or sources whose feed failed.
 | Hugging Face | lab | 1 | 0 | 0 | 0 | – |
 | Krebs on Security | news | 1 | 0 | 0 | 0 | – |
 | In the Pipeline | nl | 1 | 0 | 0 | 0 | – |
+| Nielsen Norman Group | mag | 1 | 0 | 0 | 0 | – |
 | Colossal | mag | 1 | 0 | 0 | 0 | – |
 | AWS News Blog | eng | 0 | 0 | 0 | 0 | – |
 | Cloudflare Blog | eng | 0 | 0 | 0 | 0 | – |
@@ -97,12 +100,10 @@ Candidates to replace, or sources whose feed failed.
 | Berkeley AI Research | lab | 0 | 0 | 0 | 0 | – |
 | Import AI | nl | 0 | 0 | 0 | 0 | – |
 | Interconnects | nl | 0 | 0 | 0 | 0 | – |
-| Ahead of AI | nl | 0 | 0 | 0 | 0 | – |
 | Google Project Zero | lab | 0 | 0 | 0 | 0 | – |
 | Trail of Bits | lab | 0 | 0 | 0 | 0 | – |
 | PortSwigger Research | lab | 0 | 0 | 0 | 0 | – |
 | SemiAnalysis | nl | 0 | 0 | 0 | 0 | – |
-| Chips and Cheese | mag | 0 | 0 | 0 | 0 | – |
 | Quanta Magazine | mag | 0 | 0 | 0 | 0 | – |
 | Nature | journal | 0 | 0 | 0 | 0 | – |
 | Knowable Magazine | mag | 0 | 0 | 0 | 0 | – |
@@ -110,7 +111,6 @@ Candidates to replace, or sources whose feed failed.
 | SpaceNews | news | 0 | 0 | 0 | 0 | – |
 | World Health Organization | gov | 0 | 0 | 0 | 0 | – |
 | Money Stuff | nl | 0 | 0 | 0 | 0 | – |
-| Nielsen Norman Group | mag | 0 | 0 | 0 | 0 | – |
 | Y Combinator | nl | 0 | 0 | 0 | 0 | – |
 | Hacker News | agg | 0 | 0 | 0 | 0 | – |
 | Creative Boom | mag | 0 | 0 | 0 | 0 | – |
