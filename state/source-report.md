@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2027-01-02 16:48 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2027-01-02 17:44 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -10,17 +10,17 @@ Updated 2027-01-02 16:48 UTC. Seen: new articles in the source's feed. Written: 
 | The Hollywood Reporter | news | 123 | 14 | 0 | 14 | 3.4 |
 | The Verge | news | 39 | 13 | 0 | 13 | 3.8 |
 | The Record | news | 22 | 12 | 0 | 12 | 3.8 |
-| Billboard | news | 95 | 11 | 0 | 11 | 3.3 |
+| Billboard | news | 96 | 11 | 0 | 11 | 3.3 |
 | YourStory | news | 53 | 10 | 0 | 10 | 3.6 |
 | Ars Technica | news | 23 | 10 | 0 | 10 | 4.0 |
 | Universe Today | news | 27 | 9 | 0 | 9 | 3.7 |
-| Variety | news | 133 | 8 | 0 | 8 | 3.4 |
+| Variety | news | 135 | 8 | 0 | 8 | 3.4 |
 | Mongabay | news | 63 | 8 | 0 | 8 | 4.0 |
 | arXiv cs.AI | preprint | 1691 | 6 | 0 | 6 | 4.0 |
-| NDTV | news | 540 | 6 | 0 | 6 | 3.2 |
+| NDTV | news | 541 | 6 | 0 | 6 | 3.2 |
 | The Better India | news | 34 | 6 | 0 | 6 | 3.2 |
 | NASA | gov | 24 | 6 | 0 | 6 | 3.3 |
-| Investing.com | news | 743 | 5 | 0 | 5 | 3.4 |
+| Investing.com | news | 747 | 5 | 0 | 5 | 3.4 |
 | Foreign Affairs | mag | 7 | 4 | 0 | 4 | 4.8 |
 | IGN | news | 74 | 3 | 0 | 3 | 4.0 |
 | MarketWatch | news | 84 | 2 | 0 | 2 | 4.0 |
@@ -29,7 +29,7 @@ Updated 2027-01-02 16:48 UTC. Seen: new articles in the source's feed. Written: 
 | IEEE Spectrum | mag | 11 | 2 | 0 | 1 | 4.0 |
 | Google Developers Blog | eng | 8 | 2 | 0 | 2 | 4.0 |
 | CNBC | news | 6 | 2 | 0 | 2 | 4.0 |
-| Deadline | news | 109 | 1 | 0 | 1 | 3.0 |
+| Deadline | news | 110 | 1 | 0 | 1 | 3.0 |
 | PC Gamer | news | 59 | 1 | 0 | 1 | 4.0 |
 | IndieWire | news | 24 | 1 | 0 | 1 | 4.0 |
 | Dezeen | mag | 21 | 1 | 0 | 1 | 3.0 |
@@ -53,9 +53,9 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1354 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 420 | 0 | 0 | 0 | – |
-| Koimoi | news | 59 | 0 | 0 | 0 | – |
+| Koimoi | news | 60 | 0 | 0 | 0 | – |
 | Stereogum | mag | 39 | 0 | 0 | 0 | – |
-| Pinkvilla | news | 28 | 0 | 0 | 0 | – |
+| Pinkvilla | news | 29 | 0 | 0 | 0 | – |
 | designboom | mag | 26 | 0 | 0 | 0 | – |
 | STAT | news | 17 | 0 | 0 | 0 | – |
 | Artnet News | news | 16 | 0 | 0 | 0 | – |
