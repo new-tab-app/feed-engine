@@ -1,12 +1,12 @@
 # Sources, last 7 days
 
-Updated 2027-01-02 03:58 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2027-01-02 04:57 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Inc42 | news | 64 | 23 | 0 | 24 | 3.7 |
 | TechCrunch | news | 40 | 18 | 0 | 20 | 3.8 |
-| The Hollywood Reporter | news | 120 | 14 | 0 | 15 | 3.4 |
+| The Hollywood Reporter | news | 121 | 14 | 0 | 15 | 3.4 |
 | BleepingComputer | news | 32 | 14 | 0 | 16 | 4.0 |
 | The Verge | news | 39 | 13 | 0 | 15 | 3.9 |
 | The Record | news | 22 | 12 | 0 | 12 | 3.8 |
@@ -17,9 +17,9 @@ Updated 2027-01-02 03:58 UTC. Seen: new articles in the source's feed. Written: 
 | Variety | news | 133 | 8 | 0 | 8 | 3.4 |
 | Mongabay | news | 63 | 8 | 0 | 8 | 4.0 |
 | NASA | gov | 23 | 6 | 0 | 6 | 3.3 |
-| Investing.com | news | 731 | 5 | 0 | 6 | 3.3 |
+| Investing.com | news | 732 | 5 | 0 | 6 | 3.3 |
 | The Better India | news | 31 | 5 | 0 | 6 | 3.3 |
-| NDTV | news | 504 | 4 | 0 | 5 | 3.0 |
+| NDTV | news | 506 | 4 | 0 | 5 | 3.0 |
 | Foreign Affairs | mag | 7 | 4 | 0 | 4 | 4.8 |
 | arXiv cs.AI | preprint | 1688 | 3 | 0 | 3 | 4.0 |
 | IGN | news | 74 | 3 | 0 | 3 | 4.0 |
