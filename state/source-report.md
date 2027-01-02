@@ -1,6 +1,6 @@
 # Sources, last 7 days
 
-Updated 2027-01-02 08:02 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2027-01-02 08:55 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -18,8 +18,8 @@ Updated 2027-01-02 08:02 UTC. Seen: new articles in the source's feed. Written: 
 | Mongabay | news | 63 | 8 | 0 | 8 | 4.0 |
 | arXiv cs.AI | preprint | 1691 | 6 | 0 | 6 | 4.0 |
 | NASA | gov | 24 | 6 | 0 | 6 | 3.3 |
-| Investing.com | news | 732 | 5 | 0 | 6 | 3.3 |
-| NDTV | news | 516 | 5 | 0 | 6 | 3.0 |
+| Investing.com | news | 732 | 5 | 0 | 5 | 3.4 |
+| NDTV | news | 519 | 5 | 0 | 6 | 3.0 |
 | The Better India | news | 31 | 5 | 0 | 5 | 3.2 |
 | Foreign Affairs | mag | 7 | 4 | 0 | 4 | 4.8 |
 | IGN | news | 74 | 3 | 0 | 3 | 4.0 |
