@@ -1,50 +1,49 @@
 # Sources, last 7 days
 
-Updated 2027-01-01 23:46 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
+Updated 2027-01-02 01:13 UTC. Seen: new articles in the source's feed. Written: stories made from them. Removed: taken out below the quality bar. Live: in the feed now.
 
 | Source | Kind | Seen | Written | Removed | Live | Avg grade |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Inc42 | news | 74 | 24 | 0 | 24 | 3.7 |
-| TechCrunch | news | 46 | 21 | 0 | 20 | 3.8 |
-| BleepingComputer | news | 35 | 16 | 0 | 16 | 4.0 |
-| The Hollywood Reporter | news | 126 | 15 | 0 | 15 | 3.4 |
-| The Verge | news | 41 | 15 | 0 | 15 | 3.9 |
+| Inc42 | news | 63 | 23 | 0 | 24 | 3.7 |
+| TechCrunch | news | 40 | 18 | 0 | 20 | 3.8 |
+| The Hollywood Reporter | news | 120 | 14 | 0 | 15 | 3.4 |
+| BleepingComputer | news | 32 | 14 | 0 | 16 | 4.0 |
+| The Verge | news | 39 | 13 | 0 | 15 | 3.9 |
 | The Record | news | 22 | 12 | 0 | 12 | 3.8 |
-| Billboard | news | 99 | 11 | 0 | 11 | 3.3 |
+| Billboard | news | 94 | 11 | 0 | 11 | 3.3 |
 | Ars Technica | news | 23 | 10 | 0 | 10 | 4.0 |
-| YourStory | news | 55 | 9 | 0 | 9 | 3.7 |
-| Universe Today | news | 26 | 9 | 0 | 9 | 3.7 |
-| Variety | news | 141 | 8 | 0 | 8 | 3.4 |
+| YourStory | news | 51 | 9 | 0 | 9 | 3.7 |
+| Universe Today | news | 25 | 9 | 0 | 9 | 3.7 |
+| Variety | news | 133 | 8 | 0 | 8 | 3.4 |
 | Mongabay | news | 63 | 8 | 0 | 8 | 4.0 |
-| Investing.com | news | 753 | 6 | 0 | 6 | 3.3 |
-| The Better India | news | 34 | 6 | 0 | 6 | 3.3 |
-| NASA | gov | 24 | 6 | 0 | 6 | 3.3 |
-| NDTV | news | 568 | 5 | 0 | 5 | 3.0 |
+| NASA | gov | 23 | 6 | 0 | 6 | 3.3 |
+| Investing.com | news | 730 | 5 | 0 | 6 | 3.3 |
+| The Better India | news | 31 | 5 | 0 | 6 | 3.3 |
+| NDTV | news | 502 | 4 | 0 | 5 | 3.0 |
 | Foreign Affairs | mag | 7 | 4 | 0 | 4 | 4.8 |
 | arXiv cs.AI | preprint | 1688 | 3 | 0 | 3 | 4.0 |
-| IGN | news | 75 | 3 | 0 | 3 | 4.0 |
-| Kotaku | news | 60 | 3 | 0 | 2 | 3.5 |
-| Deadline | news | 115 | 2 | 0 | 2 | 3.0 |
+| IGN | news | 73 | 3 | 0 | 3 | 4.0 |
 | MarketWatch | news | 83 | 2 | 0 | 2 | 4.0 |
-| InfoQ | news | 31 | 2 | 0 | 2 | 4.0 |
-| IEEE Spectrum | mag | 11 | 2 | 0 | 2 | 4.0 |
+| Kotaku | news | 58 | 2 | 0 | 2 | 3.5 |
+| InfoQ | news | 29 | 2 | 0 | 2 | 4.0 |
+| IEEE Spectrum | mag | 10 | 2 | 0 | 2 | 4.0 |
 | Google Developers Blog | eng | 7 | 2 | 0 | 2 | 4.0 |
-| EFF | nl | 7 | 2 | 0 | 1 | 3.0 |
 | CNBC | news | 6 | 2 | 0 | 2 | 4.0 |
-| IndieWire | news | 27 | 1 | 0 | 1 | 3.0 |
-| Dezeen | mag | 20 | 1 | 0 | 1 | 3.0 |
+| Deadline | news | 107 | 1 | 0 | 2 | 3.0 |
+| Dezeen | mag | 19 | 1 | 0 | 1 | 3.0 |
 | The Art Newspaper | news | 14 | 1 | 0 | 1 | 4.0 |
-| Simon Willison | nl | 11 | 1 | 0 | 1 | 3.0 |
+| Simon Willison | nl | 9 | 1 | 0 | 1 | 3.0 |
 | MIT Technology Review | mag | 8 | 1 | 0 | 1 | 4.0 |
-| NASASpaceFlight | news | 6 | 1 | 0 | 1 | 3.0 |
+| EFF | nl | 6 | 1 | 0 | 1 | 3.0 |
+| NASASpaceFlight | news | 5 | 1 | 0 | 1 | 3.0 |
 | Game Developer | news | 3 | 1 | 0 | 1 | 4.0 |
 | Rest of World | news | 2 | 1 | 0 | 1 | 4.0 |
 | Netflix TechBlog | eng | 1 | 1 | 0 | 1 | 4.0 |
 | Google DeepMind | lab | 1 | 1 | 0 | 1 | 4.0 |
 | Carbon Brief | news | 1 | 1 | 0 | 1 | 4.0 |
-| Nielsen Norman Group | mag | 1 | 1 | 0 | 0 | – |
+| IndieWire | news | 22 | 0 | 0 | 1 | 3.0 |
 
-## Nothing written (85)
+## Nothing written (86)
 
 Candidates to replace, or sources whose feed failed.
 
@@ -52,21 +51,21 @@ Candidates to replace, or sources whose feed failed.
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | arXiv cs.LG | preprint | 1354 | 0 | 0 | 0 | – |
 | arXiv cs.CL | preprint | 420 | 0 | 0 | 0 | – |
-| Koimoi | news | 65 | 0 | 0 | 0 | – |
 | PC Gamer | news | 54 | 0 | 0 | 0 | – |
-| Stereogum | mag | 34 | 0 | 0 | 0 | – |
-| Pinkvilla | news | 34 | 0 | 0 | 0 | – |
-| designboom | mag | 26 | 0 | 0 | 0 | – |
+| Koimoi | news | 53 | 0 | 0 | 0 | – |
+| Stereogum | mag | 30 | 0 | 0 | 0 | – |
+| Pinkvilla | news | 25 | 0 | 0 | 0 | – |
+| designboom | mag | 24 | 0 | 0 | 0 | – |
 | STAT | news | 17 | 0 | 0 | 0 | – |
-| LWN.net | news | 14 | 0 | 0 | 0 | – |
-| Inside Climate News | news | 14 | 0 | 0 | 0 | – |
 | Artnet News | news | 13 | 0 | 0 | 0 | – |
-| NPR Music | news | 9 | 0 | 0 | 0 | – |
-| ServeTheHome | news | 7 | 0 | 0 | 0 | – |
+| Inside Climate News | news | 12 | 0 | 0 | 0 | – |
+| LWN.net | news | 11 | 0 | 0 | 0 | – |
+| NPR Music | news | 8 | 0 | 0 | 0 | – |
 | Canary Media | news | 7 | 0 | 0 | 0 | – |
+| ServeTheHome | news | 6 | 0 | 0 | 0 | – |
 | Spaceflight Now | news | 6 | 0 | 0 | 0 | – |
-| Schneier on Security | nl | 4 | 0 | 0 | 0 | – |
 | GitHub Blog | eng | 3 | 0 | 0 | 0 | – |
+| Schneier on Security | nl | 3 | 0 | 0 | 0 | – |
 | Science News | news | 3 | 0 | 0 | 0 | – |
 | Sifted | news | 3 | 0 | 0 | 0 | – |
 | Kubernetes Blog | eng | 2 | 0 | 0 | 0 | – |
@@ -111,6 +110,7 @@ Candidates to replace, or sources whose feed failed.
 | SpaceNews | news | 0 | 0 | 0 | 0 | – |
 | World Health Organization | gov | 0 | 0 | 0 | 0 | – |
 | Money Stuff | nl | 0 | 0 | 0 | 0 | – |
+| Nielsen Norman Group | mag | 0 | 0 | 0 | 0 | – |
 | Y Combinator | nl | 0 | 0 | 0 | 0 | – |
 | Hacker News | agg | 0 | 0 | 0 | 0 | – |
 | Creative Boom | mag | 0 | 0 | 0 | 0 | – |
